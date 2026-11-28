@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T21:15:46.964Z",
+  "lastUpdated": "2026-11-28T21:31:04.067Z",
   "outages": [
     {
       "id": "1nn0z3s",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "НЕБЕСНОЙ СОТНІ ПРОСП., 10,10а,14",
       "partial": false,
-      "progressPercent": 30,
+      "progressPercent": 31,
       "start": "2026-11-28T16:30:00+02:00",
       "restore": "2026-11-29T15:00:00+02:00",
       "restoreKind": "planned",
@@ -59,7 +59,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-28T21:15:46.964Z"
+    "at": "2026-11-28T21:31:04.067Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
