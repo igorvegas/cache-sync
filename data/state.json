@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T14:31:01.396Z",
+  "lastUpdated": "2026-11-28T14:45:52.210Z",
   "outages": [
     {
       "id": "16prfpt",
@@ -32,39 +32,52 @@
       "number": 1,
       "address": "ДОВГА ВУЛ., частк,1 Тепличний пров.",
       "partial": false,
-      "progressPercent": 80,
+      "progressPercent": 100,
       "start": "2026-11-28T10:40:00+02:00",
-      "restore": "2026-11-28T18:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-11-28T16:15:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "28.11.2026 10:40",
-      "rawRestore": "28.11.2026 18:00"
+      "rawRestore": "28.11.2026 16:15"
     },
     {
       "id": "al08ap",
       "number": 1,
       "address": "УКРАЇНСЬКИХ ГЕРОЇВ ПРОСП., част.Святослава Караванського част.",
       "partial": false,
-      "progressPercent": 48,
+      "progressPercent": 100,
       "start": "2026-11-28T15:10:00+02:00",
-      "restore": "2026-11-28T18:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-11-28T16:20:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "28.11.2026 15:10",
-      "rawRestore": "28.11.2026 18:00"
+      "rawRestore": "28.11.2026 16:20"
     },
     {
       "id": "1rqgal",
       "number": 2,
       "address": "НІНИ СТРОКАТОЇ ВУЛ., част.,Рішельєвська част.,Італійська част",
       "partial": false,
-      "progressPercent": 48,
+      "progressPercent": 100,
       "start": "2026-11-28T15:10:00+02:00",
-      "restore": "2026-11-28T18:00:00+02:00",
+      "restore": "2026-11-28T16:20:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
+      "rawStart": "28.11.2026 15:10",
+      "rawRestore": "28.11.2026 16:20"
+    },
+    {
+      "id": "1w3ptgr",
+      "number": 1,
+      "address": "НЕБЕСНОЙ СОТНІ ПРОСП., 4-32, Левітана",
+      "partial": false,
+      "progressPercent": 5,
+      "start": "2026-11-28T16:30:00+02:00",
+      "restore": "2026-11-28T22:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
-      "rawStart": "28.11.2026 15:10",
-      "rawRestore": "28.11.2026 18:00"
+      "rawStart": "28.11.2026 16:30",
+      "rawRestore": "28.11.2026 22:00"
     }
   ],
   "lastUpdateStatus": {
@@ -72,7 +85,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-28T14:31:01.396Z"
+    "at": "2026-11-28T14:45:52.210Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
