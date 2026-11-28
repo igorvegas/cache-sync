@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T22:01:08.255Z",
+  "lastUpdated": "2026-11-28T22:15:43.583Z",
   "outages": [
     {
       "id": "1nn0z3s",
@@ -45,12 +45,38 @@
       "number": 1,
       "address": "НЕБЕСНОЙ СОТНІ ПРОСП., 10,10а,14",
       "partial": false,
-      "progressPercent": 33,
+      "progressPercent": 34,
       "start": "2026-11-28T16:30:00+02:00",
       "restore": "2026-11-29T15:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "28.11.2026 16:30",
+      "rawRestore": "29.11.2026 15:00"
+    },
+    {
+      "id": "mdjo1",
+      "number": 1,
+      "address": "ЄВРОПЕЙСЬКА ПЛ., част. Грецька част.",
+      "partial": false,
+      "progressPercent": 2,
+      "start": "2026-11-29T00:00:00+02:00",
+      "restore": "2026-11-29T15:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "29.11.2026 00:00",
+      "rawRestore": "29.11.2026 15:00"
+    },
+    {
+      "id": "1v9km06",
+      "number": 2,
+      "address": "ІТАЛІЙСЬКА ВУЛ., част. Дерибасівська част.",
+      "partial": false,
+      "progressPercent": 2,
+      "start": "2026-11-29T00:00:00+02:00",
+      "restore": "2026-11-29T15:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "29.11.2026 00:00",
       "rawRestore": "29.11.2026 15:00"
     }
   ],
@@ -59,7 +85,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-28T22:01:08.255Z"
+    "at": "2026-11-28T22:15:43.583Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
