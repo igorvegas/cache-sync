@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T16:15:49.057Z",
+  "lastUpdated": "2026-11-28T16:31:08.906Z",
   "outages": [
     {
       "id": "16prfpt",
@@ -67,17 +67,17 @@
       "rawRestore": "28.11.2026 16:20"
     },
     {
-      "id": "1w3ptgr",
+      "id": "nt7s69",
       "number": 1,
-      "address": "НЕБЕСНОЙ СОТНІ ПРОСП., 4-32, Левітана",
+      "address": "НЕБЕСНОЙ СОТНІ ПРОСП., 10,10а,10д",
       "partial": false,
-      "progressPercent": 32,
+      "progressPercent": 9,
       "start": "2026-11-28T16:30:00+02:00",
-      "restore": "2026-11-28T22:00:00+02:00",
+      "restore": "2026-11-29T15:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "28.11.2026 16:30",
-      "rawRestore": "28.11.2026 22:00"
+      "rawRestore": "29.11.2026 15:00"
     }
   ],
   "lastUpdateStatus": {
@@ -85,7 +85,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-28T16:15:49.057Z"
+    "at": "2026-11-28T16:31:08.906Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
