@@ -1,51 +1,51 @@
 {
-  "lastUpdated": "2026-11-28T20:46:13.366Z",
+  "lastUpdated": "2026-11-28T21:01:09.457Z",
   "outages": [
     {
       "id": "1nn0z3s",
       "number": 1,
       "address": "КНЯЗЯ ЯРОСЛАВА МУДРОГО ПРОСП., 15-29, Ак. Корольова,72-94",
       "partial": false,
-      "progressPercent": 63,
+      "progressPercent": 100,
       "start": "2026-11-28T19:00:00+02:00",
-      "restore": "2026-11-29T01:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-11-28T22:50:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "28.11.2026 19:00",
-      "rawRestore": "29.11.2026 01:00"
-    },
-    {
-      "id": "8wi2b4",
-      "number": 2,
-      "address": "ЄВГЕН ЧИКАЛЕНКО ВУЛ., 68-84,Небесної Сотні 95-105",
-      "partial": false,
-      "progressPercent": 63,
-      "start": "2026-11-28T19:00:00+02:00",
-      "restore": "2026-11-29T01:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "28.11.2026 19:00",
-      "rawRestore": "29.11.2026 01:00"
+      "rawRestore": "28.11.2026 22:50"
     },
     {
       "id": "tppt55",
-      "number": 3,
+      "number": 2,
       "address": "СІМ\"Ї ГЛОДАН ВУЛ., 21-39",
       "partial": false,
-      "progressPercent": 63,
+      "progressPercent": 100,
       "start": "2026-11-28T19:00:00+02:00",
-      "restore": "2026-11-29T01:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-11-28T22:50:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "28.11.2026 19:00",
-      "rawRestore": "29.11.2026 01:00"
+      "rawRestore": "28.11.2026 22:50"
+    },
+    {
+      "id": "8wi2b4",
+      "number": 3,
+      "address": "ЄВГЕН ЧИКАЛЕНКО ВУЛ., 68-84,Небесної Сотні 95-105",
+      "partial": false,
+      "progressPercent": 100,
+      "start": "2026-11-28T19:00:00+02:00",
+      "restore": "2026-11-28T22:50:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
+      "rawStart": "28.11.2026 19:00",
+      "rawRestore": "28.11.2026 22:50"
     },
     {
       "id": "193zdip",
       "number": 1,
       "address": "НЕБЕСНОЙ СОТНІ ПРОСП., 10,10а,14",
       "partial": false,
-      "progressPercent": 28,
+      "progressPercent": 29,
       "start": "2026-11-28T16:30:00+02:00",
       "restore": "2026-11-29T15:00:00+02:00",
       "restoreKind": "planned",
@@ -59,7 +59,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-28T20:46:13.366Z"
+    "at": "2026-11-28T21:01:09.457Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
