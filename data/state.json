@@ -1,32 +1,6 @@
 {
-  "lastUpdated": "2026-11-28T16:45:55.586Z",
+  "lastUpdated": "2026-11-28T17:01:14.189Z",
   "outages": [
-    {
-      "id": "16prfpt",
-      "number": 1,
-      "address": "КАНАТНА ВУЛ., 81-87,пров.Орликова",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-11-28T14:30:00+02:00",
-      "restore": "2026-11-28T16:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "28.11.2026 14:30",
-      "rawRestore": "28.11.2026 16:00"
-    },
-    {
-      "id": "h7obr5",
-      "number": 2,
-      "address": "МИХАЙЛА ОМЕЛЯНОВИЧА-ПАВЛЕНКА ВУЛ., Італійський б-р",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-11-28T14:30:00+02:00",
-      "restore": "2026-11-28T16:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "28.11.2026 14:30",
-      "rawRestore": "28.11.2026 16:00"
-    },
     {
       "id": "j212w2",
       "number": 1,
@@ -71,7 +45,7 @@
       "number": 1,
       "address": "НЕБЕСНОЙ СОТНІ ПРОСП., 10,10а,10д",
       "partial": false,
-      "progressPercent": 10,
+      "progressPercent": 11,
       "start": "2026-11-28T16:30:00+02:00",
       "restore": "2026-11-29T15:00:00+02:00",
       "restoreKind": "planned",
@@ -85,7 +59,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-28T16:45:55.586Z"
+    "at": "2026-11-28T17:01:14.189Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
