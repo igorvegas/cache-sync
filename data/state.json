@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-11-28T17:15:48.844Z",
+  "lastUpdated": "2026-11-28T17:31:06.912Z",
   "outages": [
     {
       "id": "1nn0z3s",
       "number": 1,
       "address": "КНЯЗЯ ЯРОСЛАВА МУДРОГО ПРОСП., 15-29, Ак. Корольова,72-94",
       "partial": false,
-      "progressPercent": 4,
+      "progressPercent": 9,
       "start": "2026-11-28T19:00:00+02:00",
       "restore": "2026-11-29T01:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "ЄВГЕН ЧИКАЛЕНКО ВУЛ., 68-84,Небесної Сотні 95-105",
       "partial": false,
-      "progressPercent": 4,
+      "progressPercent": 9,
       "start": "2026-11-28T19:00:00+02:00",
       "restore": "2026-11-29T01:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 3,
       "address": "СІМ\"Ї ГЛОДАН ВУЛ., 21-39",
       "partial": false,
-      "progressPercent": 4,
+      "progressPercent": 9,
       "start": "2026-11-28T19:00:00+02:00",
       "restore": "2026-11-29T01:00:00+02:00",
       "restoreKind": "planned",
@@ -41,37 +41,11 @@
       "rawRestore": "29.11.2026 01:00"
     },
     {
-      "id": "al08ap",
-      "number": 1,
-      "address": "УКРАЇНСЬКИХ ГЕРОЇВ ПРОСП., част.Святослава Караванського част.",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-11-28T15:10:00+02:00",
-      "restore": "2026-11-28T16:20:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "28.11.2026 15:10",
-      "rawRestore": "28.11.2026 16:20"
-    },
-    {
-      "id": "1rqgal",
-      "number": 2,
-      "address": "НІНИ СТРОКАТОЇ ВУЛ., част.,Рішельєвська част.,Італійська част",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-11-28T15:10:00+02:00",
-      "restore": "2026-11-28T16:20:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "28.11.2026 15:10",
-      "rawRestore": "28.11.2026 16:20"
-    },
-    {
       "id": "nt7s69",
       "number": 1,
       "address": "НЕБЕСНОЙ СОТНІ ПРОСП., 10,10а,10д",
       "partial": false,
-      "progressPercent": 12,
+      "progressPercent": 13,
       "start": "2026-11-28T16:30:00+02:00",
       "restore": "2026-11-29T15:00:00+02:00",
       "restoreKind": "planned",
@@ -85,7 +59,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-28T17:15:48.844Z"
+    "at": "2026-11-28T17:31:06.912Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
