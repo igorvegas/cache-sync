@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-11-29T12:45:47.296Z",
+  "lastUpdated": "2026-11-29T13:01:13.849Z",
   "outages": [
     {
       "id": "1cxq6nl",
       "number": 1,
       "address": "ДАЧНИЙ ПРОВ., Горіхова, Абрикосова",
       "partial": false,
-      "progressPercent": 51,
+      "progressPercent": 55,
       "start": "2026-11-29T11:20:00+02:00",
       "restore": "2026-11-29T18:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "СЕМЕНА ЯХНЕНКО ВУЛ., Майський пров, Лігінська",
       "partial": false,
-      "progressPercent": 51,
+      "progressPercent": 55,
       "start": "2026-11-29T11:20:00+02:00",
       "restore": "2026-11-29T18:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 3,
       "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 80-118, Золотой берег",
       "partial": false,
-      "progressPercent": 51,
+      "progressPercent": 55,
       "start": "2026-11-29T11:20:00+02:00",
       "restore": "2026-11-29T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "НЕБЕСНОЙ СОТНІ ПРОСП., 10,10а,14",
       "partial": false,
-      "progressPercent": 99,
+      "progressPercent": 100,
       "start": "2026-11-28T16:30:00+02:00",
       "restore": "2026-11-29T15:00:00+02:00",
       "restoreKind": "planned",
@@ -58,26 +58,26 @@
       "number": 1,
       "address": "ІТАЛІЙСЬКА ВУЛ., част. Дерибасівська част.",
       "partial": false,
-      "progressPercent": 98,
+      "progressPercent": 75,
       "start": "2026-11-29T00:00:00+02:00",
-      "restore": "2026-11-29T15:00:00+02:00",
+      "restore": "2026-11-29T20:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "29.11.2026 00:00",
-      "rawRestore": "29.11.2026 15:00"
+      "rawRestore": "29.11.2026 20:00"
     },
     {
       "id": "mdjo1",
       "number": 2,
       "address": "ЄВРОПЕЙСЬКА ПЛ., част. Грецька част.",
       "partial": false,
-      "progressPercent": 98,
+      "progressPercent": 75,
       "start": "2026-11-29T00:00:00+02:00",
-      "restore": "2026-11-29T15:00:00+02:00",
+      "restore": "2026-11-29T20:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "29.11.2026 00:00",
-      "rawRestore": "29.11.2026 15:00"
+      "rawRestore": "29.11.2026 20:00"
     },
     {
       "id": "uscp7u",
@@ -137,7 +137,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-29T12:45:47.296Z"
+    "at": "2026-11-29T13:01:13.849Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
