@@ -1,51 +1,51 @@
 {
-  "lastUpdated": "2026-11-29T14:15:49.306Z",
+  "lastUpdated": "2026-11-29T14:31:30.829Z",
   "outages": [
     {
       "id": "1cxq6nl",
       "number": 1,
       "address": "ДАЧНИЙ ПРОВ., Горіхова, Абрикосова",
       "partial": false,
-      "progressPercent": 74,
+      "progressPercent": 100,
       "start": "2026-11-29T11:20:00+02:00",
-      "restore": "2026-11-29T18:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-11-29T16:20:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "29.11.2026 11:20",
-      "rawRestore": "29.11.2026 18:00"
+      "rawRestore": "29.11.2026 16:20"
     },
     {
       "id": "1y09idg",
       "number": 2,
       "address": "СЕМЕНА ЯХНЕНКО ВУЛ., Майський пров, Лігінська",
       "partial": false,
-      "progressPercent": 74,
+      "progressPercent": 100,
       "start": "2026-11-29T11:20:00+02:00",
-      "restore": "2026-11-29T18:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-11-29T16:20:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "29.11.2026 11:20",
-      "rawRestore": "29.11.2026 18:00"
+      "rawRestore": "29.11.2026 16:20"
     },
     {
       "id": "odqx13",
       "number": 3,
       "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 80-118, Золотой берег",
       "partial": false,
-      "progressPercent": 74,
+      "progressPercent": 100,
       "start": "2026-11-29T11:20:00+02:00",
-      "restore": "2026-11-29T18:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-11-29T16:20:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "29.11.2026 11:20",
-      "rawRestore": "29.11.2026 18:00"
+      "rawRestore": "29.11.2026 16:20"
     },
     {
       "id": "f58et0",
       "number": 1,
       "address": "НЕБЕСНОЙ СОТНІ ПРОСП., 10,10а,14,14в",
       "partial": false,
-      "progressPercent": 83,
+      "progressPercent": 84,
       "start": "2026-11-28T16:30:00+02:00",
       "restore": "2026-11-29T21:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ІТАЛІЙСЬКА ВУЛ., част. Дерибасівська част.",
       "partial": false,
-      "progressPercent": 81,
+      "progressPercent": 83,
       "start": "2026-11-29T00:00:00+02:00",
       "restore": "2026-11-29T20:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 2,
       "address": "ЄВРОПЕЙСЬКА ПЛ., част. Грецька част.",
       "partial": false,
-      "progressPercent": 81,
+      "progressPercent": 83,
       "start": "2026-11-29T00:00:00+02:00",
       "restore": "2026-11-29T20:00:00+02:00",
       "restoreKind": "planned",
@@ -80,21 +80,8 @@
       "rawRestore": "29.11.2026 20:00"
     },
     {
-      "id": "uscp7u",
-      "number": 1,
-      "address": "БОЛГАРСЬКА ВУЛ., 3-86, Михайла Болтенко,1-79",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-11-29T13:00:00+02:00",
-      "restore": "2026-11-29T14:35:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "29.11.2026 13:00",
-      "rawRestore": "29.11.2026 14:35"
-    },
-    {
       "id": "1uetveb",
-      "number": 2,
+      "number": 1,
       "address": "ГЕННАДІЯ АФАНАСЬЄВА ВУЛ., 1-82, Високий пров.",
       "partial": false,
       "progressPercent": 100,
@@ -107,7 +94,7 @@
     },
     {
       "id": "zsbmwr",
-      "number": 3,
+      "number": 2,
       "address": "МЕЧНІКОВА ВУЛ., 60-112",
       "partial": false,
       "progressPercent": 100,
@@ -120,8 +107,21 @@
     },
     {
       "id": "1anwdpk",
-      "number": 4,
+      "number": 3,
       "address": "М`ЯСОЄДОВСЬКА ВУЛ.,",
+      "partial": false,
+      "progressPercent": 100,
+      "start": "2026-11-29T13:00:00+02:00",
+      "restore": "2026-11-29T14:35:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
+      "rawStart": "29.11.2026 13:00",
+      "rawRestore": "29.11.2026 14:35"
+    },
+    {
+      "id": "uscp7u",
+      "number": 4,
+      "address": "БОЛГАРСЬКА ВУЛ., 3-86, Михайла Болтенко,1-79",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-11-29T13:00:00+02:00",
@@ -137,7 +137,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-29T14:15:49.306Z"
+    "at": "2026-11-29T14:31:30.829Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
