@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-11-29T10:45:49.366Z",
+  "lastUpdated": "2026-11-29T11:01:21.410Z",
   "outages": [
     {
       "id": "1cxq6nl",
       "number": 1,
       "address": "ДАЧНИЙ ПРОВ., Горіхова, Абрикосова",
       "partial": false,
-      "progressPercent": 21,
+      "progressPercent": 25,
       "start": "2026-11-29T11:20:00+02:00",
       "restore": "2026-11-29T18:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 80-118, Золотой берег",
       "partial": false,
-      "progressPercent": 21,
+      "progressPercent": 25,
       "start": "2026-11-29T11:20:00+02:00",
       "restore": "2026-11-29T18:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 3,
       "address": "СЕМЕНА ЯХНЕНКО ВУЛ., Майський пров, Лігінська",
       "partial": false,
-      "progressPercent": 21,
+      "progressPercent": 25,
       "start": "2026-11-29T11:20:00+02:00",
       "restore": "2026-11-29T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "НЕБЕСНОЙ СОТНІ ПРОСП., 10,10а,14",
       "partial": false,
-      "progressPercent": 90,
+      "progressPercent": 91,
       "start": "2026-11-28T16:30:00+02:00",
       "restore": "2026-11-29T15:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ЄВРОПЕЙСЬКА ПЛ., част. Грецька част.",
       "partial": false,
-      "progressPercent": 85,
+      "progressPercent": 87,
       "start": "2026-11-29T00:00:00+02:00",
       "restore": "2026-11-29T15:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 2,
       "address": "ІТАЛІЙСЬКА ВУЛ., част. Дерибасівська част.",
       "partial": false,
-      "progressPercent": 85,
+      "progressPercent": 87,
       "start": "2026-11-29T00:00:00+02:00",
       "restore": "2026-11-29T15:00:00+02:00",
       "restoreKind": "planned",
@@ -85,7 +85,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-29T10:45:49.366Z"
+    "at": "2026-11-29T11:01:21.410Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
