@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T14:31:30.829Z",
+  "lastUpdated": "2026-11-29T14:45:49.244Z",
   "outages": [
     {
       "id": "1cxq6nl",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "НЕБЕСНОЙ СОТНІ ПРОСП., 10,10а,14,14в",
       "partial": false,
-      "progressPercent": 84,
+      "progressPercent": 85,
       "start": "2026-11-28T16:30:00+02:00",
       "restore": "2026-11-29T21:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ІТАЛІЙСЬКА ВУЛ., част. Дерибасівська част.",
       "partial": false,
-      "progressPercent": 83,
+      "progressPercent": 84,
       "start": "2026-11-29T00:00:00+02:00",
       "restore": "2026-11-29T20:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 2,
       "address": "ЄВРОПЕЙСЬКА ПЛ., част. Грецька част.",
       "partial": false,
-      "progressPercent": 83,
+      "progressPercent": 84,
       "start": "2026-11-29T00:00:00+02:00",
       "restore": "2026-11-29T20:00:00+02:00",
       "restoreKind": "planned",
@@ -137,7 +137,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-29T14:31:30.829Z"
+    "at": "2026-11-29T14:45:49.244Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
