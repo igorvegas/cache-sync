@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-11-29T05:01:18.665Z",
+  "lastUpdated": "2026-11-29T05:15:52.592Z",
   "outages": [
     {
       "id": "193zdip",
       "number": 1,
       "address": "НЕБЕСНОЙ СОТНІ ПРОСП., 10,10а,14",
       "partial": false,
-      "progressPercent": 65,
+      "progressPercent": 66,
       "start": "2026-11-28T16:30:00+02:00",
       "restore": "2026-11-29T15:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ЄВРОПЕЙСЬКА ПЛ., част. Грецька част.",
       "partial": false,
-      "progressPercent": 47,
+      "progressPercent": 48,
       "start": "2026-11-29T00:00:00+02:00",
       "restore": "2026-11-29T15:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 2,
       "address": "ІТАЛІЙСЬКА ВУЛ., част. Дерибасівська част.",
       "partial": false,
-      "progressPercent": 47,
+      "progressPercent": 48,
       "start": "2026-11-29T00:00:00+02:00",
       "restore": "2026-11-29T15:00:00+02:00",
       "restoreKind": "planned",
@@ -46,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-29T05:01:18.665Z"
+    "at": "2026-11-29T05:15:52.592Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
