@@ -1,12 +1,51 @@
 {
-  "lastUpdated": "2026-11-29T09:15:46.758Z",
+  "lastUpdated": "2026-11-29T09:31:00.949Z",
   "outages": [
+    {
+      "id": "1cxq6nl",
+      "number": 1,
+      "address": "ДАЧНИЙ ПРОВ., Горіхова, Абрикосова",
+      "partial": false,
+      "progressPercent": 3,
+      "start": "2026-11-29T11:20:00+02:00",
+      "restore": "2026-11-29T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "29.11.2026 11:20",
+      "rawRestore": "29.11.2026 18:00"
+    },
+    {
+      "id": "odqx13",
+      "number": 2,
+      "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 80-118, Золотой берег",
+      "partial": false,
+      "progressPercent": 3,
+      "start": "2026-11-29T11:20:00+02:00",
+      "restore": "2026-11-29T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "29.11.2026 11:20",
+      "rawRestore": "29.11.2026 18:00"
+    },
+    {
+      "id": "1y09idg",
+      "number": 3,
+      "address": "СЕМЕНА ЯХНЕНКО ВУЛ., Майський пров, Лігінська",
+      "partial": false,
+      "progressPercent": 3,
+      "start": "2026-11-29T11:20:00+02:00",
+      "restore": "2026-11-29T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "29.11.2026 11:20",
+      "rawRestore": "29.11.2026 18:00"
+    },
     {
       "id": "193zdip",
       "number": 1,
       "address": "НЕБЕСНОЙ СОТНІ ПРОСП., 10,10а,14",
       "partial": false,
-      "progressPercent": 83,
+      "progressPercent": 85,
       "start": "2026-11-28T16:30:00+02:00",
       "restore": "2026-11-29T15:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +58,7 @@
       "number": 1,
       "address": "ЄВРОПЕЙСЬКА ПЛ., част. Грецька част.",
       "partial": false,
-      "progressPercent": 75,
+      "progressPercent": 77,
       "start": "2026-11-29T00:00:00+02:00",
       "restore": "2026-11-29T15:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +71,7 @@
       "number": 2,
       "address": "ІТАЛІЙСЬКА ВУЛ., част. Дерибасівська част.",
       "partial": false,
-      "progressPercent": 75,
+      "progressPercent": 77,
       "start": "2026-11-29T00:00:00+02:00",
       "restore": "2026-11-29T15:00:00+02:00",
       "restoreKind": "planned",
@@ -46,7 +85,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-29T09:15:46.758Z"
+    "at": "2026-11-29T09:31:00.949Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
