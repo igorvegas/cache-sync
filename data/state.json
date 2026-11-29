@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T15:31:01.421Z",
+  "lastUpdated": "2026-11-29T15:45:52.128Z",
   "outages": [
     {
       "id": "1cxq6nl",
@@ -15,9 +15,9 @@
       "rawRestore": "29.11.2026 16:20"
     },
     {
-      "id": "1y09idg",
+      "id": "odqx13",
       "number": 2,
-      "address": "СЕМЕНА ЯХНЕНКО ВУЛ., Майський пров, Лігінська",
+      "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 80-118, Золотой берег",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-11-29T11:20:00+02:00",
@@ -28,9 +28,9 @@
       "rawRestore": "29.11.2026 16:20"
     },
     {
-      "id": "odqx13",
+      "id": "1y09idg",
       "number": 3,
-      "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 80-118, Золотой берег",
+      "address": "СЕМЕНА ЯХНЕНКО ВУЛ., Майський пров, Лігінська",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-11-29T11:20:00+02:00",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "НЕБЕСНОЙ СОТНІ ПРОСП., 10,10а,14,14в",
       "partial": false,
-      "progressPercent": 88,
+      "progressPercent": 89,
       "start": "2026-11-28T16:30:00+02:00",
       "restore": "2026-11-29T21:00:00+02:00",
       "restoreKind": "planned",
@@ -54,24 +54,11 @@
       "rawRestore": "29.11.2026 21:00"
     },
     {
-      "id": "1v9km06",
-      "number": 1,
-      "address": "ІТАЛІЙСЬКА ВУЛ., част. Дерибасівська част.",
-      "partial": false,
-      "progressPercent": 88,
-      "start": "2026-11-29T00:00:00+02:00",
-      "restore": "2026-11-29T20:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "29.11.2026 00:00",
-      "rawRestore": "29.11.2026 20:00"
-    },
-    {
       "id": "mdjo1",
-      "number": 2,
+      "number": 1,
       "address": "ЄВРОПЕЙСЬКА ПЛ., част. Грецька част.",
       "partial": false,
-      "progressPercent": 88,
+      "progressPercent": 89,
       "start": "2026-11-29T00:00:00+02:00",
       "restore": "2026-11-29T20:00:00+02:00",
       "restoreKind": "planned",
@@ -80,56 +67,17 @@
       "rawRestore": "29.11.2026 20:00"
     },
     {
-      "id": "1uetveb",
-      "number": 1,
-      "address": "ГЕННАДІЯ АФАНАСЬЄВА ВУЛ., 1-82, Високий пров.",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-11-29T13:00:00+02:00",
-      "restore": "2026-11-29T14:35:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "29.11.2026 13:00",
-      "rawRestore": "29.11.2026 14:35"
-    },
-    {
-      "id": "zsbmwr",
+      "id": "1v9km06",
       "number": 2,
-      "address": "МЕЧНІКОВА ВУЛ., 60-112",
+      "address": "ІТАЛІЙСЬКА ВУЛ., част. Дерибасівська част.",
       "partial": false,
-      "progressPercent": 100,
-      "start": "2026-11-29T13:00:00+02:00",
-      "restore": "2026-11-29T14:35:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "29.11.2026 13:00",
-      "rawRestore": "29.11.2026 14:35"
-    },
-    {
-      "id": "1anwdpk",
-      "number": 3,
-      "address": "М`ЯСОЄДОВСЬКА ВУЛ.,",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-11-29T13:00:00+02:00",
-      "restore": "2026-11-29T14:35:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "29.11.2026 13:00",
-      "rawRestore": "29.11.2026 14:35"
-    },
-    {
-      "id": "uscp7u",
-      "number": 4,
-      "address": "БОЛГАРСЬКА ВУЛ., 3-86, Михайла Болтенко,1-79",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-11-29T13:00:00+02:00",
-      "restore": "2026-11-29T14:35:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "29.11.2026 13:00",
-      "rawRestore": "29.11.2026 14:35"
+      "progressPercent": 89,
+      "start": "2026-11-29T00:00:00+02:00",
+      "restore": "2026-11-29T20:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "29.11.2026 00:00",
+      "rawRestore": "29.11.2026 20:00"
     }
   ],
   "lastUpdateStatus": {
@@ -137,7 +85,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-29T15:31:01.421Z"
+    "at": "2026-11-29T15:45:52.128Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
