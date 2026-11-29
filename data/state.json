@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T16:01:11.623Z",
+  "lastUpdated": "2026-11-29T16:15:50.783Z",
   "outages": [
     {
       "id": "1cxq6nl",
@@ -54,11 +54,11 @@
       "rawRestore": "29.11.2026 21:00"
     },
     {
-      "id": "mdjo1",
+      "id": "1v9km06",
       "number": 1,
-      "address": "ЄВРОПЕЙСЬКА ПЛ., част. Грецька част.",
+      "address": "ІТАЛІЙСЬКА ВУЛ., част. Дерибасівська част.",
       "partial": false,
-      "progressPercent": 90,
+      "progressPercent": 91,
       "start": "2026-11-29T00:00:00+02:00",
       "restore": "2026-11-29T20:00:00+02:00",
       "restoreKind": "planned",
@@ -67,11 +67,11 @@
       "rawRestore": "29.11.2026 20:00"
     },
     {
-      "id": "1v9km06",
+      "id": "mdjo1",
       "number": 2,
-      "address": "ІТАЛІЙСЬКА ВУЛ., част. Дерибасівська част.",
+      "address": "ЄВРОПЕЙСЬКА ПЛ., част. Грецька част.",
       "partial": false,
-      "progressPercent": 90,
+      "progressPercent": 91,
       "start": "2026-11-29T00:00:00+02:00",
       "restore": "2026-11-29T20:00:00+02:00",
       "restoreKind": "planned",
@@ -85,7 +85,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-29T16:01:11.623Z"
+    "at": "2026-11-29T16:15:50.783Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
