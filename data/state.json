@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-11-29T13:11:57.618Z",
+  "lastUpdated": "2026-11-29T13:15:52.919Z",
   "outages": [
     {
       "id": "1cxq6nl",
       "number": 1,
       "address": "ДАЧНИЙ ПРОВ., Горіхова, Абрикосова",
       "partial": false,
-      "progressPercent": 58,
+      "progressPercent": 59,
       "start": "2026-11-29T11:20:00+02:00",
       "restore": "2026-11-29T18:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "СЕМЕНА ЯХНЕНКО ВУЛ., Майський пров, Лігінська",
       "partial": false,
-      "progressPercent": 58,
+      "progressPercent": 59,
       "start": "2026-11-29T11:20:00+02:00",
       "restore": "2026-11-29T18:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 3,
       "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 80-118, Золотой берег",
       "partial": false,
-      "progressPercent": 58,
+      "progressPercent": 59,
       "start": "2026-11-29T11:20:00+02:00",
       "restore": "2026-11-29T18:00:00+02:00",
       "restoreKind": "planned",
@@ -137,7 +137,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-29T13:11:57.618Z"
+    "at": "2026-11-29T13:15:52.919Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
