@@ -1,25 +1,12 @@
 {
-  "lastUpdated": "2026-11-29T11:01:21.410Z",
+  "lastUpdated": "2026-11-29T11:15:52.541Z",
   "outages": [
     {
       "id": "1cxq6nl",
       "number": 1,
       "address": "ДАЧНИЙ ПРОВ., Горіхова, Абрикосова",
       "partial": false,
-      "progressPercent": 25,
-      "start": "2026-11-29T11:20:00+02:00",
-      "restore": "2026-11-29T18:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "29.11.2026 11:20",
-      "rawRestore": "29.11.2026 18:00"
-    },
-    {
-      "id": "odqx13",
-      "number": 2,
-      "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 80-118, Золотой берег",
-      "partial": false,
-      "progressPercent": 25,
+      "progressPercent": 29,
       "start": "2026-11-29T11:20:00+02:00",
       "restore": "2026-11-29T18:00:00+02:00",
       "restoreKind": "planned",
@@ -29,10 +16,23 @@
     },
     {
       "id": "1y09idg",
-      "number": 3,
+      "number": 2,
       "address": "СЕМЕНА ЯХНЕНКО ВУЛ., Майський пров, Лігінська",
       "partial": false,
-      "progressPercent": 25,
+      "progressPercent": 29,
+      "start": "2026-11-29T11:20:00+02:00",
+      "restore": "2026-11-29T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "29.11.2026 11:20",
+      "rawRestore": "29.11.2026 18:00"
+    },
+    {
+      "id": "odqx13",
+      "number": 3,
+      "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 80-118, Золотой берег",
+      "partial": false,
+      "progressPercent": 29,
       "start": "2026-11-29T11:20:00+02:00",
       "restore": "2026-11-29T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "НЕБЕСНОЙ СОТНІ ПРОСП., 10,10а,14",
       "partial": false,
-      "progressPercent": 91,
+      "progressPercent": 92,
       "start": "2026-11-28T16:30:00+02:00",
       "restore": "2026-11-29T15:00:00+02:00",
       "restoreKind": "planned",
@@ -54,11 +54,11 @@
       "rawRestore": "29.11.2026 15:00"
     },
     {
-      "id": "mdjo1",
+      "id": "1v9km06",
       "number": 1,
-      "address": "ЄВРОПЕЙСЬКА ПЛ., част. Грецька част.",
+      "address": "ІТАЛІЙСЬКА ВУЛ., част. Дерибасівська част.",
       "partial": false,
-      "progressPercent": 87,
+      "progressPercent": 88,
       "start": "2026-11-29T00:00:00+02:00",
       "restore": "2026-11-29T15:00:00+02:00",
       "restoreKind": "planned",
@@ -67,17 +67,56 @@
       "rawRestore": "29.11.2026 15:00"
     },
     {
-      "id": "1v9km06",
+      "id": "mdjo1",
       "number": 2,
-      "address": "ІТАЛІЙСЬКА ВУЛ., част. Дерибасівська част.",
+      "address": "ЄВРОПЕЙСЬКА ПЛ., част. Грецька част.",
       "partial": false,
-      "progressPercent": 87,
+      "progressPercent": 88,
       "start": "2026-11-29T00:00:00+02:00",
       "restore": "2026-11-29T15:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "29.11.2026 00:00",
       "rawRestore": "29.11.2026 15:00"
+    },
+    {
+      "id": "uscp7u",
+      "number": 1,
+      "address": "БОЛГАРСЬКА ВУЛ., 3-86, Михайла Болтенко,1-79",
+      "partial": false,
+      "progressPercent": 5,
+      "start": "2026-11-29T13:00:00+02:00",
+      "restore": "2026-11-29T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "29.11.2026 13:00",
+      "rawRestore": "29.11.2026 18:00"
+    },
+    {
+      "id": "1uetveb",
+      "number": 2,
+      "address": "ГЕННАДІЯ АФАНАСЬЄВА ВУЛ., 1-82, Високий пров.",
+      "partial": false,
+      "progressPercent": 5,
+      "start": "2026-11-29T13:00:00+02:00",
+      "restore": "2026-11-29T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "29.11.2026 13:00",
+      "rawRestore": "29.11.2026 18:00"
+    },
+    {
+      "id": "zsbmwr",
+      "number": 3,
+      "address": "МЕЧНІКОВА ВУЛ., 60-112",
+      "partial": false,
+      "progressPercent": 5,
+      "start": "2026-11-29T13:00:00+02:00",
+      "restore": "2026-11-29T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "29.11.2026 13:00",
+      "rawRestore": "29.11.2026 18:00"
     }
   ],
   "lastUpdateStatus": {
@@ -85,7 +124,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-29T11:01:21.410Z"
+    "at": "2026-11-29T11:15:52.541Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
