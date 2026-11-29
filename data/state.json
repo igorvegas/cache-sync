@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T23:50:45.522Z",
+  "lastUpdated": "2026-11-29T00:01:09.515Z",
   "outages": [
     {
       "id": "193zdip",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ЄВРОПЕЙСЬКА ПЛ., част. Грецька част.",
       "partial": false,
-      "progressPercent": 12,
+      "progressPercent": 13,
       "start": "2026-11-29T00:00:00+02:00",
       "restore": "2026-11-29T15:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 2,
       "address": "ІТАЛІЙСЬКА ВУЛ., част. Дерибасівська част.",
       "partial": false,
-      "progressPercent": 12,
+      "progressPercent": 13,
       "start": "2026-11-29T00:00:00+02:00",
       "restore": "2026-11-29T15:00:00+02:00",
       "restoreKind": "planned",
@@ -46,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-28T23:50:45.522Z"
+    "at": "2026-11-29T00:01:09.515Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
