@@ -1,51 +1,12 @@
 {
-  "lastUpdated": "2026-11-29T17:15:44.185Z",
+  "lastUpdated": "2026-11-29T17:31:04.165Z",
   "outages": [
-    {
-      "id": "1cxq6nl",
-      "number": 1,
-      "address": "ДАЧНИЙ ПРОВ., Горіхова, Абрикосова",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-11-29T11:20:00+02:00",
-      "restore": "2026-11-29T16:20:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "29.11.2026 11:20",
-      "rawRestore": "29.11.2026 16:20"
-    },
-    {
-      "id": "odqx13",
-      "number": 2,
-      "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 80-118, Золотой берег",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-11-29T11:20:00+02:00",
-      "restore": "2026-11-29T16:20:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "29.11.2026 11:20",
-      "rawRestore": "29.11.2026 16:20"
-    },
-    {
-      "id": "1y09idg",
-      "number": 3,
-      "address": "СЕМЕНА ЯХНЕНКО ВУЛ., Майський пров, Лігінська",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-11-29T11:20:00+02:00",
-      "restore": "2026-11-29T16:20:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "29.11.2026 11:20",
-      "rawRestore": "29.11.2026 16:20"
-    },
     {
       "id": "f58et0",
       "number": 1,
       "address": "НЕБЕСНОЙ СОТНІ ПРОСП., 10,10а,14,14в",
       "partial": false,
-      "progressPercent": 94,
+      "progressPercent": 95,
       "start": "2026-11-28T16:30:00+02:00",
       "restore": "2026-11-29T21:00:00+02:00",
       "restoreKind": "planned",
@@ -85,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-29T17:15:44.185Z"
+    "at": "2026-11-29T17:31:04.165Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
