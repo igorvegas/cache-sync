@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T22:30:59.301Z",
+  "lastUpdated": "2026-11-30T22:45:48.851Z",
   "outages": [
     {
       "id": "14rl4sn",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ДАВИДА БУРЛЮКА ВУЛ.",
       "partial": true,
-      "progressPercent": 34,
+      "progressPercent": 35,
       "start": "2026-11-30T18:08:00+02:00",
       "restore": "2026-12-01T13:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ШАМПАНСЬКИЙ ПРОВ., Добровольців,частково.",
       "partial": false,
-      "progressPercent": 10,
+      "progressPercent": 12,
       "start": "2026-11-30T23:00:00+02:00",
       "restore": "2026-12-01T14:00:00+02:00",
       "restoreKind": "planned",
@@ -72,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-30T22:30:59.301Z"
+    "at": "2026-11-30T22:45:48.851Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
