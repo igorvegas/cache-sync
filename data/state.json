@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-11-30T12:45:55.750Z",
+  "lastUpdated": "2026-11-30T13:01:15.642Z",
   "outages": [
     {
       "id": "14rl4sn",
       "number": 1,
       "address": "БАЛТСЬКА ДОРОГА ВУЛ., Пересипська 1-10 до Вікандера і Ларсена",
       "partial": false,
-      "progressPercent": 93,
+      "progressPercent": 100,
       "start": "2026-11-30T11:50:00+02:00",
       "restore": "2026-11-30T15:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ЛЕСІ УКРАЇНКИ ПРОСП., Пр. Шевченко частково",
       "partial": false,
-      "progressPercent": 78,
+      "progressPercent": 83,
       "start": "2026-11-30T10:16:00+02:00",
       "restore": "2026-11-30T16:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ВИСОКИЙ ПРОВ., Болгарська,Запоріжська част.",
       "partial": false,
-      "progressPercent": 58,
+      "progressPercent": 61,
       "start": "2026-11-30T10:20:00+02:00",
       "restore": "2026-11-30T18:00:00+02:00",
       "restoreKind": "planned",
@@ -46,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-30T12:45:55.750Z"
+    "at": "2026-11-30T13:01:15.642Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
