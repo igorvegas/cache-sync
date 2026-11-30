@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-11-30T16:02:04.832Z",
+  "lastUpdated": "2026-11-30T16:15:49.539Z",
   "outages": [
     {
-      "id": "14rl4sn",
+      "id": "p6segi",
       "number": 1,
-      "address": "БАЛТСЬКА ДОРОГА ВУЛ., Пересипська 1-10 до Вікандера і Ларсена",
+      "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., частк.",
       "partial": false,
-      "progressPercent": 76,
+      "progressPercent": 79,
       "start": "2026-11-30T11:50:00+02:00",
       "restore": "2026-11-30T20:00:00+02:00",
       "restoreKind": "planned",
@@ -15,11 +15,11 @@
       "rawRestore": "30.11.2026 20:00"
     },
     {
-      "id": "p6segi",
+      "id": "14rl4sn",
       "number": 2,
-      "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., частк.",
+      "address": "БАЛТСЬКА ДОРОГА ВУЛ., Пересипська 1-10 до Вікандера і Ларсена",
       "partial": false,
-      "progressPercent": 76,
+      "progressPercent": 79,
       "start": "2026-11-30T11:50:00+02:00",
       "restore": "2026-11-30T20:00:00+02:00",
       "restoreKind": "planned",
@@ -61,8 +61,8 @@
       "progressPercent": 100,
       "start": "2026-11-30T16:00:00+02:00",
       "restore": "2026-11-30T18:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "30.11.2026 16:00",
       "rawRestore": "30.11.2026 18:00"
     },
@@ -71,13 +71,26 @@
       "number": 1,
       "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 8/1.2.3.4.5",
       "partial": false,
-      "progressPercent": 3,
+      "progressPercent": 7,
       "start": "2026-11-30T17:50:00+02:00",
       "restore": "2026-11-30T23:55:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "30.11.2026 17:50",
       "rawRestore": "30.11.2026 23:55"
+    },
+    {
+      "id": "10ypezl",
+      "number": 1,
+      "address": "ДАВИДА БУРЛЮКА ВУЛ.",
+      "partial": true,
+      "progressPercent": 1,
+      "start": "2026-11-30T18:08:00+02:00",
+      "restore": "2026-12-01T13:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "30.11.2026 18:08",
+      "rawRestore": "01.12.2026 13:00"
     }
   ],
   "lastUpdateStatus": {
@@ -85,7 +98,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-30T16:02:04.832Z"
+    "at": "2026-11-30T16:15:49.539Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
