@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-11-30T14:16:04.115Z",
+  "lastUpdated": "2026-11-30T14:31:06.646Z",
   "outages": [
     {
       "id": "14rl4sn",
       "number": 1,
       "address": "БАЛТСЬКА ДОРОГА ВУЛ., Пересипська 1-10 до Вікандера і Ларсена",
       "partial": false,
-      "progressPercent": 54,
+      "progressPercent": 57,
       "start": "2026-11-30T11:50:00+02:00",
       "restore": "2026-11-30T20:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ШЕВЧЕНКА ПРОСП., 8/12",
       "partial": false,
-      "progressPercent": 13,
+      "progressPercent": 26,
       "start": "2026-11-30T16:00:00+02:00",
       "restore": "2026-11-30T18:00:00+02:00",
       "restoreKind": "planned",
@@ -59,7 +59,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-30T14:16:04.115Z"
+    "at": "2026-11-30T14:31:06.646Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
