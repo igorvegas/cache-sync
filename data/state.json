@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-11-30T08:31:01.140Z",
+  "lastUpdated": "2026-11-30T08:45:47.987Z",
   "outages": [
     {
       "id": "e893a9",
       "number": 1,
       "address": "ЛЕСІ УКРАЇНКИ ПРОСП., Пр. Шевченко частково",
       "partial": false,
-      "progressPercent": 4,
+      "progressPercent": 9,
       "start": "2026-11-30T10:16:00+02:00",
       "restore": "2026-11-30T16:00:00+02:00",
       "restoreKind": "planned",
@@ -15,11 +15,11 @@
       "rawRestore": "30.11.2026 16:00"
     },
     {
-      "id": "o6ziwy",
+      "id": "1hhy7bs",
       "number": 1,
-      "address": "ВИСОКИЙ ПРОВ., Болгарська,Запоріжськака част.",
+      "address": "ВИСОКИЙ ПРОВ., Болгарська,Запоріжська част.",
       "partial": false,
-      "progressPercent": 2,
+      "progressPercent": 6,
       "start": "2026-11-30T10:20:00+02:00",
       "restore": "2026-11-30T18:00:00+02:00",
       "restoreKind": "planned",
@@ -33,7 +33,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-30T08:31:01.140Z"
+    "at": "2026-11-30T08:45:47.987Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
