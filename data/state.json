@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-11-30T15:46:00.475Z",
+  "lastUpdated": "2026-11-30T16:02:04.832Z",
   "outages": [
     {
       "id": "14rl4sn",
       "number": 1,
       "address": "БАЛТСЬКА ДОРОГА ВУЛ., Пересипська 1-10 до Вікандера і Ларсена",
       "partial": false,
-      "progressPercent": 73,
+      "progressPercent": 76,
       "start": "2026-11-30T11:50:00+02:00",
       "restore": "2026-11-30T20:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., частк.",
       "partial": false,
-      "progressPercent": 73,
+      "progressPercent": 76,
       "start": "2026-11-30T11:50:00+02:00",
       "restore": "2026-11-30T20:00:00+02:00",
       "restoreKind": "planned",
@@ -58,13 +58,26 @@
       "number": 1,
       "address": "ШЕВЧЕНКА ПРОСП., 8/12",
       "partial": false,
-      "progressPercent": 88,
+      "progressPercent": 100,
       "start": "2026-11-30T16:00:00+02:00",
       "restore": "2026-11-30T18:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "30.11.2026 16:00",
       "rawRestore": "30.11.2026 18:00"
+    },
+    {
+      "id": "1jyj3hi",
+      "number": 1,
+      "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 8/1.2.3.4.5",
+      "partial": false,
+      "progressPercent": 3,
+      "start": "2026-11-30T17:50:00+02:00",
+      "restore": "2026-11-30T23:55:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "30.11.2026 17:50",
+      "rawRestore": "30.11.2026 23:55"
     }
   ],
   "lastUpdateStatus": {
@@ -72,7 +85,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-30T15:46:00.475Z"
+    "at": "2026-11-30T16:02:04.832Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
