@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T21:01:14.371Z",
+  "lastUpdated": "2026-11-30T21:16:18.073Z",
   "outages": [
     {
       "id": "14rl4sn",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 8/1.2.3.4.5",
       "partial": false,
-      "progressPercent": 85,
+      "progressPercent": 89,
       "start": "2026-11-30T17:50:00+02:00",
       "restore": "2026-11-30T23:55:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ДАВИДА БУРЛЮКА ВУЛ.",
       "partial": true,
-      "progressPercent": 26,
+      "progressPercent": 27,
       "start": "2026-11-30T18:08:00+02:00",
       "restore": "2026-12-01T13:00:00+02:00",
       "restoreKind": "planned",
@@ -46,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-30T21:01:14.371Z"
+    "at": "2026-11-30T21:16:18.073Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
