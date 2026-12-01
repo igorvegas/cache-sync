@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-01T10:46:07.487Z",
+  "lastUpdated": "2026-12-01T11:01:19.555Z",
   "outages": [
     {
-      "id": "1ppxlzb",
+      "id": "1abjlgj",
       "number": 1,
-      "address": "1-Я СТАНЦІЙНА ВУЛ., 2,3-тя Станційна,Бесарабська",
+      "address": "ТИРАСПІЛЬСЬКЕ ШОСЕ, частково Дальницька Селекціійна",
       "partial": false,
-      "progressPercent": 28,
+      "progressPercent": 31,
       "start": "2026-12-01T10:45:00+02:00",
       "restore": "2026-12-01T18:00:00+02:00",
       "restoreKind": "planned",
@@ -15,11 +15,11 @@
       "rawRestore": "01.12.2026 18:00"
     },
     {
-      "id": "1abjlgj",
+      "id": "1ppxlzb",
       "number": 2,
-      "address": "ТИРАСПІЛЬСЬКЕ ШОСЕ, частково Дальницька Селекціійна",
+      "address": "1-Я СТАНЦІЙНА ВУЛ., 2,3-тя Станційна,Бесарабська",
       "partial": false,
-      "progressPercent": 28,
+      "progressPercent": 31,
       "start": "2026-12-01T10:45:00+02:00",
       "restore": "2026-12-01T18:00:00+02:00",
       "restoreKind": "planned",
@@ -32,20 +32,20 @@
       "number": 1,
       "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 8/1.2.3.4.5",
       "partial": false,
-      "progressPercent": 89,
+      "progressPercent": 100,
       "start": "2026-11-30T17:50:00+02:00",
-      "restore": "2026-12-01T15:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-01T13:00:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "30.11.2026 17:50",
-      "rawRestore": "01.12.2026 15:00"
+      "rawRestore": "01.12.2026 13:00"
     },
     {
       "id": "vpmwk4",
       "number": 1,
       "address": "ШАМПАНСЬКИЙ ПРОВ., Добровольців,частково.Незалежності",
       "partial": false,
-      "progressPercent": 92,
+      "progressPercent": 93,
       "start": "2026-11-30T23:00:00+02:00",
       "restore": "2026-12-01T14:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ДАВИДА БУРЛЮКА ВУЛ.,",
       "partial": false,
-      "progressPercent": 28,
+      "progressPercent": 34,
       "start": "2026-12-01T11:30:00+02:00",
       "restore": "2026-12-01T16:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "ЛІСКИ Ж/М,",
       "partial": false,
-      "progressPercent": 17,
+      "progressPercent": 19,
       "start": "2026-12-01T10:30:00+02:00",
       "restore": "2026-12-01T23:59:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 2,
       "address": "АКАДЕМIКА САХАРОВА ВУЛ., 34,36,3 --5- всі корпуса",
       "partial": false,
-      "progressPercent": 17,
+      "progressPercent": 19,
       "start": "2026-12-01T10:30:00+02:00",
       "restore": "2026-12-01T23:59:00+02:00",
       "restoreKind": "planned",
@@ -97,7 +97,7 @@
       "number": 1,
       "address": "ГЕРАНІЄВА ВУЛ.,",
       "partial": false,
-      "progressPercent": 15,
+      "progressPercent": 18,
       "start": "2026-12-01T11:05:00+02:00",
       "restore": "2026-12-01T22:00:00+02:00",
       "restoreKind": "planned",
@@ -137,7 +137,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-01T10:46:07.487Z"
+    "at": "2026-12-01T11:01:19.555Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
