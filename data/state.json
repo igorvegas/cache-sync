@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-01T08:31:17.674Z",
+  "lastUpdated": "2026-12-01T08:45:49.996Z",
   "outages": [
     {
       "id": "1jyj3hi",
       "number": 1,
       "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 8/1.2.3.4.5",
       "partial": false,
-      "progressPercent": 79,
+      "progressPercent": 80,
       "start": "2026-11-30T17:50:00+02:00",
       "restore": "2026-12-01T15:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ДАВИДА БУРЛЮКА ВУЛ.",
       "partial": true,
-      "progressPercent": 87,
+      "progressPercent": 88,
       "start": "2026-11-30T18:08:00+02:00",
       "restore": "2026-12-01T13:00:00+02:00",
       "restoreKind": "planned",
@@ -28,17 +28,43 @@
       "rawRestore": "01.12.2026 13:00"
     },
     {
-      "id": "6iscbl",
+      "id": "vpmwk4",
       "number": 1,
-      "address": "ШАМПАНСЬКИЙ ПРОВ., Добровольців,частково.",
+      "address": "ШАМПАНСЬКИЙ ПРОВ., Добровольців,частково.Незалежності",
       "partial": false,
-      "progressPercent": 77,
+      "progressPercent": 78,
       "start": "2026-11-30T23:00:00+02:00",
       "restore": "2026-12-01T14:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "30.11.2026 23:00",
       "rawRestore": "01.12.2026 14:00"
+    },
+    {
+      "id": "16y41ot",
+      "number": 1,
+      "address": "ЛІСКИ Ж/М,",
+      "partial": false,
+      "progressPercent": 2,
+      "start": "2026-12-01T10:30:00+02:00",
+      "restore": "2026-12-01T23:59:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "01.12.2026 10:30",
+      "rawRestore": "01.12.2026 23:59"
+    },
+    {
+      "id": "chash5",
+      "number": 2,
+      "address": "АКАДЕМIКА САХАРОВА ВУЛ., 34,36,3 --5- всі корпуса",
+      "partial": false,
+      "progressPercent": 2,
+      "start": "2026-12-01T10:30:00+02:00",
+      "restore": "2026-12-01T23:59:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "01.12.2026 10:30",
+      "rawRestore": "01.12.2026 23:59"
     }
   ],
   "lastUpdateStatus": {
@@ -46,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-01T08:31:17.674Z"
+    "at": "2026-12-01T08:45:49.996Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
