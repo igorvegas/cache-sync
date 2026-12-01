@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-01T13:31:04.749Z",
+  "lastUpdated": "2026-12-01T13:45:50.614Z",
   "outages": [
     {
       "id": "1abjlgj",
       "number": 1,
       "address": "ТИРАСПІЛЬСЬКЕ ШОСЕ, частково Дальницька Селекціійна",
       "partial": false,
-      "progressPercent": 66,
+      "progressPercent": 69,
       "start": "2026-12-01T10:45:00+02:00",
       "restore": "2026-12-01T18:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "1-Я СТАНЦІЙНА ВУЛ., 2,3-тя Станційна,Бесарабська",
       "partial": false,
-      "progressPercent": 66,
+      "progressPercent": 69,
       "start": "2026-12-01T10:45:00+02:00",
       "restore": "2026-12-01T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ШАМПАНСЬКИЙ ПРОВ., Добровольців,частково.Незалежності",
       "partial": false,
-      "progressPercent": 83,
+      "progressPercent": 84,
       "start": "2026-11-30T23:00:00+02:00",
       "restore": "2026-12-01T19:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ДАВИДА БУРЛЮКА ВУЛ.,",
       "partial": false,
-      "progressPercent": 89,
+      "progressPercent": 95,
       "start": "2026-12-01T11:30:00+02:00",
       "restore": "2026-12-01T16:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "АКАДЕМIКА САХАРОВА ВУЛ., 34,36,3 --5- всі корпуса",
       "partial": false,
-      "progressPercent": 37,
+      "progressPercent": 39,
       "start": "2026-12-01T10:30:00+02:00",
       "restore": "2026-12-01T23:59:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 2,
       "address": "ЛІСКИ Ж/М,",
       "partial": false,
-      "progressPercent": 37,
+      "progressPercent": 39,
       "start": "2026-12-01T10:30:00+02:00",
       "restore": "2026-12-01T23:59:00+02:00",
       "restoreKind": "planned",
@@ -97,7 +97,7 @@
       "number": 1,
       "address": "ГЕРАНІЄВА ВУЛ.,",
       "partial": false,
-      "progressPercent": 41,
+      "progressPercent": 43,
       "start": "2026-12-01T11:05:00+02:00",
       "restore": "2026-12-01T22:00:00+02:00",
       "restoreKind": "planned",
@@ -111,7 +111,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-01T13:31:04.749Z"
+    "at": "2026-12-01T13:45:50.614Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
