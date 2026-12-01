@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T19:01:12.119Z",
+  "lastUpdated": "2026-12-01T19:15:48.278Z",
   "outages": [
     {
       "id": "1abjlgj",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ДАВИДА БУРЛЮКА ВУЛ., Кришталевий пров.",
       "partial": false,
-      "progressPercent": 39,
+      "progressPercent": 40,
       "start": "2026-12-01T11:30:00+02:00",
       "restore": "2026-12-02T12:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 1,
       "address": "ГЕРАНІЄВА ВУЛ.,",
       "partial": false,
-      "progressPercent": 91,
+      "progressPercent": 93,
       "start": "2026-12-01T11:05:00+02:00",
       "restore": "2026-12-01T22:00:00+02:00",
       "restoreKind": "planned",
@@ -111,7 +111,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-01T19:01:12.119Z"
+    "at": "2026-12-01T19:15:48.278Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
