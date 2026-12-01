@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T22:01:14.281Z",
+  "lastUpdated": "2026-12-01T22:15:46.549Z",
   "outages": [
     {
       "id": "1abjlgj",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ДАВИДА БУРЛЮКА ВУЛ., Кришталевий пров.",
       "partial": false,
-      "progressPercent": 51,
+      "progressPercent": 52,
       "start": "2026-12-01T11:30:00+02:00",
       "restore": "2026-12-02T12:00:00+02:00",
       "restoreKind": "planned",
@@ -45,39 +45,13 @@
       "number": 1,
       "address": "ГЕРАНІЄВА ВУЛ.,",
       "partial": false,
-      "progressPercent": 68,
+      "progressPercent": 70,
       "start": "2026-12-01T11:05:00+02:00",
       "restore": "2026-12-02T06:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "01.12.2026 11:05",
       "rawRestore": "02.12.2026 06:00"
-    },
-    {
-      "id": "gi7oke",
-      "number": 1,
-      "address": "ДОЛИНСЬКА ВУЛ., 7-я Пересыпская, Нижний Большевик-6 Пересыпская",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-01T19:47:00+02:00",
-      "restore": "2026-12-01T21:13:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "01.12.2026 19:47",
-      "rawRestore": "01.12.2026 21:13"
-    },
-    {
-      "id": "1n2zrly",
-      "number": 2,
-      "address": "БАЛТСЬКА ДОРОГА ВУЛ., угол Пересыпской 2",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-01T19:47:00+02:00",
-      "restore": "2026-12-01T21:13:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "01.12.2026 19:47",
-      "rawRestore": "01.12.2026 21:13"
     }
   ],
   "lastUpdateStatus": {
@@ -85,7 +59,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-01T22:01:14.281Z"
+    "at": "2026-12-01T22:15:46.549Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
