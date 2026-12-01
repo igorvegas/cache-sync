@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-01T12:15:56.190Z",
+  "lastUpdated": "2026-12-01T12:31:12.198Z",
   "outages": [
     {
       "id": "1abjlgj",
       "number": 1,
       "address": "ТИРАСПІЛЬСЬКЕ ШОСЕ, частково Дальницька Селекціійна",
       "partial": false,
-      "progressPercent": 48,
+      "progressPercent": 52,
       "start": "2026-12-01T10:45:00+02:00",
       "restore": "2026-12-01T18:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "1-Я СТАНЦІЙНА ВУЛ., 2,3-тя Станційна,Бесарабська",
       "partial": false,
-      "progressPercent": 48,
+      "progressPercent": 52,
       "start": "2026-12-01T10:45:00+02:00",
       "restore": "2026-12-01T18:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ДАВИДА БУРЛЮКА ВУЛ.,",
       "partial": false,
-      "progressPercent": 61,
+      "progressPercent": 67,
       "start": "2026-12-01T11:30:00+02:00",
       "restore": "2026-12-01T16:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "ЛІСКИ Ж/М,",
       "partial": false,
-      "progressPercent": 28,
+      "progressPercent": 30,
       "start": "2026-12-01T10:30:00+02:00",
       "restore": "2026-12-01T23:59:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 2,
       "address": "АКАДЕМIКА САХАРОВА ВУЛ., 34,36,3 --5- всі корпуса",
       "partial": false,
-      "progressPercent": 28,
+      "progressPercent": 30,
       "start": "2026-12-01T10:30:00+02:00",
       "restore": "2026-12-01T23:59:00+02:00",
       "restoreKind": "planned",
@@ -97,7 +97,7 @@
       "number": 1,
       "address": "ГЕРАНІЄВА ВУЛ.,",
       "partial": false,
-      "progressPercent": 29,
+      "progressPercent": 31,
       "start": "2026-12-01T11:05:00+02:00",
       "restore": "2026-12-01T22:00:00+02:00",
       "restoreKind": "planned",
@@ -137,7 +137,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-01T12:15:56.190Z"
+    "at": "2026-12-01T12:31:12.198Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
