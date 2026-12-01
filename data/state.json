@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-01T18:06:35.259Z",
+  "lastUpdated": "2026-12-01T18:15:54.681Z",
   "outages": [
     {
       "id": "1abjlgj",
       "number": 1,
       "address": "ТИРАСПІЛЬСЬКЕ ШОСЕ, частково Дальницька Селекціійна",
       "partial": false,
-      "progressPercent": 91,
+      "progressPercent": 93,
       "start": "2026-12-01T10:45:00+02:00",
       "restore": "2026-12-01T21:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "1-Я СТАНЦІЙНА ВУЛ., 2,3-тя Станційна,Бесарабська",
       "partial": false,
-      "progressPercent": 91,
+      "progressPercent": 93,
       "start": "2026-12-01T10:45:00+02:00",
       "restore": "2026-12-01T21:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 1,
       "address": "ГЕРАНІЄВА ВУЛ.,",
       "partial": false,
-      "progressPercent": 83,
+      "progressPercent": 84,
       "start": "2026-12-01T11:05:00+02:00",
       "restore": "2026-12-01T22:00:00+02:00",
       "restoreKind": "planned",
@@ -98,7 +98,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-01T18:06:35.259Z"
+    "at": "2026-12-01T18:15:54.681Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
