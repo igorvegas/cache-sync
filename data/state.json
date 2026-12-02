@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-02T16:46:01.544Z",
+  "lastUpdated": "2026-12-02T17:01:28.713Z",
   "outages": [
     {
       "id": "qt9e8w",
       "number": 1,
       "address": "ФРАНЦУЗЬКИЙ БУЛ., 12/1,12/2",
       "partial": false,
-      "progressPercent": 85,
+      "progressPercent": 86,
       "start": "2026-12-02T00:30:00+02:00",
       "restore": "2026-12-02T22:00:00+02:00",
       "restoreKind": "planned",
@@ -19,13 +19,13 @@
       "number": 1,
       "address": "ДАВИДА БУРЛЮКА ВУЛ., Кришталевий пров.",
       "partial": false,
-      "progressPercent": 96,
+      "progressPercent": 100,
       "start": "2026-12-01T11:30:00+02:00",
-      "restore": "2026-12-02T20:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-02T18:30:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "01.12.2026 11:30",
-      "rawRestore": "02.12.2026 20:00"
+      "rawRestore": "02.12.2026 18:30"
     },
     {
       "id": "1cmix2u",
@@ -52,19 +52,6 @@
       "restoreColor": null,
       "rawStart": "02.12.2026 00:56",
       "rawRestore": "02.12.2026 18:10"
-    },
-    {
-      "id": "sj9txb",
-      "number": 1,
-      "address": "ЛЕН. СЕЛИЩЕ ВУЛ.",
-      "partial": true,
-      "progressPercent": 100,
-      "start": "2026-12-02T15:00:00+02:00",
-      "restore": "2026-12-02T16:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "02.12.2026 15:00",
-      "rawRestore": "02.12.2026 16:00"
     }
   ],
   "lastUpdateStatus": {
@@ -72,7 +59,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-02T16:46:01.544Z"
+    "at": "2026-12-02T17:01:28.713Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
