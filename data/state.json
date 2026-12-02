@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-02T21:01:20.268Z",
+  "lastUpdated": "2026-12-02T21:15:54.688Z",
   "outages": [
     {
       "id": "qt9e8w",
       "number": 1,
       "address": "ФРАНЦУЗЬКИЙ БУЛ., 12/1,12/2",
       "partial": false,
-      "progressPercent": 92,
+      "progressPercent": 93,
       "start": "2026-12-02T00:30:00+02:00",
       "restore": "2026-12-03T01:00:00+02:00",
       "restoreKind": "planned",
@@ -20,7 +20,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-02T21:01:20.268Z"
+    "at": "2026-12-02T21:15:54.688Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
