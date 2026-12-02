@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-02T13:47:39.310Z",
+  "lastUpdated": "2026-12-02T14:01:24.345Z",
   "outages": [
     {
       "id": "qt9e8w",
       "number": 1,
       "address": "ФРАНЦУЗЬКИЙ БУЛ., 12/1,12/2",
       "partial": false,
-      "progressPercent": 71,
+      "progressPercent": 72,
       "start": "2026-12-02T00:30:00+02:00",
       "restore": "2026-12-02T22:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ДАВИДА БУРЛЮКА ВУЛ., Кришталевий пров.",
       "partial": false,
-      "progressPercent": 96,
+      "progressPercent": 97,
       "start": "2026-12-01T11:30:00+02:00",
       "restore": "2026-12-02T17:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "БАЛТСЬКА ДОРОГА ВУЛ.,",
       "partial": false,
-      "progressPercent": 74,
+      "progressPercent": 75,
       "start": "2026-12-02T00:56:00+02:00",
       "restore": "2026-12-02T21:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 2,
       "address": "ДОЛИНСЬКА ВУЛ., 7-я Пересыпская, Нижний Большевик-6 Пересыпская",
       "partial": false,
-      "progressPercent": 74,
+      "progressPercent": 75,
       "start": "2026-12-02T00:56:00+02:00",
       "restore": "2026-12-02T21:00:00+02:00",
       "restoreKind": "planned",
@@ -54,24 +54,11 @@
       "rawRestore": "02.12.2026 21:00"
     },
     {
-      "id": "1bca7o6",
-      "number": 1,
-      "address": "ПРОСЬОЛОЧНА ВУЛ., Обліпіхова",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-02T11:20:00+02:00",
-      "restore": "2026-12-02T13:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "02.12.2026 11:20",
-      "rawRestore": "02.12.2026 13:00"
-    },
-    {
       "id": "sj9txb",
       "number": 1,
       "address": "ЛЕН. СЕЛИЩЕ ВУЛ.",
       "partial": true,
-      "progressPercent": 40,
+      "progressPercent": 51,
       "start": "2026-12-02T15:00:00+02:00",
       "restore": "2026-12-02T17:00:00+02:00",
       "restoreKind": "planned",
@@ -85,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-02T13:47:39.310Z"
+    "at": "2026-12-02T14:01:24.345Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
