@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-02T04:01:12.239Z",
+  "lastUpdated": "2026-12-02T04:16:04.202Z",
   "outages": [
     {
       "id": "qt9e8w",
       "number": 1,
       "address": "ФРАНЦУЗЬКИЙ БУЛ., 12/1,12/2",
       "partial": false,
-      "progressPercent": 41,
+      "progressPercent": 43,
       "start": "2026-12-02T00:30:00+02:00",
       "restore": "2026-12-02T14:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ДАВИДА БУРЛЮКА ВУЛ., Кришталевий пров.",
       "partial": false,
-      "progressPercent": 76,
+      "progressPercent": 77,
       "start": "2026-12-01T11:30:00+02:00",
       "restore": "2026-12-02T12:00:00+02:00",
       "restoreKind": "planned",
@@ -34,18 +34,18 @@
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-01T11:05:00+02:00",
-      "restore": "2026-12-02T06:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-02T04:30:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "01.12.2026 11:05",
-      "rawRestore": "02.12.2026 06:00"
+      "rawRestore": "02.12.2026 04:30"
     },
     {
       "id": "prpmxp",
       "number": 1,
       "address": "БАЛТСЬКА ДОРОГА ВУЛ., угол Пересыпской 2",
       "partial": false,
-      "progressPercent": 39,
+      "progressPercent": 41,
       "start": "2026-12-02T00:56:00+02:00",
       "restore": "2026-12-02T14:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "ДОЛИНСЬКА ВУЛ., 7-я Пересыпская, Нижний Большевик-6 Пересыпская",
       "partial": false,
-      "progressPercent": 39,
+      "progressPercent": 41,
       "start": "2026-12-02T00:56:00+02:00",
       "restore": "2026-12-02T14:00:00+02:00",
       "restoreKind": "planned",
@@ -72,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-02T04:01:12.239Z"
+    "at": "2026-12-02T04:16:04.202Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
