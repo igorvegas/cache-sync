@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-02T08:15:52.193Z",
+  "lastUpdated": "2026-12-02T08:31:02.727Z",
   "outages": [
     {
       "id": "qt9e8w",
       "number": 1,
       "address": "ФРАНЦУЗЬКИЙ БУЛ., 12/1,12/2",
       "partial": false,
-      "progressPercent": 72,
+      "progressPercent": 74,
       "start": "2026-12-02T00:30:00+02:00",
       "restore": "2026-12-02T14:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ДАВИДА БУРЛЮКА ВУЛ., Кришталевий пров.",
       "partial": false,
-      "progressPercent": 93,
+      "progressPercent": 94,
       "start": "2026-12-01T11:30:00+02:00",
       "restore": "2026-12-02T12:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "БАЛТСЬКА ДОРОГА ВУЛ.,",
       "partial": false,
-      "progressPercent": 71,
+      "progressPercent": 73,
       "start": "2026-12-02T00:56:00+02:00",
       "restore": "2026-12-02T14:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 2,
       "address": "ДОЛИНСЬКА ВУЛ., 7-я Пересыпская, Нижний Большевик-6 Пересыпская",
       "partial": false,
-      "progressPercent": 71,
+      "progressPercent": 73,
       "start": "2026-12-02T00:56:00+02:00",
       "restore": "2026-12-02T14:00:00+02:00",
       "restoreKind": "planned",
@@ -59,7 +59,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-02T08:15:52.193Z"
+    "at": "2026-12-02T08:31:02.727Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
