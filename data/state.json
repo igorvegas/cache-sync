@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-02T09:15:52.430Z",
+  "lastUpdated": "2026-12-02T09:31:06.027Z",
   "outages": [
     {
       "id": "qt9e8w",
       "number": 1,
       "address": "ФРАНЦУЗЬКИЙ БУЛ., 12/1,12/2",
       "partial": false,
-      "progressPercent": 80,
+      "progressPercent": 82,
       "start": "2026-12-02T00:30:00+02:00",
       "restore": "2026-12-02T14:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ДАВИДА БУРЛЮКА ВУЛ., Кришталевий пров.",
       "partial": false,
-      "progressPercent": 97,
+      "progressPercent": 98,
       "start": "2026-12-01T11:30:00+02:00",
       "restore": "2026-12-02T12:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "БАЛТСЬКА ДОРОГА ВУЛ.,",
       "partial": false,
-      "progressPercent": 79,
+      "progressPercent": 81,
       "start": "2026-12-02T00:56:00+02:00",
       "restore": "2026-12-02T14:00:00+02:00",
       "restoreKind": "planned",
@@ -45,13 +45,26 @@
       "number": 2,
       "address": "ДОЛИНСЬКА ВУЛ., 7-я Пересыпская, Нижний Большевик-6 Пересыпская",
       "partial": false,
-      "progressPercent": 79,
+      "progressPercent": 81,
       "start": "2026-12-02T00:56:00+02:00",
       "restore": "2026-12-02T14:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "02.12.2026 00:56",
       "rawRestore": "02.12.2026 14:00"
+    },
+    {
+      "id": "1bca7o6",
+      "number": 1,
+      "address": "ПРОСЬОЛОЧНА ВУЛ., Обліпіхова",
+      "partial": false,
+      "progressPercent": 5,
+      "start": "2026-12-02T11:20:00+02:00",
+      "restore": "2026-12-02T15:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "02.12.2026 11:20",
+      "rawRestore": "02.12.2026 15:00"
     }
   ],
   "lastUpdateStatus": {
@@ -59,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-02T09:15:52.430Z"
+    "at": "2026-12-02T09:31:06.027Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
