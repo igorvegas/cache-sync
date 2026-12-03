@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-03T20:15:59.923Z",
+  "lastUpdated": "2026-12-03T20:31:01.214Z",
   "outages": [
     {
       "id": "1ws7hn5",
       "number": 1,
       "address": "МАЛЬОВНИЧА ВУЛ., Пишеніна",
       "partial": false,
-      "progressPercent": 89,
+      "progressPercent": 93,
       "start": "2026-12-03T16:30:00+02:00",
       "restore": "2026-12-03T23:00:00+02:00",
       "restoreKind": "planned",
@@ -39,6 +39,19 @@
       "restoreColor": null,
       "rawStart": "03.12.2026 15:45",
       "rawRestore": "03.12.2026 19:35"
+    },
+    {
+      "id": "1dpvc1h",
+      "number": 1,
+      "address": "ІТАЛІЙСЬКА ВУЛ., +Успенская+Троицкая+Вад.Корженко все час",
+      "partial": false,
+      "progressPercent": 4,
+      "start": "2026-12-03T22:10:00+02:00",
+      "restore": "2026-12-04T06:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "03.12.2026 22:10",
+      "rawRestore": "04.12.2026 06:00"
     }
   ],
   "lastUpdateStatus": {
@@ -46,7 +59,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-03T20:15:59.923Z"
+    "at": "2026-12-03T20:31:01.214Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
