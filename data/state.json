@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-03T14:15:49.758Z",
+  "lastUpdated": "2026-12-03T14:31:04.137Z",
   "outages": [
     {
       "id": "15sojpc",
       "number": 1,
       "address": "КНЯЗЯ ВОЛОДИМИРА ВЕЛИКОГО ПРОСП., 63-73/а",
       "partial": false,
-      "progressPercent": 25,
+      "progressPercent": 32,
       "start": "2026-12-03T15:20:00+02:00",
       "restore": "2026-12-03T19:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "МАРСЕЛЬСЬКА ВУЛ., 1-5",
       "partial": false,
-      "progressPercent": 25,
+      "progressPercent": 32,
       "start": "2026-12-03T15:20:00+02:00",
       "restore": "2026-12-03T19:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 3,
       "address": "БАХМУТСЬКА ВУЛ., частково;11 по 13 Суворовские линии",
       "partial": false,
-      "progressPercent": 25,
+      "progressPercent": 32,
       "start": "2026-12-03T15:20:00+02:00",
       "restore": "2026-12-03T19:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ЛЬВІВСЬКА ВУЛ., Давіда Бурлюка",
       "partial": false,
-      "progressPercent": 74,
+      "progressPercent": 78,
       "start": "2026-12-03T11:20:00+02:00",
       "restore": "2026-12-03T18:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ДЖЕВЕЦЬКОГО ПРОВ., Леонтовича",
       "partial": false,
-      "progressPercent": 10,
+      "progressPercent": 15,
       "start": "2026-12-03T15:45:00+02:00",
       "restore": "2026-12-03T21:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 2,
       "address": "ІТАЛІЙСЬКИЙ БУЛ., 1-11",
       "partial": false,
-      "progressPercent": 10,
+      "progressPercent": 15,
       "start": "2026-12-03T15:45:00+02:00",
       "restore": "2026-12-03T21:00:00+02:00",
       "restoreKind": "planned",
@@ -111,7 +111,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-03T14:15:49.758Z"
+    "at": "2026-12-03T14:31:04.137Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
