@@ -1,18 +1,44 @@
 {
-  "lastUpdated": "2026-12-03T10:15:53.226Z",
+  "lastUpdated": "2026-12-03T10:31:02.386Z",
   "outages": [
     {
       "id": "1aui37b",
       "number": 1,
       "address": "ЛЬВІВСЬКА ВУЛ., Давіда Бурлюка",
       "partial": false,
-      "progressPercent": 14,
+      "progressPercent": 18,
       "start": "2026-12-03T11:20:00+02:00",
       "restore": "2026-12-03T18:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "03.12.2026 11:20",
       "rawRestore": "03.12.2026 18:00"
+    },
+    {
+      "id": "ibhlze",
+      "number": 1,
+      "address": "МАГІСТРАЛЬНА ВУЛ., 118-124, Ангарська, 1-37",
+      "partial": false,
+      "progressPercent": 4,
+      "start": "2026-12-03T12:20:00+02:00",
+      "restore": "2026-12-03T17:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "03.12.2026 12:20",
+      "rawRestore": "03.12.2026 17:00"
+    },
+    {
+      "id": "bth4n3",
+      "number": 2,
+      "address": "ЗЛАКОВА ВУЛ., 27-31",
+      "partial": false,
+      "progressPercent": 4,
+      "start": "2026-12-03T12:20:00+02:00",
+      "restore": "2026-12-03T17:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "03.12.2026 12:20",
+      "rawRestore": "03.12.2026 17:00"
     }
   ],
   "lastUpdateStatus": {
@@ -20,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-03T10:15:53.226Z"
+    "at": "2026-12-03T10:31:02.386Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
