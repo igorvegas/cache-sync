@@ -1,25 +1,12 @@
 {
-  "lastUpdated": "2026-12-03T14:01:22.794Z",
+  "lastUpdated": "2026-12-03T14:15:49.758Z",
   "outages": [
     {
       "id": "15sojpc",
       "number": 1,
       "address": "КНЯЗЯ ВОЛОДИМИРА ВЕЛИКОГО ПРОСП., 63-73/а",
       "partial": false,
-      "progressPercent": 19,
-      "start": "2026-12-03T15:20:00+02:00",
-      "restore": "2026-12-03T19:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "03.12.2026 15:20",
-      "rawRestore": "03.12.2026 19:00"
-    },
-    {
-      "id": "17jdjna",
-      "number": 2,
-      "address": "БАХМУТСЬКА ВУЛ., частково;11 по 13 Суворовские линии",
-      "partial": false,
-      "progressPercent": 19,
+      "progressPercent": 25,
       "start": "2026-12-03T15:20:00+02:00",
       "restore": "2026-12-03T19:00:00+02:00",
       "restoreKind": "planned",
@@ -29,10 +16,23 @@
     },
     {
       "id": "1g0p0kf",
-      "number": 3,
+      "number": 2,
       "address": "МАРСЕЛЬСЬКА ВУЛ., 1-5",
       "partial": false,
-      "progressPercent": 19,
+      "progressPercent": 25,
+      "start": "2026-12-03T15:20:00+02:00",
+      "restore": "2026-12-03T19:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "03.12.2026 15:20",
+      "rawRestore": "03.12.2026 19:00"
+    },
+    {
+      "id": "17jdjna",
+      "number": 3,
+      "address": "БАХМУТСЬКА ВУЛ., частково;11 по 13 Суворовские линии",
+      "partial": false,
+      "progressPercent": 25,
       "start": "2026-12-03T15:20:00+02:00",
       "restore": "2026-12-03T19:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ЛЬВІВСЬКА ВУЛ., Давіда Бурлюка",
       "partial": false,
-      "progressPercent": 70,
+      "progressPercent": 74,
       "start": "2026-12-03T11:20:00+02:00",
       "restore": "2026-12-03T18:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ДЖЕВЕЦЬКОГО ПРОВ., Леонтовича",
       "partial": false,
-      "progressPercent": 5,
+      "progressPercent": 10,
       "start": "2026-12-03T15:45:00+02:00",
       "restore": "2026-12-03T21:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 2,
       "address": "ІТАЛІЙСЬКИЙ БУЛ., 1-11",
       "partial": false,
-      "progressPercent": 5,
+      "progressPercent": 10,
       "start": "2026-12-03T15:45:00+02:00",
       "restore": "2026-12-03T21:00:00+02:00",
       "restoreKind": "planned",
@@ -80,30 +80,30 @@
       "rawRestore": "03.12.2026 21:00"
     },
     {
-      "id": "bth4n3",
-      "number": 1,
-      "address": "ЗЛАКОВА ВУЛ., 27-31",
-      "partial": false,
-      "progressPercent": 79,
-      "start": "2026-12-03T12:20:00+02:00",
-      "restore": "2026-12-03T17:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "03.12.2026 12:20",
-      "rawRestore": "03.12.2026 17:00"
-    },
-    {
       "id": "ibhlze",
-      "number": 2,
+      "number": 1,
       "address": "МАГІСТРАЛЬНА ВУЛ., 118-124, Ангарська, 1-37",
       "partial": false,
-      "progressPercent": 79,
+      "progressPercent": 100,
       "start": "2026-12-03T12:20:00+02:00",
-      "restore": "2026-12-03T17:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-03T16:00:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "03.12.2026 12:20",
-      "rawRestore": "03.12.2026 17:00"
+      "rawRestore": "03.12.2026 16:00"
+    },
+    {
+      "id": "bth4n3",
+      "number": 2,
+      "address": "ЗЛАКОВА ВУЛ., 27-31",
+      "partial": false,
+      "progressPercent": 100,
+      "start": "2026-12-03T12:20:00+02:00",
+      "restore": "2026-12-03T16:00:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
+      "rawStart": "03.12.2026 12:20",
+      "rawRestore": "03.12.2026 16:00"
     }
   ],
   "lastUpdateStatus": {
@@ -111,7 +111,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-03T14:01:22.794Z"
+    "at": "2026-12-03T14:15:49.758Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
