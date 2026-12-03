@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-03T11:01:39.345Z",
+  "lastUpdated": "2026-12-03T11:16:08.687Z",
   "outages": [
     {
       "id": "1aui37b",
       "number": 1,
       "address": "ЛЬВІВСЬКА ВУЛ., Давіда Бурлюка",
       "partial": false,
-      "progressPercent": 25,
+      "progressPercent": 29,
       "start": "2026-12-03T11:20:00+02:00",
       "restore": "2026-12-03T18:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "МАГІСТРАЛЬНА ВУЛ., 118-124, Ангарська, 1-37",
       "partial": false,
-      "progressPercent": 15,
+      "progressPercent": 20,
       "start": "2026-12-03T12:20:00+02:00",
       "restore": "2026-12-03T17:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 2,
       "address": "ЗЛАКОВА ВУЛ., 27-31",
       "partial": false,
-      "progressPercent": 15,
+      "progressPercent": 20,
       "start": "2026-12-03T12:20:00+02:00",
       "restore": "2026-12-03T17:00:00+02:00",
       "restoreKind": "planned",
@@ -46,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-03T11:01:39.345Z"
+    "at": "2026-12-03T11:16:08.687Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
