@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-03T16:51:32.819Z",
+  "lastUpdated": "2026-12-03T17:01:41.671Z",
   "outages": [
     {
       "id": "1ws7hn5",
       "number": 1,
       "address": "МАЛЬОВНИЧА ВУЛ., Пишеніна",
       "partial": false,
-      "progressPercent": 67,
+      "progressPercent": 72,
       "start": "2026-12-03T16:30:00+02:00",
       "restore": "2026-12-03T20:00:00+02:00",
       "restoreKind": "planned",
@@ -15,9 +15,9 @@
       "rawRestore": "03.12.2026 20:00"
     },
     {
-      "id": "17jdjna",
+      "id": "15sojpc",
       "number": 1,
-      "address": "БАХМУТСЬКА ВУЛ., частково;11 по 13 Суворовские линии",
+      "address": "КНЯЗЯ ВОЛОДИМИРА ВЕЛИКОГО ПРОСП., 63-73/а",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-03T15:20:00+02:00",
@@ -41,9 +41,9 @@
       "rawRestore": "03.12.2026 16:40"
     },
     {
-      "id": "15sojpc",
+      "id": "17jdjna",
       "number": 3,
-      "address": "КНЯЗЯ ВОЛОДИМИРА ВЕЛИКОГО ПРОСП., 63-73/а",
+      "address": "БАХМУТСЬКА ВУЛ., частково;11 по 13 Суворовские линии",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-03T15:20:00+02:00",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "ІТАЛІЙСЬКИЙ БУЛ., 1-11",
       "partial": false,
-      "progressPercent": 59,
+      "progressPercent": 62,
       "start": "2026-12-03T15:45:00+02:00",
       "restore": "2026-12-03T21:00:00+02:00",
       "restoreKind": "planned",
@@ -84,39 +84,13 @@
       "number": 2,
       "address": "ДЖЕВЕЦЬКОГО ПРОВ., Леонтовича",
       "partial": false,
-      "progressPercent": 59,
+      "progressPercent": 62,
       "start": "2026-12-03T15:45:00+02:00",
       "restore": "2026-12-03T21:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "03.12.2026 15:45",
       "rawRestore": "03.12.2026 21:00"
-    },
-    {
-      "id": "bth4n3",
-      "number": 1,
-      "address": "ЗЛАКОВА ВУЛ., 27-31",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-03T12:20:00+02:00",
-      "restore": "2026-12-03T16:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "03.12.2026 12:20",
-      "rawRestore": "03.12.2026 16:00"
-    },
-    {
-      "id": "ibhlze",
-      "number": 2,
-      "address": "МАГІСТРАЛЬНА ВУЛ., 118-124, Ангарська, 1-37",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-03T12:20:00+02:00",
-      "restore": "2026-12-03T16:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "03.12.2026 12:20",
-      "rawRestore": "03.12.2026 16:00"
     }
   ],
   "lastUpdateStatus": {
@@ -124,7 +98,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-03T16:51:32.819Z"
+    "at": "2026-12-03T17:01:41.671Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
