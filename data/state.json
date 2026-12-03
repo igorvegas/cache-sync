@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-03T19:46:02.612Z",
+  "lastUpdated": "2026-12-03T20:01:58.374Z",
   "outages": [
     {
       "id": "1ws7hn5",
       "number": 1,
       "address": "МАЛЬОВНИЧА ВУЛ., Пишеніна",
       "partial": false,
-      "progressPercent": 81,
+      "progressPercent": 85,
       "start": "2026-12-03T16:30:00+02:00",
       "restore": "2026-12-03T23:00:00+02:00",
       "restoreKind": "planned",
@@ -46,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-03T19:46:02.612Z"
+    "at": "2026-12-03T20:01:58.374Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
