@@ -1,51 +1,25 @@
 {
-  "lastUpdated": "2026-12-03T20:31:01.214Z",
+  "lastUpdated": "2026-12-03T20:45:52.993Z",
   "outages": [
     {
       "id": "1ws7hn5",
       "number": 1,
       "address": "МАЛЬОВНИЧА ВУЛ., Пишеніна",
       "partial": false,
-      "progressPercent": 93,
+      "progressPercent": 100,
       "start": "2026-12-03T16:30:00+02:00",
-      "restore": "2026-12-03T23:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-03T22:30:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "03.12.2026 16:30",
-      "rawRestore": "03.12.2026 23:00"
-    },
-    {
-      "id": "pvrsbj",
-      "number": 1,
-      "address": "ДЖЕВЕЦЬКОГО ПРОВ., Леонтовича",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-03T15:45:00+02:00",
-      "restore": "2026-12-03T19:35:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "03.12.2026 15:45",
-      "rawRestore": "03.12.2026 19:35"
-    },
-    {
-      "id": "1hz6vks",
-      "number": 2,
-      "address": "ІТАЛІЙСЬКИЙ БУЛ., 1-11",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-03T15:45:00+02:00",
-      "restore": "2026-12-03T19:35:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "03.12.2026 15:45",
-      "rawRestore": "03.12.2026 19:35"
+      "rawRestore": "03.12.2026 22:30"
     },
     {
       "id": "1dpvc1h",
       "number": 1,
       "address": "ІТАЛІЙСЬКА ВУЛ., +Успенская+Троицкая+Вад.Корженко все час",
       "partial": false,
-      "progressPercent": 4,
+      "progressPercent": 8,
       "start": "2026-12-03T22:10:00+02:00",
       "restore": "2026-12-04T06:00:00+02:00",
       "restoreKind": "planned",
@@ -59,7 +33,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-03T20:31:01.214Z"
+    "at": "2026-12-03T20:45:52.993Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
