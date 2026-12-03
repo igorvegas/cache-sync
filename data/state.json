@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-03T23:16:16.113Z",
+  "lastUpdated": "2026-12-03T23:31:10.655Z",
   "outages": [
     {
       "id": "rrkrqe",
       "number": 1,
       "address": "ІВАНА І ЮРІЯ ЛИП ВУЛ.,",
       "partial": false,
-      "progressPercent": 5,
+      "progressPercent": 10,
       "start": "2026-12-04T01:00:00+02:00",
       "restore": "2026-12-04T06:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "ЄВГЕНА ТАНЦЮРИ ВУЛ.,",
       "partial": false,
-      "progressPercent": 5,
+      "progressPercent": 10,
       "start": "2026-12-04T01:00:00+02:00",
       "restore": "2026-12-04T06:00:00+02:00",
       "restoreKind": "planned",
@@ -28,24 +28,11 @@
       "rawRestore": "04.12.2026 06:00"
     },
     {
-      "id": "1ws7hn5",
-      "number": 1,
-      "address": "МАЛЬОВНИЧА ВУЛ., Пишеніна",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-03T16:30:00+02:00",
-      "restore": "2026-12-03T22:30:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "03.12.2026 16:30",
-      "rawRestore": "03.12.2026 22:30"
-    },
-    {
       "id": "1dpvc1h",
       "number": 1,
       "address": "ІТАЛІЙСЬКА ВУЛ., +Успенская+Троицкая+Вад.Корженко все час",
       "partial": false,
-      "progressPercent": 40,
+      "progressPercent": 43,
       "start": "2026-12-03T22:10:00+02:00",
       "restore": "2026-12-04T06:00:00+02:00",
       "restoreKind": "planned",
@@ -59,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-03T23:16:16.113Z"
+    "at": "2026-12-03T23:31:10.655Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
