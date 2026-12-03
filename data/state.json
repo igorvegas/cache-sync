@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-03T09:31:08.502Z",
+  "lastUpdated": "2026-12-03T09:45:58.568Z",
   "outages": [
     {
       "id": "1aui37b",
       "number": 1,
       "address": "ЛЬВІВСЬКА ВУЛ., Давіда Бурлюка",
       "partial": false,
-      "progressPercent": 3,
+      "progressPercent": 6,
       "start": "2026-12-03T11:20:00+02:00",
       "restore": "2026-12-03T18:00:00+02:00",
       "restoreKind": "planned",
@@ -20,7 +20,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-03T09:31:08.502Z"
+    "at": "2026-12-03T09:45:58.568Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
