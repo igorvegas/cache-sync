@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-04T13:01:13.721Z",
+  "lastUpdated": "2026-12-04T13:16:25.088Z",
   "outages": [
     {
       "id": "vv2g5w",
       "number": 1,
       "address": "ЄВГЕН ЧИКАЛЕНКО ВУЛ.",
       "partial": true,
-      "progressPercent": 80,
+      "progressPercent": 85,
       "start": "2026-12-04T11:00:00+02:00",
       "restore": "2026-12-04T16:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ОЛЕКСАНДРА СВІЩА ВУЛ., Скісна,М*ясоєдівська",
       "partial": true,
-      "progressPercent": 82,
+      "progressPercent": 87,
       "start": "2026-12-04T10:35:00+02:00",
       "restore": "2026-12-04T16:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ІТАЛІЙСЬКА ВУЛ., +Успенская+Троицкая+Вад.Корженко все час",
       "partial": false,
-      "progressPercent": 77,
+      "progressPercent": 78,
       "start": "2026-12-03T22:10:00+02:00",
       "restore": "2026-12-04T20:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "ПАЛУБНА ВУЛ., Адмиральський пр.",
       "partial": true,
-      "progressPercent": 8,
+      "progressPercent": 16,
       "start": "2026-12-04T14:45:00+02:00",
       "restore": "2026-12-04T18:00:00+02:00",
       "restoreKind": "planned",
@@ -85,7 +85,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-04T13:01:13.721Z"
+    "at": "2026-12-04T13:16:25.088Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
