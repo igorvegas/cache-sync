@@ -1,25 +1,12 @@
 {
-  "lastUpdated": "2026-12-04T16:45:52.034Z",
+  "lastUpdated": "2026-12-04T17:01:25.068Z",
   "outages": [
-    {
-      "id": "kjlb3k",
-      "number": 1,
-      "address": "ОЛЕКСАНДРА СВІЩА ВУЛ., Скісна,М*ясоєдівська",
-      "partial": true,
-      "progressPercent": 100,
-      "start": "2026-12-04T10:35:00+02:00",
-      "restore": "2026-12-04T15:55:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "04.12.2026 10:35",
-      "rawRestore": "04.12.2026 15:55"
-    },
     {
       "id": "xcf24w",
       "number": 1,
       "address": "ІВАНА І ЮРІЯ ЛИП ВУЛ., Ак.Філатова",
       "partial": true,
-      "progressPercent": 25,
+      "progressPercent": 31,
       "start": "2026-12-04T17:40:00+02:00",
       "restore": "2026-12-04T22:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +32,7 @@
       "number": 1,
       "address": "НЕЗАЛЕЖНОСТІ ВУЛ., Фонтанська дор.",
       "partial": true,
-      "progressPercent": 67,
+      "progressPercent": 74,
       "start": "2026-12-04T16:15:00+02:00",
       "restore": "2026-12-04T20:00:00+02:00",
       "restoreKind": "planned",
@@ -72,7 +59,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-04T16:45:52.034Z"
+    "at": "2026-12-04T17:01:25.068Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
