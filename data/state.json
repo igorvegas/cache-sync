@@ -1,38 +1,38 @@
 {
-  "lastUpdated": "2026-12-04T13:45:49.828Z",
+  "lastUpdated": "2026-12-04T14:01:19.296Z",
   "outages": [
     {
       "id": "vv2g5w",
       "number": 1,
       "address": "ЄВГЕН ЧИКАЛЕНКО ВУЛ.",
       "partial": true,
-      "progressPercent": 95,
+      "progressPercent": 100,
       "start": "2026-12-04T11:00:00+02:00",
-      "restore": "2026-12-04T16:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-04T15:20:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "04.12.2026 11:00",
-      "rawRestore": "04.12.2026 16:00"
+      "rawRestore": "04.12.2026 15:20"
     },
     {
       "id": "kjlb3k",
       "number": 1,
       "address": "ОЛЕКСАНДРА СВІЩА ВУЛ., Скісна,М*ясоєдівська",
       "partial": true,
-      "progressPercent": 96,
+      "progressPercent": 100,
       "start": "2026-12-04T10:35:00+02:00",
-      "restore": "2026-12-04T16:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-04T15:55:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "04.12.2026 10:35",
-      "rawRestore": "04.12.2026 16:00"
+      "rawRestore": "04.12.2026 15:55"
     },
     {
       "id": "1dpvc1h",
       "number": 1,
       "address": "ІТАЛІЙСЬКА ВУЛ., +Успенская+Троицкая+Вад.Корженко все час",
       "partial": false,
-      "progressPercent": 81,
+      "progressPercent": 82,
       "start": "2026-12-03T22:10:00+02:00",
       "restore": "2026-12-04T20:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "ПАЛУБНА ВУЛ., Адмиральський пр.",
       "partial": true,
-      "progressPercent": 31,
+      "progressPercent": 39,
       "start": "2026-12-04T14:45:00+02:00",
       "restore": "2026-12-04T18:00:00+02:00",
       "restoreKind": "planned",
@@ -85,7 +85,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-04T13:45:49.828Z"
+    "at": "2026-12-04T14:01:19.296Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
