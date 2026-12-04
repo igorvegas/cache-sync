@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T15:15:56.715Z",
+  "lastUpdated": "2026-12-04T15:31:52.897Z",
   "outages": [
     {
       "id": "vv2g5w",
@@ -32,46 +32,20 @@
       "number": 1,
       "address": "ІТАЛІЙСЬКА ВУЛ., +Успенская+Троицкая+Вад.Корженко все час",
       "partial": false,
-      "progressPercent": 87,
+      "progressPercent": 100,
       "start": "2026-12-03T22:10:00+02:00",
-      "restore": "2026-12-04T20:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-04T17:10:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "03.12.2026 22:10",
-      "rawRestore": "04.12.2026 20:00"
-    },
-    {
-      "id": "1eyd5ul",
-      "number": 1,
-      "address": "ЛУЗАНІВКА Ж/М,",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-04T10:00:00+02:00",
-      "restore": "2026-12-04T14:30:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "04.12.2026 10:00",
-      "rawRestore": "04.12.2026 14:30"
-    },
-    {
-      "id": "k2gyf8",
-      "number": 2,
-      "address": "МИКОЛАЇВСЬКА ДОРОГА ВУЛ., 303-Б",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-04T10:00:00+02:00",
-      "restore": "2026-12-04T14:30:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "04.12.2026 10:00",
-      "rawRestore": "04.12.2026 14:30"
+      "rawRestore": "04.12.2026 17:10"
     },
     {
       "id": "j6ml56",
       "number": 1,
       "address": "НЕЗАЛЕЖНОСТІ ВУЛ., Фонтанська дор.",
       "partial": true,
-      "progressPercent": 27,
+      "progressPercent": 34,
       "start": "2026-12-04T16:15:00+02:00",
       "restore": "2026-12-04T20:00:00+02:00",
       "restoreKind": "planned",
@@ -84,13 +58,13 @@
       "number": 1,
       "address": "ПАЛУБНА ВУЛ., Адмиральський пр.",
       "partial": true,
-      "progressPercent": 77,
+      "progressPercent": 100,
       "start": "2026-12-04T14:45:00+02:00",
-      "restore": "2026-12-04T18:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-04T17:25:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "04.12.2026 14:45",
-      "rawRestore": "04.12.2026 18:00"
+      "rawRestore": "04.12.2026 17:25"
     }
   ],
   "lastUpdateStatus": {
@@ -98,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-04T15:15:56.715Z"
+    "at": "2026-12-04T15:31:52.897Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
