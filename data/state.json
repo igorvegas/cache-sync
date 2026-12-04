@@ -1,12 +1,25 @@
 {
-  "lastUpdated": "2026-12-04T08:31:25.672Z",
+  "lastUpdated": "2026-12-04T08:45:48.382Z",
   "outages": [
+    {
+      "id": "kjlb3k",
+      "number": 1,
+      "address": "ОЛЕКСАНДРА СВІЩА ВУЛ., Скісна,М*ясоєдівська",
+      "partial": true,
+      "progressPercent": 3,
+      "start": "2026-12-04T10:35:00+02:00",
+      "restore": "2026-12-04T16:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "04.12.2026 10:35",
+      "rawRestore": "04.12.2026 16:00"
+    },
     {
       "id": "1dpvc1h",
       "number": 1,
       "address": "ІТАЛІЙСЬКА ВУЛ., +Успенская+Троицкая+Вад.Корженко все час",
       "partial": false,
-      "progressPercent": 89,
+      "progressPercent": 91,
       "start": "2026-12-03T22:10:00+02:00",
       "restore": "2026-12-04T12:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +32,7 @@
       "number": 1,
       "address": "ЛУЗАНІВКА Ж/М,",
       "partial": false,
-      "progressPercent": 7,
+      "progressPercent": 10,
       "start": "2026-12-04T10:00:00+02:00",
       "restore": "2026-12-04T18:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +45,7 @@
       "number": 2,
       "address": "МИКОЛАЇВСЬКА ДОРОГА ВУЛ., 303-Б",
       "partial": false,
-      "progressPercent": 7,
+      "progressPercent": 10,
       "start": "2026-12-04T10:00:00+02:00",
       "restore": "2026-12-04T18:00:00+02:00",
       "restoreKind": "planned",
@@ -46,7 +59,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-04T08:31:25.672Z"
+    "at": "2026-12-04T08:45:48.382Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
