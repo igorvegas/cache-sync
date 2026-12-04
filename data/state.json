@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-04T20:45:48.825Z",
+  "lastUpdated": "2026-12-04T21:01:12.636Z",
   "outages": [
     {
       "id": "14v1f08",
       "number": 1,
       "address": "ІВАНА І ЮРІЯ ЛИП ВУЛ., Ак.Філатова,Космонавтів",
       "partial": true,
-      "progressPercent": 43,
+      "progressPercent": 45,
       "start": "2026-12-04T17:40:00+02:00",
       "restore": "2026-12-05T05:30:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "АГРОНОМІЧНА ВУЛ., Слобідка частково",
       "partial": false,
-      "progressPercent": 35,
+      "progressPercent": 40,
       "start": "2026-12-04T21:00:00+02:00",
       "restore": "2026-12-05T02:00:00+02:00",
       "restoreKind": "planned",
@@ -33,7 +33,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-04T20:45:48.825Z"
+    "at": "2026-12-04T21:01:12.636Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
