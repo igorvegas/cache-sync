@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T14:31:14.770Z",
+  "lastUpdated": "2026-12-04T14:45:53.694Z",
   "outages": [
     {
       "id": "vv2g5w",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ІТАЛІЙСЬКА ВУЛ., +Успенская+Троицкая+Вад.Корженко все час",
       "partial": false,
-      "progressPercent": 84,
+      "progressPercent": 85,
       "start": "2026-12-03T22:10:00+02:00",
       "restore": "2026-12-04T20:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "НЕЗАЛЕЖНОСТІ ВУЛ., Фонтанська дор.",
       "partial": true,
-      "progressPercent": 7,
+      "progressPercent": 14,
       "start": "2026-12-04T16:15:00+02:00",
       "restore": "2026-12-04T20:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 1,
       "address": "ПАЛУБНА ВУЛ., Адмиральський пр.",
       "partial": true,
-      "progressPercent": 54,
+      "progressPercent": 62,
       "start": "2026-12-04T14:45:00+02:00",
       "restore": "2026-12-04T18:00:00+02:00",
       "restoreKind": "planned",
@@ -98,7 +98,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-04T14:31:14.770Z"
+    "at": "2026-12-04T14:45:53.694Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
