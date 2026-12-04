@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-04T09:45:52.552Z",
+  "lastUpdated": "2026-12-04T10:01:47.668Z",
   "outages": [
     {
       "id": "vv2g5w",
       "number": 1,
       "address": "ЄВГЕН ЧИКАЛЕНКО ВУЛ.",
       "partial": true,
-      "progressPercent": 15,
+      "progressPercent": 21,
       "start": "2026-12-04T11:00:00+02:00",
       "restore": "2026-12-04T16:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ОЛЕКСАНДРА СВІЩА ВУЛ., Скісна,М*ясоєдівська",
       "partial": true,
-      "progressPercent": 22,
+      "progressPercent": 27,
       "start": "2026-12-04T10:35:00+02:00",
       "restore": "2026-12-04T16:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ІТАЛІЙСЬКА ВУЛ., +Успенская+Троицкая+Вад.Корженко все час",
       "partial": false,
-      "progressPercent": 98,
+      "progressPercent": 100,
       "start": "2026-12-03T22:10:00+02:00",
       "restore": "2026-12-04T12:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ЛУЗАНІВКА Ж/М,",
       "partial": false,
-      "progressPercent": 22,
+      "progressPercent": 25,
       "start": "2026-12-04T10:00:00+02:00",
       "restore": "2026-12-04T18:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "МИКОЛАЇВСЬКА ДОРОГА ВУЛ., 303-Б",
       "partial": false,
-      "progressPercent": 22,
+      "progressPercent": 25,
       "start": "2026-12-04T10:00:00+02:00",
       "restore": "2026-12-04T18:00:00+02:00",
       "restoreKind": "planned",
@@ -72,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-04T09:45:52.552Z"
+    "at": "2026-12-04T10:01:47.668Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
