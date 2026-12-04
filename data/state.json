@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-04T18:21:50.147Z",
+  "lastUpdated": "2026-12-04T18:31:03.275Z",
   "outages": [
     {
       "id": "14v1f08",
       "number": 1,
       "address": "ІВАНА І ЮРІЯ ЛИП ВУЛ., Ак.Філатова,Космонавтів",
       "partial": true,
-      "progressPercent": 62,
+      "progressPercent": 66,
       "start": "2026-12-04T17:40:00+02:00",
       "restore": "2026-12-04T22:00:00+02:00",
       "restoreKind": "planned",
@@ -26,19 +26,6 @@
       "restoreColor": "#60b6d9",
       "rawStart": "04.12.2026 16:15",
       "rawRestore": "04.12.2026 20:00"
-    },
-    {
-      "id": "be07rm",
-      "number": 1,
-      "address": "ПАЛУБНА ВУЛ., Адмиральський пр.",
-      "partial": true,
-      "progressPercent": 100,
-      "start": "2026-12-04T14:45:00+02:00",
-      "restore": "2026-12-04T17:25:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "04.12.2026 14:45",
-      "rawRestore": "04.12.2026 17:25"
     }
   ],
   "lastUpdateStatus": {
@@ -46,7 +33,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-04T18:21:50.147Z"
+    "at": "2026-12-04T18:31:03.275Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
