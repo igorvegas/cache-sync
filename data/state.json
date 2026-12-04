@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-04T19:31:51.604Z",
+  "lastUpdated": "2026-12-04T19:45:48.767Z",
   "outages": [
     {
       "id": "14v1f08",
       "number": 1,
       "address": "ІВАНА І ЮРІЯ ЛИП ВУЛ., Ак.Філатова,Космонавтів",
       "partial": true,
-      "progressPercent": 89,
+      "progressPercent": 95,
       "start": "2026-12-04T17:40:00+02:00",
       "restore": "2026-12-04T22:00:00+02:00",
       "restoreKind": "planned",
@@ -20,7 +20,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-04T19:31:51.604Z"
+    "at": "2026-12-04T19:45:48.767Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
