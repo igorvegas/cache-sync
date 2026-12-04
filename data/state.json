@@ -1,18 +1,44 @@
 {
-  "lastUpdated": "2026-12-04T08:01:16.236Z",
+  "lastUpdated": "2026-12-04T08:15:50.851Z",
   "outages": [
     {
       "id": "1dpvc1h",
       "number": 1,
       "address": "ІТАЛІЙСЬКА ВУЛ., +Успенская+Троицкая+Вад.Корженко все час",
       "partial": false,
-      "progressPercent": 86,
+      "progressPercent": 87,
       "start": "2026-12-03T22:10:00+02:00",
       "restore": "2026-12-04T12:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "03.12.2026 22:10",
       "rawRestore": "04.12.2026 12:00"
+    },
+    {
+      "id": "1eyd5ul",
+      "number": 1,
+      "address": "ЛУЗАНІВКА Ж/М,",
+      "partial": false,
+      "progressPercent": 3,
+      "start": "2026-12-04T10:00:00+02:00",
+      "restore": "2026-12-04T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "04.12.2026 10:00",
+      "rawRestore": "04.12.2026 18:00"
+    },
+    {
+      "id": "k2gyf8",
+      "number": 2,
+      "address": "МИКОЛАЇВСЬКА ДОРОГА ВУЛ., 303-Б",
+      "partial": false,
+      "progressPercent": 3,
+      "start": "2026-12-04T10:00:00+02:00",
+      "restore": "2026-12-04T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "04.12.2026 10:00",
+      "rawRestore": "04.12.2026 18:00"
     }
   ],
   "lastUpdateStatus": {
@@ -20,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-04T08:01:16.236Z"
+    "at": "2026-12-04T08:15:50.851Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
