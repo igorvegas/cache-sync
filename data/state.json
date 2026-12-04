@@ -1,38 +1,38 @@
 {
-  "lastUpdated": "2026-12-04T02:31:05.375Z",
+  "lastUpdated": "2026-12-04T02:45:50.496Z",
   "outages": [
     {
       "id": "rrkrqe",
       "number": 1,
       "address": "ІВАНА І ЮРІЯ ЛИП ВУЛ.,",
       "partial": false,
-      "progressPercent": 70,
+      "progressPercent": 100,
       "start": "2026-12-04T01:00:00+02:00",
-      "restore": "2026-12-04T06:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-04T04:40:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "04.12.2026 01:00",
-      "rawRestore": "04.12.2026 06:00"
+      "rawRestore": "04.12.2026 04:40"
     },
     {
       "id": "lu5qcc",
       "number": 2,
       "address": "ЄВГЕНА ТАНЦЮРИ ВУЛ.,",
       "partial": false,
-      "progressPercent": 70,
+      "progressPercent": 100,
       "start": "2026-12-04T01:00:00+02:00",
-      "restore": "2026-12-04T06:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-04T04:40:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "04.12.2026 01:00",
-      "rawRestore": "04.12.2026 06:00"
+      "rawRestore": "04.12.2026 04:40"
     },
     {
       "id": "1dpvc1h",
       "number": 1,
       "address": "ІТАЛІЙСЬКА ВУЛ., +Успенская+Троицкая+Вад.Корженко все час",
       "partial": false,
-      "progressPercent": 81,
+      "progressPercent": 84,
       "start": "2026-12-03T22:10:00+02:00",
       "restore": "2026-12-04T06:00:00+02:00",
       "restoreKind": "planned",
@@ -46,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-04T02:31:05.375Z"
+    "at": "2026-12-04T02:45:50.496Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
