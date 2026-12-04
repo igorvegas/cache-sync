@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T04:45:43.839Z",
+  "lastUpdated": "2026-12-04T05:01:39.536Z",
   "outages": [
     {
       "id": "rrkrqe",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ІТАЛІЙСЬКА ВУЛ., +Успенская+Троицкая+Вад.Корженко все час",
       "partial": false,
-      "progressPercent": 62,
+      "progressPercent": 64,
       "start": "2026-12-03T22:10:00+02:00",
       "restore": "2026-12-04T12:00:00+02:00",
       "restoreKind": "planned",
@@ -46,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-04T04:45:43.839Z"
+    "at": "2026-12-04T05:01:39.536Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
