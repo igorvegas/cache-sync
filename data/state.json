@@ -1,19 +1,6 @@
 {
-  "lastUpdated": "2026-12-04T16:15:52.576Z",
+  "lastUpdated": "2026-12-04T16:31:11.738Z",
   "outages": [
-    {
-      "id": "vv2g5w",
-      "number": 1,
-      "address": "ЄВГЕН ЧИКАЛЕНКО ВУЛ.",
-      "partial": true,
-      "progressPercent": 100,
-      "start": "2026-12-04T11:00:00+02:00",
-      "restore": "2026-12-04T15:20:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "04.12.2026 11:00",
-      "rawRestore": "04.12.2026 15:20"
-    },
     {
       "id": "kjlb3k",
       "number": 1,
@@ -32,7 +19,7 @@
       "number": 1,
       "address": "ІВАНА І ЮРІЯ ЛИП ВУЛ., Ак.Філатова",
       "partial": true,
-      "progressPercent": 14,
+      "progressPercent": 20,
       "start": "2026-12-04T17:40:00+02:00",
       "restore": "2026-12-04T22:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +45,7 @@
       "number": 1,
       "address": "НЕЗАЛЕЖНОСТІ ВУЛ., Фонтанська дор.",
       "partial": true,
-      "progressPercent": 54,
+      "progressPercent": 61,
       "start": "2026-12-04T16:15:00+02:00",
       "restore": "2026-12-04T20:00:00+02:00",
       "restoreKind": "planned",
@@ -85,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-04T16:15:52.576Z"
+    "at": "2026-12-04T16:31:11.738Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
