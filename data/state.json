@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-05T20:46:05.749Z",
+  "lastUpdated": "2026-12-05T21:01:06.120Z",
   "outages": [
     {
       "id": "fthu8u",
       "number": 1,
       "address": "ІВАНА І ЮРІЯ ЛИП ВУЛ., 11-13, Героїв Крут Є.Танцюри частково",
       "partial": false,
-      "progressPercent": 83,
+      "progressPercent": 86,
       "start": "2026-12-05T16:50:00+02:00",
       "restore": "2026-12-05T23:59:00+02:00",
       "restoreKind": "planned",
@@ -26,6 +26,19 @@
       "restoreColor": "#60b6d9",
       "rawStart": "05.12.2026 12:00",
       "rawRestore": "06.12.2026 21:00"
+    },
+    {
+      "id": "b8ucql",
+      "number": 1,
+      "address": "38-А ЛІНІЯ ВУЛ., 43-у Лінію,Пісочна,Соляна,Міцкевича",
+      "partial": false,
+      "progressPercent": 1,
+      "start": "2026-12-05T22:50:00+02:00",
+      "restore": "2026-12-06T13:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "05.12.2026 22:50",
+      "rawRestore": "06.12.2026 13:00"
     }
   ],
   "lastUpdateStatus": {
@@ -33,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-05T20:46:05.749Z"
+    "at": "2026-12-05T21:01:06.120Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
