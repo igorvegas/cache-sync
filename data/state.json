@@ -1,25 +1,12 @@
 {
-  "lastUpdated": "2026-12-05T15:46:12.564Z",
+  "lastUpdated": "2026-12-05T16:01:11.691Z",
   "outages": [
-    {
-      "id": "erdy3a",
-      "number": 1,
-      "address": "ГЕРОЇВ КРУТ ВУЛ., 17-25",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-05T10:50:00+02:00",
-      "restore": "2026-12-05T14:50:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "05.12.2026 10:50",
-      "rawRestore": "05.12.2026 14:50"
-    },
     {
       "id": "fthu8u",
       "number": 1,
       "address": "ІВАНА І ЮРІЯ ЛИП ВУЛ., 11-13, Героїв Крут Є.Танцюри частково",
       "partial": false,
-      "progressPercent": 13,
+      "progressPercent": 17,
       "start": "2026-12-05T16:50:00+02:00",
       "restore": "2026-12-05T23:59:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +32,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО,",
       "partial": false,
-      "progressPercent": 17,
+      "progressPercent": 18,
       "start": "2026-12-05T12:00:00+02:00",
       "restore": "2026-12-06T21:00:00+02:00",
       "restoreKind": "planned",
@@ -59,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-05T15:46:12.564Z"
+    "at": "2026-12-05T16:01:11.691Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
