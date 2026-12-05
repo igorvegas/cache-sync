@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T13:31:00.506Z",
+  "lastUpdated": "2026-12-05T13:45:56.250Z",
   "outages": [
     {
       "id": "erdy3a",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "АРТУРА САВЕЛЬЄВА ВУЛ., вул.Академічна",
       "partial": false,
-      "progressPercent": 74,
+      "progressPercent": 78,
       "start": "2026-12-05T11:20:00+02:00",
       "restore": "2026-12-05T17:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО,",
       "partial": false,
-      "progressPercent": 39,
+      "progressPercent": 42,
       "start": "2026-12-05T12:00:00+02:00",
       "restore": "2026-12-05T21:00:00+02:00",
       "restoreKind": "planned",
@@ -46,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-05T13:31:00.506Z"
+    "at": "2026-12-05T13:45:56.250Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
