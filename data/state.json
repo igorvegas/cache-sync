@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T22:15:52.826Z",
+  "lastUpdated": "2026-12-05T22:31:11.305Z",
   "outages": [
     {
       "id": "fthu8u",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО,",
       "partial": false,
-      "progressPercent": 37,
+      "progressPercent": 38,
       "start": "2026-12-05T12:00:00+02:00",
       "restore": "2026-12-06T21:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "38-А ЛІНІЯ ВУЛ., 43-у Лінію,Пісочна,Соляна,Міцкевича",
       "partial": false,
-      "progressPercent": 10,
+      "progressPercent": 12,
       "start": "2026-12-05T22:50:00+02:00",
       "restore": "2026-12-06T13:00:00+02:00",
       "restoreKind": "planned",
@@ -46,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-05T22:15:52.826Z"
+    "at": "2026-12-05T22:31:11.305Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
