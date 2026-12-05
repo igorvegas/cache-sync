@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-05T09:01:09.830Z",
+  "lastUpdated": "2026-12-05T09:15:48.553Z",
   "outages": [
     {
       "id": "erdy3a",
       "number": 1,
       "address": "ГЕРОЇВ КРУТ ВУЛ., 17-25",
       "partial": false,
-      "progressPercent": 3,
+      "progressPercent": 6,
       "start": "2026-12-05T10:50:00+02:00",
       "restore": "2026-12-05T18:00:00+02:00",
       "restoreKind": "planned",
@@ -20,7 +20,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-05T09:01:09.830Z"
+    "at": "2026-12-05T09:15:48.553Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
