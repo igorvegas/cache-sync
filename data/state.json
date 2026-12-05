@@ -1,25 +1,25 @@
 {
-  "lastUpdated": "2026-12-05T12:45:55.780Z",
+  "lastUpdated": "2026-12-05T13:01:12.530Z",
   "outages": [
     {
       "id": "erdy3a",
       "number": 1,
       "address": "ГЕРОЇВ КРУТ ВУЛ., 17-25",
       "partial": false,
-      "progressPercent": 55,
+      "progressPercent": 100,
       "start": "2026-12-05T10:50:00+02:00",
-      "restore": "2026-12-05T18:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-05T14:50:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "05.12.2026 10:50",
-      "rawRestore": "05.12.2026 18:00"
+      "rawRestore": "05.12.2026 14:50"
     },
     {
       "id": "189msr",
       "number": 1,
       "address": "АРТУРА САВЕЛЬЄВА ВУЛ., вул.Академічна",
       "partial": false,
-      "progressPercent": 61,
+      "progressPercent": 65,
       "start": "2026-12-05T11:20:00+02:00",
       "restore": "2026-12-05T17:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО,",
       "partial": false,
-      "progressPercent": 31,
+      "progressPercent": 34,
       "start": "2026-12-05T12:00:00+02:00",
       "restore": "2026-12-05T21:00:00+02:00",
       "restoreKind": "planned",
@@ -46,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-05T12:45:55.780Z"
+    "at": "2026-12-05T13:01:12.530Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
