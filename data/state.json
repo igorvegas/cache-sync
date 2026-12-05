@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-05T17:15:49.271Z",
+  "lastUpdated": "2026-12-05T17:31:03.330Z",
   "outages": [
     {
       "id": "fthu8u",
       "number": 1,
       "address": "ІВАНА І ЮРІЯ ЛИП ВУЛ., 11-13, Героїв Крут Є.Танцюри частково",
       "partial": false,
-      "progressPercent": 34,
+      "progressPercent": 38,
       "start": "2026-12-05T16:50:00+02:00",
       "restore": "2026-12-05T23:59:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО,",
       "partial": false,
-      "progressPercent": 22,
+      "progressPercent": 23,
       "start": "2026-12-05T12:00:00+02:00",
       "restore": "2026-12-06T21:00:00+02:00",
       "restoreKind": "planned",
@@ -59,7 +59,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-05T17:15:49.271Z"
+    "at": "2026-12-05T17:31:03.330Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
