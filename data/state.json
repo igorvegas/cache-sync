@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-06T19:31:03.813Z",
+  "lastUpdated": "2026-12-06T19:45:47.348Z",
   "outages": [
     {
       "id": "c2083w",
       "number": 1,
       "address": "ВИСОКИЙ ПРОВ., 2,4,6,Мих.Болтенко частк",
       "partial": false,
-      "progressPercent": 85,
+      "progressPercent": 87,
       "start": "2026-12-06T01:00:00+02:00",
       "restore": "2026-12-07T01:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "АГРОНОМІЧНА ВУЛ., Слобідка частково",
       "partial": false,
-      "progressPercent": 11,
+      "progressPercent": 13,
       "start": "2026-12-06T20:30:00+02:00",
       "restore": "2026-12-07T06:00:00+02:00",
       "restoreKind": "planned",
@@ -59,7 +59,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-06T19:31:03.813Z"
+    "at": "2026-12-06T19:45:47.348Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
