@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T16:45:53.069Z",
+  "lastUpdated": "2026-12-06T17:01:04.484Z",
   "outages": [
     {
       "id": "11hvwbr",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ВИСОКИЙ ПРОВ., 2,4,6,Мих.Болтенко частк",
       "partial": false,
-      "progressPercent": 74,
+      "progressPercent": 75,
       "start": "2026-12-06T01:00:00+02:00",
       "restore": "2026-12-07T01:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО,",
       "partial": false,
-      "progressPercent": 93,
+      "progressPercent": 94,
       "start": "2026-12-05T12:00:00+02:00",
       "restore": "2026-12-06T21:00:00+02:00",
       "restoreKind": "planned",
@@ -58,13 +58,13 @@
       "number": 1,
       "address": "ПІВДЕННА ДОРОГА ВУЛ., прив.сект.",
       "partial": false,
-      "progressPercent": 100,
+      "progressPercent": 79,
       "start": "2026-12-06T00:44:00+02:00",
-      "restore": "2026-12-06T18:30:00+02:00",
+      "restore": "2026-12-06T23:59:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "06.12.2026 00:44",
-      "rawRestore": "06.12.2026 18:30"
+      "rawRestore": "06.12.2026 23:59"
     }
   ],
   "lastUpdateStatus": {
@@ -72,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-06T16:45:53.069Z"
+    "at": "2026-12-06T17:01:04.484Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
