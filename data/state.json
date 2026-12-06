@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-06T12:15:49.233Z",
+  "lastUpdated": "2026-12-06T12:30:58.447Z",
   "outages": [
     {
       "id": "11hvwbr",
       "number": 1,
       "address": "СВЯТОСЛАВА РІХТЕРА ВУЛ., 125-148",
       "partial": false,
-      "progressPercent": 15,
+      "progressPercent": 21,
       "start": "2026-12-06T13:35:00+02:00",
       "restore": "2026-12-06T18:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., част. Маловського част.",
       "partial": false,
-      "progressPercent": 18,
+      "progressPercent": 21,
       "start": "2026-12-06T12:35:00+02:00",
       "restore": "2026-12-06T22:00:00+02:00",
       "restoreKind": "planned",
@@ -28,11 +28,11 @@
       "rawRestore": "06.12.2026 22:00"
     },
     {
-      "id": "1cqaken",
+      "id": "c2083w",
       "number": 1,
-      "address": "ВИСОКИЙ ПРОВ., 2,4,6",
+      "address": "ВИСОКИЙ ПРОВ., 2,4,6,Мих.Болтенко частк",
       "partial": false,
-      "progressPercent": 78,
+      "progressPercent": 80,
       "start": "2026-12-06T01:00:00+02:00",
       "restore": "2026-12-06T18:00:00+02:00",
       "restoreKind": "planned",
@@ -111,7 +111,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-06T12:15:49.233Z"
+    "at": "2026-12-06T12:30:58.447Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
