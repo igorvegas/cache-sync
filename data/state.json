@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T23:15:51.946Z",
+  "lastUpdated": "2026-12-06T23:31:12.846Z",
   "outages": [
     {
       "id": "c2083w",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "АГРОНОМІЧНА ВУЛ., Слобідка частково",
       "partial": false,
-      "progressPercent": 50,
+      "progressPercent": 53,
       "start": "2026-12-06T20:30:00+02:00",
       "restore": "2026-12-07T06:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "АКАДЕМІКА ЗАБОЛОТНОГО ВУЛ., 19 - 25",
       "partial": false,
-      "progressPercent": 3,
+      "progressPercent": 5,
       "start": "2026-12-07T00:50:00+02:00",
       "restore": "2026-12-07T14:30:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 2,
       "address": "ЖОЛІО-КЮРІ ВУЛ., 22-24",
       "partial": false,
-      "progressPercent": 3,
+      "progressPercent": 5,
       "start": "2026-12-07T00:50:00+02:00",
       "restore": "2026-12-07T14:30:00+02:00",
       "restoreKind": "planned",
@@ -59,7 +59,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-06T23:15:51.946Z"
+    "at": "2026-12-06T23:31:12.846Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
