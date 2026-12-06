@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-06T10:45:53.430Z",
+  "lastUpdated": "2026-12-06T11:01:13.253Z",
   "outages": [
     {
       "id": "1okqsro",
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., част. Маловського част.",
       "partial": false,
-      "progressPercent": 2,
+      "progressPercent": 5,
       "start": "2026-12-06T12:35:00+02:00",
       "restore": "2026-12-06T22:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ВИСОКИЙ ПРОВ., 2,4,6",
       "partial": false,
-      "progressPercent": 90,
+      "progressPercent": 92,
       "start": "2026-12-06T01:00:00+02:00",
       "restore": "2026-12-06T14:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО,",
       "partial": false,
-      "progressPercent": 75,
+      "progressPercent": 76,
       "start": "2026-12-05T12:00:00+02:00",
       "restore": "2026-12-06T21:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "38-А ЛІНІЯ ВУЛ., по 42-у Лінію,Пісочна,Соляна,Міцкевича",
       "partial": false,
-      "progressPercent": 98,
+      "progressPercent": 100,
       "start": "2026-12-05T22:50:00+02:00",
       "restore": "2026-12-06T13:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "54-А ЛІНІЯ ВУЛ., по 56у Лінія,Шевченко",
       "partial": false,
-      "progressPercent": 98,
+      "progressPercent": 100,
       "start": "2026-12-05T22:50:00+02:00",
       "restore": "2026-12-06T13:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "ПРОЦЕНКА ВУЛ., С.Ядова, Агрономічна",
       "partial": false,
-      "progressPercent": 43,
+      "progressPercent": 49,
       "start": "2026-12-06T11:05:00+02:00",
       "restore": "2026-12-06T15:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 2,
       "address": "ПРОФЕСОРА КОРОВИЦЬКОГО ВУЛ., част.",
       "partial": false,
-      "progressPercent": 43,
+      "progressPercent": 49,
       "start": "2026-12-06T11:05:00+02:00",
       "restore": "2026-12-06T15:00:00+02:00",
       "restoreKind": "planned",
@@ -98,7 +98,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-06T10:45:53.430Z"
+    "at": "2026-12-06T11:01:13.253Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
