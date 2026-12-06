@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-06T15:01:45.152Z",
+  "lastUpdated": "2026-12-06T15:15:48.385Z",
   "outages": [
     {
       "id": "11hvwbr",
       "number": 1,
       "address": "СВЯТОСЛАВА РІХТЕРА ВУЛ., 125-148",
       "partial": false,
-      "progressPercent": 78,
+      "progressPercent": 83,
       "start": "2026-12-06T13:35:00+02:00",
       "restore": "2026-12-06T18:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., част. Маловського част.",
       "partial": false,
-      "progressPercent": 47,
+      "progressPercent": 50,
       "start": "2026-12-06T12:35:00+02:00",
       "restore": "2026-12-06T22:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ВИСОКИЙ ПРОВ., 2,4,6,Мих.Болтенко частк",
       "partial": false,
-      "progressPercent": 94,
+      "progressPercent": 96,
       "start": "2026-12-06T01:00:00+02:00",
       "restore": "2026-12-06T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО,",
       "partial": false,
-      "progressPercent": 88,
+      "progressPercent": 89,
       "start": "2026-12-05T12:00:00+02:00",
       "restore": "2026-12-06T21:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ПІВДЕННА ДОРОГА ВУЛ., прив.сект.",
       "partial": false,
-      "progressPercent": 92,
+      "progressPercent": 93,
       "start": "2026-12-06T00:44:00+02:00",
       "restore": "2026-12-06T18:30:00+02:00",
       "restoreKind": "planned",
@@ -72,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-06T15:01:45.152Z"
+    "at": "2026-12-06T15:15:48.385Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
