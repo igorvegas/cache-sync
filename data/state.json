@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T17:15:49.781Z",
+  "lastUpdated": "2026-12-06T17:30:57.945Z",
   "outages": [
     {
       "id": "11hvwbr",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ВИСОКИЙ ПРОВ., 2,4,6,Мих.Болтенко частк",
       "partial": false,
-      "progressPercent": 76,
+      "progressPercent": 77,
       "start": "2026-12-06T01:00:00+02:00",
       "restore": "2026-12-07T01:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО,",
       "partial": false,
-      "progressPercent": 95,
+      "progressPercent": 96,
       "start": "2026-12-05T12:00:00+02:00",
       "restore": "2026-12-06T21:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ПІВДЕННА ДОРОГА ВУЛ., прив.сект.",
       "partial": false,
-      "progressPercent": 80,
+      "progressPercent": 81,
       "start": "2026-12-06T00:44:00+02:00",
       "restore": "2026-12-06T23:59:00+02:00",
       "restoreKind": "planned",
@@ -72,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-06T17:15:49.781Z"
+    "at": "2026-12-06T17:30:57.945Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
