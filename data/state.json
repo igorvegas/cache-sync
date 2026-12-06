@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-06T11:15:47.898Z",
+  "lastUpdated": "2026-12-06T11:30:58.031Z",
   "outages": [
     {
       "id": "1okqsro",
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., част. Маловського част.",
       "partial": false,
-      "progressPercent": 7,
+      "progressPercent": 10,
       "start": "2026-12-06T12:35:00+02:00",
       "restore": "2026-12-06T22:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ВИСОКИЙ ПРОВ., 2,4,6",
       "partial": false,
-      "progressPercent": 94,
+      "progressPercent": 96,
       "start": "2026-12-06T01:00:00+02:00",
       "restore": "2026-12-06T14:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "ПРОЦЕНКА ВУЛ., С.Ядова, Агрономічна",
       "partial": false,
-      "progressPercent": 56,
+      "progressPercent": 62,
       "start": "2026-12-06T11:05:00+02:00",
       "restore": "2026-12-06T15:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 2,
       "address": "ПРОФЕСОРА КОРОВИЦЬКОГО ВУЛ., част.",
       "partial": false,
-      "progressPercent": 56,
+      "progressPercent": 62,
       "start": "2026-12-06T11:05:00+02:00",
       "restore": "2026-12-06T15:00:00+02:00",
       "restoreKind": "planned",
@@ -98,7 +98,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-06T11:15:47.898Z"
+    "at": "2026-12-06T11:30:58.031Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
