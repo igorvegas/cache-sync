@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-06T03:45:50.602Z",
+  "lastUpdated": "2026-12-06T04:01:36.630Z",
   "outages": [
     {
       "id": "1cqaken",
       "number": 1,
       "address": "ВИСОКИЙ ПРОВ., 2,4,6",
       "partial": false,
-      "progressPercent": 37,
+      "progressPercent": 39,
       "start": "2026-12-06T01:00:00+02:00",
       "restore": "2026-12-06T14:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО,",
       "partial": false,
-      "progressPercent": 54,
+      "progressPercent": 55,
       "start": "2026-12-05T12:00:00+02:00",
       "restore": "2026-12-06T21:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "38-А ЛІНІЯ ВУЛ., 43-у Лінію,Пісочна,Соляна,Міцкевича",
       "partial": false,
-      "progressPercent": 49,
+      "progressPercent": 51,
       "start": "2026-12-05T22:50:00+02:00",
       "restore": "2026-12-06T13:00:00+02:00",
       "restoreKind": "planned",
@@ -46,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-06T03:45:50.602Z"
+    "at": "2026-12-06T04:01:36.630Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
