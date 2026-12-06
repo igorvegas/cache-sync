@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T16:01:32.182Z",
+  "lastUpdated": "2026-12-06T16:16:20.557Z",
   "outages": [
     {
       "id": "11hvwbr",
@@ -19,33 +19,33 @@
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., част. Маловського част.",
       "partial": false,
-      "progressPercent": 58,
+      "progressPercent": 100,
       "start": "2026-12-06T12:35:00+02:00",
-      "restore": "2026-12-06T22:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-06T18:08:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "06.12.2026 12:35",
-      "rawRestore": "06.12.2026 22:00"
+      "rawRestore": "06.12.2026 18:08"
     },
     {
       "id": "c2083w",
       "number": 1,
       "address": "ВИСОКИЙ ПРОВ., 2,4,6,Мих.Болтенко частк",
       "partial": false,
-      "progressPercent": 100,
+      "progressPercent": 72,
       "start": "2026-12-06T01:00:00+02:00",
-      "restore": "2026-12-06T18:00:00+02:00",
+      "restore": "2026-12-07T01:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "06.12.2026 01:00",
-      "rawRestore": "06.12.2026 18:00"
+      "rawRestore": "07.12.2026 01:00"
     },
     {
       "id": "f3whcy",
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО,",
       "partial": false,
-      "progressPercent": 91,
+      "progressPercent": 92,
       "start": "2026-12-05T12:00:00+02:00",
       "restore": "2026-12-06T21:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ПІВДЕННА ДОРОГА ВУЛ., прив.сект.",
       "partial": false,
-      "progressPercent": 97,
+      "progressPercent": 99,
       "start": "2026-12-06T00:44:00+02:00",
       "restore": "2026-12-06T18:30:00+02:00",
       "restoreKind": "planned",
@@ -72,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-06T16:01:32.182Z"
+    "at": "2026-12-06T16:16:20.557Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
