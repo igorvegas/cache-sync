@@ -1,19 +1,6 @@
 {
-  "lastUpdated": "2026-12-06T17:45:48.451Z",
+  "lastUpdated": "2026-12-06T18:01:05.273Z",
   "outages": [
-    {
-      "id": "11hvwbr",
-      "number": 1,
-      "address": "СВЯТОСЛАВА РІХТЕРА ВУЛ., 125-148",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-06T13:35:00+02:00",
-      "restore": "2026-12-06T17:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "06.12.2026 13:35",
-      "rawRestore": "06.12.2026 17:00"
-    },
     {
       "id": "1okqsro",
       "number": 1,
@@ -32,7 +19,7 @@
       "number": 1,
       "address": "ВИСОКИЙ ПРОВ., 2,4,6,Мих.Болтенко частк",
       "partial": false,
-      "progressPercent": 78,
+      "progressPercent": 79,
       "start": "2026-12-06T01:00:00+02:00",
       "restore": "2026-12-07T01:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +32,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО,",
       "partial": false,
-      "progressPercent": 96,
+      "progressPercent": 97,
       "start": "2026-12-05T12:00:00+02:00",
       "restore": "2026-12-06T21:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +45,7 @@
       "number": 1,
       "address": "ПІВДЕННА ДОРОГА ВУЛ., прив.сект.",
       "partial": false,
-      "progressPercent": 82,
+      "progressPercent": 83,
       "start": "2026-12-06T00:44:00+02:00",
       "restore": "2026-12-06T23:59:00+02:00",
       "restoreKind": "planned",
@@ -72,7 +59,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-06T17:45:48.451Z"
+    "at": "2026-12-06T18:01:05.273Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
