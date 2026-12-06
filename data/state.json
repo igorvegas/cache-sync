@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-06T04:45:51.283Z",
+  "lastUpdated": "2026-12-06T05:01:07.905Z",
   "outages": [
     {
       "id": "1cqaken",
       "number": 1,
       "address": "ВИСОКИЙ ПРОВ., 2,4,6",
       "partial": false,
-      "progressPercent": 44,
+      "progressPercent": 46,
       "start": "2026-12-06T01:00:00+02:00",
       "restore": "2026-12-06T14:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО,",
       "partial": false,
-      "progressPercent": 57,
+      "progressPercent": 58,
       "start": "2026-12-05T12:00:00+02:00",
       "restore": "2026-12-06T21:00:00+02:00",
       "restoreKind": "planned",
@@ -28,11 +28,24 @@
       "rawRestore": "06.12.2026 21:00"
     },
     {
-      "id": "b8ucql",
+      "id": "bnqjrt",
       "number": 1,
-      "address": "38-А ЛІНІЯ ВУЛ., 43-у Лінію,Пісочна,Соляна,Міцкевича",
+      "address": "38-А ЛІНІЯ ВУЛ., по 42-у Лінію,Пісочна,Соляна,Міцкевича",
       "partial": false,
-      "progressPercent": 56,
+      "progressPercent": 58,
+      "start": "2026-12-05T22:50:00+02:00",
+      "restore": "2026-12-06T13:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "05.12.2026 22:50",
+      "rawRestore": "06.12.2026 13:00"
+    },
+    {
+      "id": "yq8raq",
+      "number": 2,
+      "address": "54-А ЛІНІЯ ВУЛ., по 56у Лінія,Шевченко",
+      "partial": false,
+      "progressPercent": 58,
       "start": "2026-12-05T22:50:00+02:00",
       "restore": "2026-12-06T13:00:00+02:00",
       "restoreKind": "planned",
@@ -46,7 +59,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-06T04:45:51.283Z"
+    "at": "2026-12-06T05:01:07.905Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
