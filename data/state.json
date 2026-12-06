@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-06T14:30:59.631Z",
+  "lastUpdated": "2026-12-06T14:46:08.104Z",
   "outages": [
     {
       "id": "11hvwbr",
       "number": 1,
       "address": "СВЯТОСЛАВА РІХТЕРА ВУЛ., 125-148",
       "partial": false,
-      "progressPercent": 66,
+      "progressPercent": 72,
       "start": "2026-12-06T13:35:00+02:00",
       "restore": "2026-12-06T18:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., част. Маловського част.",
       "partial": false,
-      "progressPercent": 42,
+      "progressPercent": 44,
       "start": "2026-12-06T12:35:00+02:00",
       "restore": "2026-12-06T22:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ВИСОКИЙ ПРОВ., 2,4,6,Мих.Болтенко частк",
       "partial": false,
-      "progressPercent": 91,
+      "progressPercent": 93,
       "start": "2026-12-06T01:00:00+02:00",
       "restore": "2026-12-06T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО,",
       "partial": false,
-      "progressPercent": 86,
+      "progressPercent": 87,
       "start": "2026-12-05T12:00:00+02:00",
       "restore": "2026-12-06T21:00:00+02:00",
       "restoreKind": "planned",
@@ -54,69 +54,17 @@
       "rawRestore": "06.12.2026 21:00"
     },
     {
-      "id": "yq8raq",
-      "number": 1,
-      "address": "54-А ЛІНІЯ ВУЛ., по 56у Лінія,Шевченко",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-05T22:50:00+02:00",
-      "restore": "2026-12-06T13:40:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "05.12.2026 22:50",
-      "rawRestore": "06.12.2026 13:40"
-    },
-    {
-      "id": "bnqjrt",
-      "number": 2,
-      "address": "38-А ЛІНІЯ ВУЛ., по 42-у Лінію,Пісочна,Соляна,Міцкевича",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-05T22:50:00+02:00",
-      "restore": "2026-12-06T13:40:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "05.12.2026 22:50",
-      "rawRestore": "06.12.2026 13:40"
-    },
-    {
       "id": "1o2rgqb",
       "number": 1,
       "address": "ПІВДЕННА ДОРОГА ВУЛ., прив.сект.",
       "partial": false,
-      "progressPercent": 89,
+      "progressPercent": 90,
       "start": "2026-12-06T00:44:00+02:00",
       "restore": "2026-12-06T18:30:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "06.12.2026 00:44",
       "rawRestore": "06.12.2026 18:30"
-    },
-    {
-      "id": "zuo94d",
-      "number": 1,
-      "address": "ПРОЦЕНКА ВУЛ., С.Ядова, Агрономічна",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-06T11:05:00+02:00",
-      "restore": "2026-12-06T13:40:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "06.12.2026 11:05",
-      "rawRestore": "06.12.2026 13:40"
-    },
-    {
-      "id": "b8gwqe",
-      "number": 2,
-      "address": "ПРОФЕСОРА КОРОВИЦЬКОГО ВУЛ., част.",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-06T11:05:00+02:00",
-      "restore": "2026-12-06T13:40:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "06.12.2026 11:05",
-      "rawRestore": "06.12.2026 13:40"
     }
   ],
   "lastUpdateStatus": {
@@ -124,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-06T14:30:59.631Z"
+    "at": "2026-12-06T14:46:08.104Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
