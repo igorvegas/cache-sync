@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-06T09:15:56.733Z",
+  "lastUpdated": "2026-12-06T09:31:00.933Z",
   "outages": [
     {
       "id": "1cqaken",
       "number": 1,
       "address": "ВИСОКИЙ ПРОВ., 2,4,6",
       "partial": false,
-      "progressPercent": 79,
+      "progressPercent": 81,
       "start": "2026-12-06T01:00:00+02:00",
       "restore": "2026-12-06T14:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "38-А ЛІНІЯ ВУЛ., по 42-у Лінію,Пісочна,Соляна,Міцкевича",
       "partial": false,
-      "progressPercent": 88,
+      "progressPercent": 90,
       "start": "2026-12-05T22:50:00+02:00",
       "restore": "2026-12-06T13:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 2,
       "address": "54-А ЛІНІЯ ВУЛ., по 56у Лінія,Шевченко",
       "partial": false,
-      "progressPercent": 88,
+      "progressPercent": 90,
       "start": "2026-12-05T22:50:00+02:00",
       "restore": "2026-12-06T13:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ПРОЦЕНКА ВУЛ., С.Ядова, Агрономічна",
       "partial": false,
-      "progressPercent": 5,
+      "progressPercent": 11,
       "start": "2026-12-06T11:05:00+02:00",
       "restore": "2026-12-06T15:00:00+02:00",
       "restoreKind": "planned",
@@ -72,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-06T09:15:56.733Z"
+    "at": "2026-12-06T09:31:00.933Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
