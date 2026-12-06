@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T18:31:00.962Z",
+  "lastUpdated": "2026-12-06T18:45:49.127Z",
   "outages": [
     {
       "id": "1okqsro",
@@ -19,13 +19,26 @@
       "number": 1,
       "address": "ВИСОКИЙ ПРОВ., 2,4,6,Мих.Болтенко частк",
       "partial": false,
-      "progressPercent": 81,
+      "progressPercent": 82,
       "start": "2026-12-06T01:00:00+02:00",
       "restore": "2026-12-07T01:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "06.12.2026 01:00",
       "rawRestore": "07.12.2026 01:00"
+    },
+    {
+      "id": "110qp2n",
+      "number": 1,
+      "address": "АГРОНОМІЧНА ВУЛ., Слобідка частково",
+      "partial": false,
+      "progressPercent": 3,
+      "start": "2026-12-06T20:30:00+02:00",
+      "restore": "2026-12-07T06:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "06.12.2026 20:30",
+      "rawRestore": "07.12.2026 06:00"
     },
     {
       "id": "f3whcy",
@@ -45,7 +58,7 @@
       "number": 1,
       "address": "ПІВДЕННА ДОРОГА ВУЛ., прив.сект.",
       "partial": false,
-      "progressPercent": 85,
+      "progressPercent": 86,
       "start": "2026-12-06T00:44:00+02:00",
       "restore": "2026-12-06T23:59:00+02:00",
       "restoreKind": "planned",
@@ -59,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-06T18:31:00.962Z"
+    "at": "2026-12-06T18:45:49.127Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
