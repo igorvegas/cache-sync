@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-06T21:45:49.883Z",
+  "lastUpdated": "2026-12-06T22:01:05.051Z",
   "outages": [
     {
       "id": "c2083w",
       "number": 1,
       "address": "ВИСОКИЙ ПРОВ., 2,4,6,Мих.Болтенко частк",
       "partial": false,
-      "progressPercent": 95,
+      "progressPercent": 96,
       "start": "2026-12-06T01:00:00+02:00",
       "restore": "2026-12-07T01:00:00+02:00",
       "restoreKind": "planned",
@@ -19,39 +19,13 @@
       "number": 1,
       "address": "АГРОНОМІЧНА ВУЛ., Слобідка частково",
       "partial": false,
-      "progressPercent": 34,
+      "progressPercent": 37,
       "start": "2026-12-06T20:30:00+02:00",
       "restore": "2026-12-07T06:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "06.12.2026 20:30",
       "rawRestore": "07.12.2026 06:00"
-    },
-    {
-      "id": "f3whcy",
-      "number": 1,
-      "address": "БІЛЯЇВКА МІСТО,",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-05T12:00:00+02:00",
-      "restore": "2026-12-06T21:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "05.12.2026 12:00",
-      "rawRestore": "06.12.2026 21:00"
-    },
-    {
-      "id": "1o2rgqb",
-      "number": 1,
-      "address": "ПІВДЕННА ДОРОГА ВУЛ., прив.сект.",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-06T00:44:00+02:00",
-      "restore": "2026-12-06T20:55:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "06.12.2026 00:44",
-      "rawRestore": "06.12.2026 20:55"
     }
   ],
   "lastUpdateStatus": {
@@ -59,7 +33,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-06T21:45:49.883Z"
+    "at": "2026-12-06T22:01:05.051Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
