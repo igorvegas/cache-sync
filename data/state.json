@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T15:02:12.763Z",
+  "lastUpdated": "2026-12-07T15:15:52.708Z",
   "outages": [
     {
       "id": "s5r5a7",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "АГРОНОМІЧНА ВУЛ., + Слободка частично",
       "partial": false,
-      "progressPercent": 50,
+      "progressPercent": 53,
       "start": "2026-12-07T12:00:00+02:00",
       "restore": "2026-12-07T22:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "АКАДЕМІЧНА ВУЛ., 11-30",
       "partial": false,
-      "progressPercent": 47,
+      "progressPercent": 48,
       "start": "2026-12-07T11:00:00+02:00",
       "restore": "2026-12-07T23:55:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "ФРАНЦУЗЬКИЙ БУЛ., 66-87",
       "partial": false,
-      "progressPercent": 47,
+      "progressPercent": 48,
       "start": "2026-12-07T11:00:00+02:00",
       "restore": "2026-12-07T23:55:00+02:00",
       "restoreKind": "planned",
@@ -67,8 +67,21 @@
       "rawRestore": "07.12.2026 23:55"
     },
     {
-      "id": "1wsrbc7",
+      "id": "5km5le",
       "number": 1,
+      "address": "ЖОЛІО-КЮРІ ВУЛ., 22-24",
+      "partial": false,
+      "progressPercent": 100,
+      "start": "2026-12-07T00:50:00+02:00",
+      "restore": "2026-12-07T15:00:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
+      "rawStart": "07.12.2026 00:50",
+      "rawRestore": "07.12.2026 15:00"
+    },
+    {
+      "id": "1wsrbc7",
+      "number": 2,
       "address": "АКАДЕМІКА ЗАБОЛОТНОГО ВУЛ., 19 - 25",
       "partial": false,
       "progressPercent": 100,
@@ -80,17 +93,43 @@
       "rawRestore": "07.12.2026 15:00"
     },
     {
-      "id": "5km5le",
-      "number": 2,
-      "address": "ЖОЛІО-КЮРІ ВУЛ., 22-24",
+      "id": "1exooxk",
+      "number": 1,
+      "address": "КРАЙНЯ ВУЛ., Улітіна",
       "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-07T00:50:00+02:00",
-      "restore": "2026-12-07T15:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "07.12.2026 00:50",
-      "rawRestore": "07.12.2026 15:00"
+      "progressPercent": 7,
+      "start": "2026-12-07T17:00:00+02:00",
+      "restore": "2026-12-07T21:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "07.12.2026 17:00",
+      "rawRestore": "07.12.2026 21:00"
+    },
+    {
+      "id": "1j4qdrq",
+      "number": 2,
+      "address": "ХОРТИЦЬКА ВУЛ., Магістральна,1-34",
+      "partial": false,
+      "progressPercent": 7,
+      "start": "2026-12-07T17:00:00+02:00",
+      "restore": "2026-12-07T21:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "07.12.2026 17:00",
+      "rawRestore": "07.12.2026 21:00"
+    },
+    {
+      "id": "kdlhwh",
+      "number": 3,
+      "address": "ПАТРІОТИЧНА ВУЛ., 2-55, Героїв Змеїного,1-41",
+      "partial": false,
+      "progressPercent": 7,
+      "start": "2026-12-07T17:00:00+02:00",
+      "restore": "2026-12-07T21:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "07.12.2026 17:00",
+      "rawRestore": "07.12.2026 21:00"
     }
   ],
   "lastUpdateStatus": {
@@ -98,7 +137,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-07T15:02:12.763Z"
+    "at": "2026-12-07T15:15:52.708Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
