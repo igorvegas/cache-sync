@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-07T21:01:23.327Z",
+  "lastUpdated": "2026-12-07T21:16:02.163Z",
   "outages": [
     {
       "id": "rplut9",
       "number": 1,
       "address": "КРИЖАНІВКА Ж/М, Лески,Фонтанка",
       "partial": false,
-      "progressPercent": 4,
+      "progressPercent": 5,
       "start": "2026-12-07T22:00:00+02:00",
       "restore": "2026-12-08T23:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "АГРОНОМІЧНА ВУЛ., + Слободка частично",
       "partial": false,
-      "progressPercent": 92,
+      "progressPercent": 94,
       "start": "2026-12-07T12:00:00+02:00",
       "restore": "2026-12-07T23:59:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "АКАДЕМІЧНА ВУЛ., 11-30",
       "partial": false,
-      "progressPercent": 93,
+      "progressPercent": 95,
       "start": "2026-12-07T11:00:00+02:00",
       "restore": "2026-12-07T23:55:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 2,
       "address": "ФРАНЦУЗЬКИЙ БУЛ., 66-87",
       "partial": false,
-      "progressPercent": 93,
+      "progressPercent": 95,
       "start": "2026-12-07T11:00:00+02:00",
       "restore": "2026-12-07T23:55:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "КРАЙНЯ ВУЛ., Улітіна",
       "partial": false,
-      "progressPercent": 87,
+      "progressPercent": 91,
       "start": "2026-12-07T17:00:00+02:00",
       "restore": "2026-12-07T23:55:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 2,
       "address": "ХОРТИЦЬКА ВУЛ., Магістральна,1-34",
       "partial": false,
-      "progressPercent": 87,
+      "progressPercent": 91,
       "start": "2026-12-07T17:00:00+02:00",
       "restore": "2026-12-07T23:55:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 3,
       "address": "ПАТРІОТИЧНА ВУЛ., 2-55, Героїв Змеїного,1-41",
       "partial": false,
-      "progressPercent": 87,
+      "progressPercent": 91,
       "start": "2026-12-07T17:00:00+02:00",
       "restore": "2026-12-07T23:55:00+02:00",
       "restoreKind": "planned",
@@ -98,7 +98,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-07T21:01:23.327Z"
+    "at": "2026-12-07T21:16:02.163Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
