@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-07T17:31:44.720Z",
+  "lastUpdated": "2026-12-07T17:47:56.879Z",
   "outages": [
     {
       "id": "c5kxub",
       "number": 1,
       "address": "АГРОНОМІЧНА ВУЛ., + Слободка частично",
       "partial": false,
-      "progressPercent": 75,
+      "progressPercent": 78,
       "start": "2026-12-07T12:00:00+02:00",
       "restore": "2026-12-07T22:00:00+02:00",
       "restoreKind": "planned",
@@ -15,24 +15,11 @@
       "rawRestore": "07.12.2026 22:00"
     },
     {
-      "id": "f3whcy",
-      "number": 1,
-      "address": "БІЛЯЇВКА МІСТО,",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-05T12:00:00+02:00",
-      "restore": "2026-12-07T16:35:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "05.12.2026 12:00",
-      "rawRestore": "07.12.2026 16:35"
-    },
-    {
       "id": "25rvtl",
       "number": 1,
       "address": "ФРАНЦУЗЬКИЙ БУЛ., 66-87",
       "partial": false,
-      "progressPercent": 66,
+      "progressPercent": 68,
       "start": "2026-12-07T11:00:00+02:00",
       "restore": "2026-12-07T23:55:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +32,7 @@
       "number": 2,
       "address": "АКАДЕМІЧНА ВУЛ., 11-30",
       "partial": false,
-      "progressPercent": 66,
+      "progressPercent": 68,
       "start": "2026-12-07T11:00:00+02:00",
       "restore": "2026-12-07T23:55:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +45,7 @@
       "number": 1,
       "address": "КРАЙНЯ ВУЛ., Улітіна",
       "partial": false,
-      "progressPercent": 63,
+      "progressPercent": 70,
       "start": "2026-12-07T17:00:00+02:00",
       "restore": "2026-12-07T21:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +58,7 @@
       "number": 2,
       "address": "ХОРТИЦЬКА ВУЛ., Магістральна,1-34",
       "partial": false,
-      "progressPercent": 63,
+      "progressPercent": 70,
       "start": "2026-12-07T17:00:00+02:00",
       "restore": "2026-12-07T21:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +71,7 @@
       "number": 3,
       "address": "ПАТРІОТИЧНА ВУЛ., 2-55, Героїв Змеїного,1-41",
       "partial": false,
-      "progressPercent": 63,
+      "progressPercent": 70,
       "start": "2026-12-07T17:00:00+02:00",
       "restore": "2026-12-07T21:00:00+02:00",
       "restoreKind": "planned",
@@ -98,7 +85,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-07T17:31:44.720Z"
+    "at": "2026-12-07T17:47:56.879Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
