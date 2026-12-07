@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-07T06:46:22.399Z",
+  "lastUpdated": "2026-12-07T07:01:18.449Z",
   "outages": [
     {
       "id": "1wsrbc7",
       "number": 1,
       "address": "АКАДЕМІКА ЗАБОЛОТНОГО ВУЛ., 19 - 25",
       "partial": false,
-      "progressPercent": 58,
+      "progressPercent": 60,
       "start": "2026-12-07T00:50:00+02:00",
       "restore": "2026-12-07T14:30:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "ЖОЛІО-КЮРІ ВУЛ., 22-24",
       "partial": false,
-      "progressPercent": 58,
+      "progressPercent": 60,
       "start": "2026-12-07T00:50:00+02:00",
       "restore": "2026-12-07T14:30:00+02:00",
       "restoreKind": "planned",
@@ -33,7 +33,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-07T06:46:22.399Z"
+    "at": "2026-12-07T07:01:18.449Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
