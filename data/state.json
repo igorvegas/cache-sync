@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-07T12:13:51.041Z",
+  "lastUpdated": "2026-12-07T12:15:53.264Z",
   "outages": [
     {
       "id": "s5r5a7",
       "number": 1,
       "address": "СВЯТОСЛАВА РІХТЕРА ВУЛ., 125-148,131",
       "partial": false,
-      "progressPercent": 46,
+      "progressPercent": 47,
       "start": "2026-12-07T11:00:00+02:00",
       "restore": "2026-12-07T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ФРАНЦУЗЬКИЙ БУЛ., 66-87",
       "partial": false,
-      "progressPercent": 46,
+      "progressPercent": 47,
       "start": "2026-12-07T11:00:00+02:00",
       "restore": "2026-12-07T18:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "АКАДЕМІЧНА ВУЛ., 11-30",
       "partial": false,
-      "progressPercent": 46,
+      "progressPercent": 47,
       "start": "2026-12-07T11:00:00+02:00",
       "restore": "2026-12-07T18:00:00+02:00",
       "restoreKind": "planned",
@@ -98,7 +98,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-07T12:13:51.041Z"
+    "at": "2026-12-07T12:15:53.264Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
