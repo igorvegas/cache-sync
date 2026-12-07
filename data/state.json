@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-07T22:45:56.837Z",
+  "lastUpdated": "2026-12-07T23:01:14.241Z",
   "outages": [
     {
       "id": "rplut9",
       "number": 1,
       "address": "КРИЖАНІВКА Ж/М, Лески,Фонтанка",
       "partial": false,
-      "progressPercent": 11,
+      "progressPercent": 12,
       "start": "2026-12-07T22:00:00+02:00",
       "restore": "2026-12-08T23:00:00+02:00",
       "restoreKind": "planned",
@@ -28,35 +28,35 @@
       "rawRestore": "08.12.2026 00:06"
     },
     {
-      "id": "ib7dad",
-      "number": 1,
-      "address": "АКАДЕМІЧНА ВУЛ., 11-30",
-      "partial": false,
-      "progressPercent": 72,
-      "start": "2026-12-07T11:00:00+02:00",
-      "restore": "2026-12-08T06:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "07.12.2026 11:00",
-      "rawRestore": "08.12.2026 06:00"
-    },
-    {
       "id": "25rvtl",
-      "number": 2,
+      "number": 1,
       "address": "ФРАНЦУЗЬКИЙ БУЛ., 66-87",
       "partial": false,
-      "progressPercent": 72,
+      "progressPercent": 100,
       "start": "2026-12-07T11:00:00+02:00",
-      "restore": "2026-12-08T06:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-08T00:50:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "07.12.2026 11:00",
-      "rawRestore": "08.12.2026 06:00"
+      "rawRestore": "08.12.2026 00:50"
     },
     {
-      "id": "1exooxk",
+      "id": "ib7dad",
+      "number": 2,
+      "address": "АКАДЕМІЧНА ВУЛ., 11-30",
+      "partial": false,
+      "progressPercent": 100,
+      "start": "2026-12-07T11:00:00+02:00",
+      "restore": "2026-12-08T00:50:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
+      "rawStart": "07.12.2026 11:00",
+      "rawRestore": "08.12.2026 00:50"
+    },
+    {
+      "id": "1j4qdrq",
       "number": 1,
-      "address": "КРАЙНЯ ВУЛ., Улітіна",
+      "address": "ХОРТИЦЬКА ВУЛ., Магістральна,1-34",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-07T17:00:00+02:00",
@@ -67,9 +67,9 @@
       "rawRestore": "08.12.2026 00:40"
     },
     {
-      "id": "1j4qdrq",
+      "id": "1exooxk",
       "number": 2,
-      "address": "ХОРТИЦЬКА ВУЛ., Магістральна,1-34",
+      "address": "КРАЙНЯ ВУЛ., Улітіна",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-07T17:00:00+02:00",
@@ -98,7 +98,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-07T22:45:56.837Z"
+    "at": "2026-12-07T23:01:14.241Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
