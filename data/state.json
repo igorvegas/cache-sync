@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-07T11:45:52.486Z",
+  "lastUpdated": "2026-12-07T12:01:13.852Z",
   "outages": [
     {
       "id": "s5r5a7",
       "number": 1,
       "address": "СВЯТОСЛАВА РІХТЕРА ВУЛ., 125-148,131",
       "partial": false,
-      "progressPercent": 39,
+      "progressPercent": 43,
       "start": "2026-12-07T11:00:00+02:00",
       "restore": "2026-12-07T18:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "АГРОНОМІЧНА ВУЛ., + Слободка частично",
       "partial": false,
-      "progressPercent": 35,
+      "progressPercent": 40,
       "start": "2026-12-07T12:00:00+02:00",
       "restore": "2026-12-07T17:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО,",
       "partial": false,
-      "progressPercent": 87,
+      "progressPercent": 88,
       "start": "2026-12-05T12:00:00+02:00",
       "restore": "2026-12-07T21:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ФРАНЦУЗЬКИЙ БУЛ., 66-87",
       "partial": false,
-      "progressPercent": 39,
+      "progressPercent": 43,
       "start": "2026-12-07T11:00:00+02:00",
       "restore": "2026-12-07T18:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "АКАДЕМІЧНА ВУЛ., 11-30",
       "partial": false,
-      "progressPercent": 39,
+      "progressPercent": 43,
       "start": "2026-12-07T11:00:00+02:00",
       "restore": "2026-12-07T18:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "ЖОЛІО-КЮРІ ВУЛ., 22-24",
       "partial": false,
-      "progressPercent": 95,
+      "progressPercent": 96,
       "start": "2026-12-07T00:50:00+02:00",
       "restore": "2026-12-07T14:30:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 2,
       "address": "АКАДЕМІКА ЗАБОЛОТНОГО ВУЛ., 19 - 25",
       "partial": false,
-      "progressPercent": 95,
+      "progressPercent": 96,
       "start": "2026-12-07T00:50:00+02:00",
       "restore": "2026-12-07T14:30:00+02:00",
       "restoreKind": "planned",
@@ -98,7 +98,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-07T11:45:52.486Z"
+    "at": "2026-12-07T12:01:13.852Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
