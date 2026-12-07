@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-07T13:01:15.844Z",
+  "lastUpdated": "2026-12-07T13:15:47.853Z",
   "outages": [
     {
       "id": "s5r5a7",
       "number": 1,
       "address": "СВЯТОСЛАВА РІХТЕРА ВУЛ., 125-148,131",
       "partial": false,
-      "progressPercent": 57,
+      "progressPercent": 61,
       "start": "2026-12-07T11:00:00+02:00",
       "restore": "2026-12-07T18:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "АГРОНОМІЧНА ВУЛ., + Слободка частично",
       "partial": false,
-      "progressPercent": 60,
+      "progressPercent": 65,
       "start": "2026-12-07T12:00:00+02:00",
       "restore": "2026-12-07T17:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ФРАНЦУЗЬКИЙ БУЛ., 66-87",
       "partial": false,
-      "progressPercent": 57,
+      "progressPercent": 61,
       "start": "2026-12-07T11:00:00+02:00",
       "restore": "2026-12-07T18:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "АКАДЕМІЧНА ВУЛ., 11-30",
       "partial": false,
-      "progressPercent": 57,
+      "progressPercent": 61,
       "start": "2026-12-07T11:00:00+02:00",
       "restore": "2026-12-07T18:00:00+02:00",
       "restoreKind": "planned",
@@ -67,28 +67,28 @@
       "rawRestore": "07.12.2026 18:00"
     },
     {
-      "id": "5km5le",
-      "number": 1,
-      "address": "ЖОЛІО-КЮРІ ВУЛ., 22-24",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-07T00:50:00+02:00",
-      "restore": "2026-12-07T15:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "07.12.2026 00:50",
-      "rawRestore": "07.12.2026 15:00"
-    },
-    {
       "id": "1wsrbc7",
-      "number": 2,
+      "number": 1,
       "address": "АКАДЕМІКА ЗАБОЛОТНОГО ВУЛ., 19 - 25",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-07T00:50:00+02:00",
       "restore": "2026-12-07T15:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restoreKind": "actual",
+      "restoreColor": null,
+      "rawStart": "07.12.2026 00:50",
+      "rawRestore": "07.12.2026 15:00"
+    },
+    {
+      "id": "5km5le",
+      "number": 2,
+      "address": "ЖОЛІО-КЮРІ ВУЛ., 22-24",
+      "partial": false,
+      "progressPercent": 100,
+      "start": "2026-12-07T00:50:00+02:00",
+      "restore": "2026-12-07T15:00:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "07.12.2026 00:50",
       "rawRestore": "07.12.2026 15:00"
     }
@@ -98,7 +98,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-07T13:01:15.844Z"
+    "at": "2026-12-07T13:15:47.853Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
