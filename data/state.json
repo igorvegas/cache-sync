@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T14:45:49.396Z",
+  "lastUpdated": "2026-12-07T15:02:12.763Z",
   "outages": [
     {
       "id": "s5r5a7",
@@ -19,13 +19,13 @@
       "number": 1,
       "address": "АГРОНОМІЧНА ВУЛ., + Слободка частично",
       "partial": false,
-      "progressPercent": 95,
+      "progressPercent": 50,
       "start": "2026-12-07T12:00:00+02:00",
-      "restore": "2026-12-07T17:00:00+02:00",
+      "restore": "2026-12-07T22:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "07.12.2026 12:00",
-      "rawRestore": "07.12.2026 17:00"
+      "rawRestore": "07.12.2026 22:00"
     },
     {
       "id": "f3whcy",
@@ -45,26 +45,26 @@
       "number": 1,
       "address": "АКАДЕМІЧНА ВУЛ., 11-30",
       "partial": false,
-      "progressPercent": 82,
+      "progressPercent": 47,
       "start": "2026-12-07T11:00:00+02:00",
-      "restore": "2026-12-07T18:00:00+02:00",
+      "restore": "2026-12-07T23:55:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "07.12.2026 11:00",
-      "rawRestore": "07.12.2026 18:00"
+      "rawRestore": "07.12.2026 23:55"
     },
     {
       "id": "25rvtl",
       "number": 2,
       "address": "ФРАНЦУЗЬКИЙ БУЛ., 66-87",
       "partial": false,
-      "progressPercent": 82,
+      "progressPercent": 47,
       "start": "2026-12-07T11:00:00+02:00",
-      "restore": "2026-12-07T18:00:00+02:00",
+      "restore": "2026-12-07T23:55:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "07.12.2026 11:00",
-      "rawRestore": "07.12.2026 18:00"
+      "rawRestore": "07.12.2026 23:55"
     },
     {
       "id": "1wsrbc7",
@@ -98,7 +98,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-07T14:45:49.396Z"
+    "at": "2026-12-07T15:02:12.763Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
