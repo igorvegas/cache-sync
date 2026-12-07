@@ -1,12 +1,51 @@
 {
-  "lastUpdated": "2026-12-07T09:01:23.606Z",
+  "lastUpdated": "2026-12-07T09:16:17.210Z",
   "outages": [
+    {
+      "id": "s5r5a7",
+      "number": 1,
+      "address": "СВЯТОСЛАВА РІХТЕРА ВУЛ., 125-148,131",
+      "partial": false,
+      "progressPercent": 4,
+      "start": "2026-12-07T11:00:00+02:00",
+      "restore": "2026-12-07T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "07.12.2026 11:00",
+      "rawRestore": "07.12.2026 18:00"
+    },
+    {
+      "id": "25rvtl",
+      "number": 1,
+      "address": "ФРАНЦУЗЬКИЙ БУЛ., 66-87",
+      "partial": false,
+      "progressPercent": 4,
+      "start": "2026-12-07T11:00:00+02:00",
+      "restore": "2026-12-07T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "07.12.2026 11:00",
+      "rawRestore": "07.12.2026 18:00"
+    },
+    {
+      "id": "ib7dad",
+      "number": 2,
+      "address": "АКАДЕМІЧНА ВУЛ., 11-30",
+      "partial": false,
+      "progressPercent": 4,
+      "start": "2026-12-07T11:00:00+02:00",
+      "restore": "2026-12-07T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "07.12.2026 11:00",
+      "rawRestore": "07.12.2026 18:00"
+    },
     {
       "id": "1wsrbc7",
       "number": 1,
       "address": "АКАДЕМІКА ЗАБОЛОТНОГО ВУЛ., 19 - 25",
       "partial": false,
-      "progressPercent": 75,
+      "progressPercent": 76,
       "start": "2026-12-07T00:50:00+02:00",
       "restore": "2026-12-07T14:30:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +58,7 @@
       "number": 2,
       "address": "ЖОЛІО-КЮРІ ВУЛ., 22-24",
       "partial": false,
-      "progressPercent": 75,
+      "progressPercent": 76,
       "start": "2026-12-07T00:50:00+02:00",
       "restore": "2026-12-07T14:30:00+02:00",
       "restoreKind": "planned",
@@ -33,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-07T09:01:23.606Z"
+    "at": "2026-12-07T09:16:17.210Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
