@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T14:33:18.274Z",
+  "lastUpdated": "2026-12-07T14:45:49.396Z",
   "outages": [
     {
       "id": "s5r5a7",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "АГРОНОМІЧНА ВУЛ., + Слободка частично",
       "partial": false,
-      "progressPercent": 91,
+      "progressPercent": 95,
       "start": "2026-12-07T12:00:00+02:00",
       "restore": "2026-12-07T17:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО,",
       "partial": false,
-      "progressPercent": 92,
+      "progressPercent": 93,
       "start": "2026-12-05T12:00:00+02:00",
       "restore": "2026-12-07T21:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "АКАДЕМІЧНА ВУЛ., 11-30",
       "partial": false,
-      "progressPercent": 79,
+      "progressPercent": 82,
       "start": "2026-12-07T11:00:00+02:00",
       "restore": "2026-12-07T18:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "ФРАНЦУЗЬКИЙ БУЛ., 66-87",
       "partial": false,
-      "progressPercent": 79,
+      "progressPercent": 82,
       "start": "2026-12-07T11:00:00+02:00",
       "restore": "2026-12-07T18:00:00+02:00",
       "restoreKind": "planned",
@@ -98,7 +98,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-07T14:33:18.274Z"
+    "at": "2026-12-07T14:45:49.396Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
