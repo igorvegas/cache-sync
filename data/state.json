@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T20:15:52.079Z",
+  "lastUpdated": "2026-12-08T20:31:04.088Z",
   "outages": [
     {
       "id": "rplut9",
@@ -28,11 +28,24 @@
       "rawRestore": "08.12.2026 20:05"
     },
     {
-      "id": "1mt96f7",
+      "id": "1y9pove",
       "number": 1,
+      "address": "СЕВАСТОПОЛЬСЬКИЙ ПРОВ., частк.",
+      "partial": false,
+      "progressPercent": 40,
+      "start": "2026-12-08T13:25:00+02:00",
+      "restore": "2026-12-09T12:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "08.12.2026 13:25",
+      "rawRestore": "09.12.2026 12:00"
+    },
+    {
+      "id": "1mt96f7",
+      "number": 2,
       "address": "ПРАВЕДНИКІВ СВІТУ ВУЛ., Арх.Нештурхи,Балківська",
       "partial": false,
-      "progressPercent": 39,
+      "progressPercent": 40,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T12:00:00+02:00",
       "restoreKind": "planned",
@@ -72,7 +85,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-08T20:15:52.079Z"
+    "at": "2026-12-08T20:31:04.088Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
