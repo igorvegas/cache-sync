@@ -1,44 +1,18 @@
 {
-  "lastUpdated": "2026-12-08T01:45:55.336Z",
+  "lastUpdated": "2026-12-08T02:01:56.701Z",
   "outages": [
     {
       "id": "rplut9",
       "number": 1,
       "address": "КРИЖАНІВКА Ж/М, Лески,Фонтанка",
       "partial": false,
-      "progressPercent": 23,
+      "progressPercent": 24,
       "start": "2026-12-07T22:00:00+02:00",
       "restore": "2026-12-08T23:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "07.12.2026 22:00",
       "rawRestore": "08.12.2026 23:00"
-    },
-    {
-      "id": "25rvtl",
-      "number": 1,
-      "address": "ФРАНЦУЗЬКИЙ БУЛ., 66-87",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-07T11:00:00+02:00",
-      "restore": "2026-12-08T00:50:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "07.12.2026 11:00",
-      "rawRestore": "08.12.2026 00:50"
-    },
-    {
-      "id": "ib7dad",
-      "number": 2,
-      "address": "АКАДЕМІЧНА ВУЛ., 11-30",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-07T11:00:00+02:00",
-      "restore": "2026-12-08T00:50:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "07.12.2026 11:00",
-      "rawRestore": "08.12.2026 00:50"
     }
   ],
   "lastUpdateStatus": {
@@ -46,7 +20,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-08T01:45:55.336Z"
+    "at": "2026-12-08T02:01:56.701Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
