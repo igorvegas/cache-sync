@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-08T21:31:44.544Z",
+  "lastUpdated": "2026-12-08T21:55:20.337Z",
   "outages": [
     {
       "id": "rplut9",
       "number": 1,
       "address": "КРИЖАНІВКА Ж/М, Лески,Фонтанка",
       "partial": false,
-      "progressPercent": 53,
+      "progressPercent": 54,
       "start": "2026-12-07T22:00:00+02:00",
       "restore": "2026-12-09T22:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "СЕВАСТОПОЛЬСЬКИЙ ПРОВ., частк.",
       "partial": false,
-      "progressPercent": 45,
+      "progressPercent": 47,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T12:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 2,
       "address": "ПРАВЕДНИКІВ СВІТУ ВУЛ., Арх.Нештурхи,Балківська",
       "partial": false,
-      "progressPercent": 45,
+      "progressPercent": 47,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T12:00:00+02:00",
       "restoreKind": "planned",
@@ -72,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-08T21:31:44.544Z"
+    "at": "2026-12-08T21:55:20.337Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
