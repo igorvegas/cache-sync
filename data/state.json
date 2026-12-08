@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-08T08:45:55.462Z",
+  "lastUpdated": "2026-12-08T09:01:41.490Z",
   "outages": [
     {
       "id": "rplut9",
       "number": 1,
       "address": "КРИЖАНІВКА Ж/М, Лески,Фонтанка",
       "partial": false,
-      "progressPercent": 51,
+      "progressPercent": 52,
       "start": "2026-12-07T22:00:00+02:00",
       "restore": "2026-12-08T23:00:00+02:00",
       "restoreKind": "planned",
@@ -15,11 +15,37 @@
       "rawRestore": "08.12.2026 23:00"
     },
     {
+      "id": "1r1gsq4",
+      "number": 1,
+      "address": "НАУКОВА ВУЛ., 58/2",
+      "partial": false,
+      "progressPercent": 3,
+      "start": "2026-12-08T10:55:00+02:00",
+      "restore": "2026-12-08T15:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "08.12.2026 10:55",
+      "rawRestore": "08.12.2026 15:00"
+    },
+    {
+      "id": "llw87y",
+      "number": 1,
+      "address": "АКАДЕМІКА КОРОЛЬОВА ВУЛ.",
+      "partial": true,
+      "progressPercent": 7,
+      "start": "2026-12-08T10:40:00+02:00",
+      "restore": "2026-12-08T16:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "08.12.2026 10:40",
+      "rawRestore": "08.12.2026 16:00"
+    },
+    {
       "id": "16a9t3h",
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., Праведників Миру,Ольгіївський узв.-частк.",
       "partial": false,
-      "progressPercent": 8,
+      "progressPercent": 11,
       "start": "2026-12-08T09:55:00+02:00",
       "restore": "2026-12-08T20:00:00+02:00",
       "restoreKind": "planned",
@@ -33,7 +59,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-08T08:45:55.462Z"
+    "at": "2026-12-08T09:01:41.490Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
