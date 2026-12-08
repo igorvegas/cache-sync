@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T22:45:49.383Z",
+  "lastUpdated": "2026-12-08T23:01:11.543Z",
   "outages": [
     {
       "id": "rplut9",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "СЕВАСТОПОЛЬСЬКИЙ ПРОВ., частк.",
       "partial": false,
-      "progressPercent": 50,
+      "progressPercent": 51,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T12:00:00+02:00",
       "restoreKind": "planned",
@@ -32,26 +32,13 @@
       "number": 2,
       "address": "ПРАВЕДНИКІВ СВІТУ ВУЛ., Арх.Нештурхи,Балківська",
       "partial": false,
-      "progressPercent": 50,
+      "progressPercent": 51,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T12:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "08.12.2026 13:25",
       "rawRestore": "09.12.2026 12:00"
-    },
-    {
-      "id": "ys6h99",
-      "number": 1,
-      "address": "ЛЕСІ УКРАЇНКИ ПРОСП., Донорська",
-      "partial": true,
-      "progressPercent": 100,
-      "start": "2026-12-08T13:50:00+02:00",
-      "restore": "2026-12-08T22:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "08.12.2026 13:50",
-      "rawRestore": "08.12.2026 22:00"
     }
   ],
   "lastUpdateStatus": {
@@ -59,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-08T22:45:49.383Z"
+    "at": "2026-12-08T23:01:11.543Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
