@@ -1,18 +1,31 @@
 {
-  "lastUpdated": "2026-12-08T08:01:09.348Z",
+  "lastUpdated": "2026-12-08T08:15:48.593Z",
   "outages": [
     {
       "id": "rplut9",
       "number": 1,
       "address": "КРИЖАНІВКА Ж/М, Лески,Фонтанка",
       "partial": false,
-      "progressPercent": 48,
+      "progressPercent": 49,
       "start": "2026-12-07T22:00:00+02:00",
       "restore": "2026-12-08T23:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "07.12.2026 22:00",
       "rawRestore": "08.12.2026 23:00"
+    },
+    {
+      "id": "16a9t3h",
+      "number": 1,
+      "address": "БАЛКІВСЬКА ВУЛ., Праведників Миру,Ольгіївський узв.-частк.",
+      "partial": false,
+      "progressPercent": 3,
+      "start": "2026-12-08T09:55:00+02:00",
+      "restore": "2026-12-08T20:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "08.12.2026 09:55",
+      "rawRestore": "08.12.2026 20:00"
     }
   ],
   "lastUpdateStatus": {
@@ -20,7 +33,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-08T08:01:09.348Z"
+    "at": "2026-12-08T08:15:48.593Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
