@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-08T14:46:19.800Z",
+  "lastUpdated": "2026-12-08T15:15:48.698Z",
   "outages": [
     {
       "id": "rplut9",
       "number": 1,
       "address": "КРИЖАНІВКА Ж/М, Лески,Фонтанка",
       "partial": false,
-      "progressPercent": 75,
+      "progressPercent": 77,
       "start": "2026-12-07T22:00:00+02:00",
       "restore": "2026-12-08T23:00:00+02:00",
       "restoreKind": "planned",
@@ -54,24 +54,11 @@
       "rawRestore": "08.12.2026 15:55"
     },
     {
-      "id": "1fz899i",
-      "number": 1,
-      "address": "ОСТАПА ВИШНІ ВУЛ.",
-      "partial": true,
-      "progressPercent": 100,
-      "start": "2026-12-08T12:10:00+02:00",
-      "restore": "2026-12-08T14:00:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "08.12.2026 12:10",
-      "rawRestore": "08.12.2026 14:00"
-    },
-    {
       "id": "1mt96f7",
       "number": 1,
       "address": "ПРАВЕДНИКІВ СВІТУ ВУЛ., Арх.Нештурхи,Балківська",
       "partial": false,
-      "progressPercent": 51,
+      "progressPercent": 58,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-08T20:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +71,7 @@
       "number": 1,
       "address": "ЦЕГЛЯНА ВУЛ., вул.Шкодова гора,Демократична-частк.",
       "partial": false,
-      "progressPercent": 73,
+      "progressPercent": 84,
       "start": "2026-12-08T13:30:00+02:00",
       "restore": "2026-12-08T18:00:00+02:00",
       "restoreKind": "planned",
@@ -97,7 +84,7 @@
       "number": 1,
       "address": "ЛЕСІ УКРАЇНКИ ПРОСП., Донорська",
       "partial": true,
-      "progressPercent": 36,
+      "progressPercent": 42,
       "start": "2026-12-08T13:50:00+02:00",
       "restore": "2026-12-08T22:00:00+02:00",
       "restoreKind": "planned",
@@ -111,7 +98,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-08T14:46:19.800Z"
+    "at": "2026-12-08T15:15:48.698Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
