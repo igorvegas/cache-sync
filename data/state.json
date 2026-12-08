@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-08T13:31:48.484Z",
+  "lastUpdated": "2026-12-08T13:45:51.812Z",
   "outages": [
     {
       "id": "rplut9",
       "number": 1,
       "address": "КРИЖАНІВКА Ж/М, Лески,Фонтанка",
       "partial": false,
-      "progressPercent": 70,
+      "progressPercent": 71,
       "start": "2026-12-07T22:00:00+02:00",
       "restore": "2026-12-08T23:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "АКАДЕМІКА КОРОЛЬОВА ВУЛ.",
       "partial": true,
-      "progressPercent": 91,
+      "progressPercent": 96,
       "start": "2026-12-08T10:40:00+02:00",
       "restore": "2026-12-08T16:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., Праведників Миру,Ольгіївський узв.-частк.",
       "partial": false,
-      "progressPercent": 56,
+      "progressPercent": 58,
       "start": "2026-12-08T09:55:00+02:00",
       "restore": "2026-12-08T20:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "ПРАВЕДНИКІВ СВІТУ ВУЛ., Арх.Нештурхи,Балківська",
       "partial": false,
-      "progressPercent": 32,
+      "progressPercent": 36,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-08T20:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 1,
       "address": "ЦЕГЛЯНА ВУЛ., вул.Шкодова гора,Демократична-частк.",
       "partial": false,
-      "progressPercent": 45,
+      "progressPercent": 50,
       "start": "2026-12-08T13:30:00+02:00",
       "restore": "2026-12-08T18:00:00+02:00",
       "restoreKind": "planned",
@@ -97,7 +97,7 @@
       "number": 1,
       "address": "ЛЕСІ УКРАЇНКИ ПРОСП., Донорська",
       "partial": true,
-      "progressPercent": 21,
+      "progressPercent": 24,
       "start": "2026-12-08T13:50:00+02:00",
       "restore": "2026-12-08T22:00:00+02:00",
       "restoreKind": "planned",
@@ -111,7 +111,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-08T13:31:48.484Z"
+    "at": "2026-12-08T13:45:51.812Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
