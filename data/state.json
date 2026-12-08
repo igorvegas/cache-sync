@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T19:45:48.744Z",
+  "lastUpdated": "2026-12-08T20:01:12.726Z",
   "outages": [
     {
       "id": "rplut9",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ПРАВЕДНИКІВ СВІТУ ВУЛ., Арх.Нештурхи,Балківська",
       "partial": false,
-      "progressPercent": 37,
+      "progressPercent": 38,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T12:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ЛЕСІ УКРАЇНКИ ПРОСП., Донорська",
       "partial": true,
-      "progressPercent": 97,
+      "progressPercent": 100,
       "start": "2026-12-08T13:50:00+02:00",
       "restore": "2026-12-08T22:00:00+02:00",
       "restoreKind": "planned",
@@ -72,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-08T19:45:48.744Z"
+    "at": "2026-12-08T20:01:12.726Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
