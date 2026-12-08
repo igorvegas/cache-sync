@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-08T23:01:11.543Z",
+  "lastUpdated": "2026-12-08T23:15:51.504Z",
   "outages": [
     {
       "id": "rplut9",
       "number": 1,
       "address": "КРИЖАНІВКА Ж/М, Лески,Фонтанка",
       "partial": false,
-      "progressPercent": 56,
+      "progressPercent": 57,
       "start": "2026-12-07T22:00:00+02:00",
       "restore": "2026-12-09T22:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "СЕВАСТОПОЛЬСЬКИЙ ПРОВ., частк.",
       "partial": false,
-      "progressPercent": 51,
+      "progressPercent": 52,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T12:00:00+02:00",
       "restoreKind": "planned",
@@ -32,13 +32,26 @@
       "number": 2,
       "address": "ПРАВЕДНИКІВ СВІТУ ВУЛ., Арх.Нештурхи,Балківська",
       "partial": false,
-      "progressPercent": 51,
+      "progressPercent": 52,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T12:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "08.12.2026 13:25",
       "rawRestore": "09.12.2026 12:00"
+    },
+    {
+      "id": "ys6h99",
+      "number": 1,
+      "address": "ЛЕСІ УКРАЇНКИ ПРОСП., Донорська",
+      "partial": true,
+      "progressPercent": 100,
+      "start": "2026-12-08T13:50:00+02:00",
+      "restore": "2026-12-08T23:30:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
+      "rawStart": "08.12.2026 13:50",
+      "rawRestore": "08.12.2026 23:30"
     }
   ],
   "lastUpdateStatus": {
@@ -46,7 +59,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-08T23:01:11.543Z"
+    "at": "2026-12-08T23:15:51.504Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
