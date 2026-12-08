@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-08T07:46:29.992Z",
+  "lastUpdated": "2026-12-08T08:01:09.348Z",
   "outages": [
     {
       "id": "rplut9",
       "number": 1,
       "address": "КРИЖАНІВКА Ж/М, Лески,Фонтанка",
       "partial": false,
-      "progressPercent": 47,
+      "progressPercent": 48,
       "start": "2026-12-07T22:00:00+02:00",
       "restore": "2026-12-08T23:00:00+02:00",
       "restoreKind": "planned",
@@ -20,7 +20,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-08T07:46:29.992Z"
+    "at": "2026-12-08T08:01:09.348Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
