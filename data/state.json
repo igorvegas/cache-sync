@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-08T16:15:56.500Z",
+  "lastUpdated": "2026-12-08T16:45:51.135Z",
   "outages": [
     {
       "id": "rplut9",
       "number": 1,
       "address": "КРИЖАНІВКА Ж/М, Лески,Фонтанка",
       "partial": false,
-      "progressPercent": 81,
+      "progressPercent": 83,
       "start": "2026-12-07T22:00:00+02:00",
       "restore": "2026-12-08T23:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "АКАДЕМІКА КОРОЛЬОВА ВУЛ.",
       "partial": true,
-      "progressPercent": 57,
+      "progressPercent": 61,
       "start": "2026-12-08T10:40:00+02:00",
       "restore": "2026-12-08T23:55:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ПРАВЕДНИКІВ СВІТУ ВУЛ., Арх.Нештурхи,Балківська",
       "partial": false,
-      "progressPercent": 74,
+      "progressPercent": 81,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-08T20:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "ЛЕСІ УКРАЇНКИ ПРОСП., Донорська",
       "partial": true,
-      "progressPercent": 54,
+      "progressPercent": 60,
       "start": "2026-12-08T13:50:00+02:00",
       "restore": "2026-12-08T22:00:00+02:00",
       "restoreKind": "planned",
@@ -85,7 +85,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-08T16:15:56.500Z"
+    "at": "2026-12-08T16:45:51.135Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
