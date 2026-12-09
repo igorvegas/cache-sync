@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-09T18:46:22.978Z",
+  "lastUpdated": "2026-12-09T19:02:20.362Z",
   "outages": [
     {
       "id": "rplut9",
       "number": 1,
       "address": "КРИЖАНІВКА Ж/М, Лески,Фонтанка",
       "partial": false,
-      "progressPercent": 97,
+      "progressPercent": 98,
       "start": "2026-12-07T22:00:00+02:00",
       "restore": "2026-12-09T22:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ТІНИСТА ВУЛ., частково Генуєзська",
       "partial": false,
-      "progressPercent": 39,
+      "progressPercent": 44,
       "start": "2026-12-09T18:45:00+02:00",
       "restore": "2026-12-09T23:59:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ПЕТРА ЛЕЩЕНКО ВУЛ.,",
       "partial": false,
-      "progressPercent": 25,
+      "progressPercent": 26,
       "start": "2026-12-09T15:10:00+02:00",
       "restore": "2026-12-10T14:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "СЕВАСТОПОЛЬСЬКИЙ ПРОВ., Стельмаха частк.",
       "partial": false,
-      "progressPercent": 93,
+      "progressPercent": 94,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T23:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "ПРАВЕДНИКІВ СВІТУ ВУЛ., Арх.Нештурхи,Балківська",
       "partial": false,
-      "progressPercent": 93,
+      "progressPercent": 94,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T23:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 3,
       "address": "1-Й ВАПНЯНИЙ ПРОВ., 7",
       "partial": false,
-      "progressPercent": 93,
+      "progressPercent": 94,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T23:00:00+02:00",
       "restoreKind": "planned",
@@ -85,7 +85,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-09T18:46:22.978Z"
+    "at": "2026-12-09T19:02:20.362Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
