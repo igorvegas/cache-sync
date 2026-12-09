@@ -1,12 +1,51 @@
 {
-  "lastUpdated": "2026-12-09T08:46:28.652Z",
+  "lastUpdated": "2026-12-09T09:01:47.112Z",
   "outages": [
     {
-      "id": "1gt3p9s",
+      "id": "1xqaxrx",
       "number": 1,
-      "address": "ГЕТЬМАНА САГАЙДАЧНОГО БУЛ., Леонтовича, Обсерваторний пров, В.Рутків",
+      "address": "ЄВГЕН ЧИКАЛЕНКО ВУЛ.",
+      "partial": true,
+      "progressPercent": 4,
+      "start": "2026-12-09T10:50:00+02:00",
+      "restore": "2026-12-09T16:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "09.12.2026 10:50",
+      "rawRestore": "09.12.2026 16:00"
+    },
+    {
+      "id": "1fw1qtn",
+      "number": 2,
+      "address": "АКАДЕМІКА КОРОЛЬОВА ВУЛ., частково Архітекторська, Сім'ї Глодан",
       "partial": false,
-      "progressPercent": 2,
+      "progressPercent": 4,
+      "start": "2026-12-09T10:50:00+02:00",
+      "restore": "2026-12-09T16:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "09.12.2026 10:50",
+      "rawRestore": "09.12.2026 16:00"
+    },
+    {
+      "id": "19k56sl",
+      "number": 1,
+      "address": "ВОЛОДИМИРА РУТКІВСЬКОГО ВУЛ.,",
+      "partial": false,
+      "progressPercent": 6,
+      "start": "2026-12-09T10:40:00+02:00",
+      "restore": "2026-12-09T17:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "09.12.2026 10:40",
+      "rawRestore": "09.12.2026 17:00"
+    },
+    {
+      "id": "ymfxu1",
+      "number": 2,
+      "address": "ГЕТЬМАНА САГАЙДАЧНОГО БУЛ., Леонтовича, Обсерваторний пров,",
+      "partial": false,
+      "progressPercent": 6,
       "start": "2026-12-09T10:40:00+02:00",
       "restore": "2026-12-09T17:00:00+02:00",
       "restoreKind": "planned",
@@ -28,11 +67,11 @@
       "rawRestore": "09.12.2026 22:00"
     },
     {
-      "id": "1j2kka2",
+      "id": "1mt96f7",
       "number": 1,
-      "address": "СЕВАСТОПОЛЬСЬКИЙ ПРОВ., Стельмаха частк.",
+      "address": "ПРАВЕДНИКІВ СВІТУ ВУЛ., Арх.Нештурхи,Балківська",
       "partial": false,
-      "progressPercent": 95,
+      "progressPercent": 96,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T12:00:00+02:00",
       "restoreKind": "planned",
@@ -41,11 +80,11 @@
       "rawRestore": "09.12.2026 12:00"
     },
     {
-      "id": "1mt96f7",
+      "id": "1j2kka2",
       "number": 2,
-      "address": "ПРАВЕДНИКІВ СВІТУ ВУЛ., Арх.Нештурхи,Балківська",
+      "address": "СЕВАСТОПОЛЬСЬКИЙ ПРОВ., Стельмаха частк.",
       "partial": false,
-      "progressPercent": 95,
+      "progressPercent": 96,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T12:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +97,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО, пров. Агрономічний,",
       "partial": false,
-      "progressPercent": 10,
+      "progressPercent": 12,
       "start": "2026-12-09T09:40:00+02:00",
       "restore": "2026-12-09T21:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +110,7 @@
       "number": 2,
       "address": "БІЛЯЇВКА МІСТО, вул. Волошкова",
       "partial": false,
-      "progressPercent": 10,
+      "progressPercent": 12,
       "start": "2026-12-09T09:40:00+02:00",
       "restore": "2026-12-09T21:00:00+02:00",
       "restoreKind": "planned",
@@ -85,7 +124,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-09T08:46:28.652Z"
+    "at": "2026-12-09T09:01:47.112Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
