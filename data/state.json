@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-09T11:01:18.173Z",
+  "lastUpdated": "2026-12-09T11:02:57.724Z",
   "outages": [
     {
       "id": "1xqaxrx",
       "number": 1,
       "address": "ЄВГЕН ЧИКАЛЕНКО ВУЛ.",
       "partial": true,
-      "progressPercent": 42,
+      "progressPercent": 43,
       "start": "2026-12-09T10:50:00+02:00",
       "restore": "2026-12-09T16:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "АКАДЕМІКА КОРОЛЬОВА ВУЛ., частково Архітекторська, Сім'ї Глодан",
       "partial": false,
-      "progressPercent": 42,
+      "progressPercent": 43,
       "start": "2026-12-09T10:50:00+02:00",
       "restore": "2026-12-09T16:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ВОЛОДИМИРА РУТКІВСЬКОГО ВУЛ., Маразліївська",
       "partial": false,
-      "progressPercent": 37,
+      "progressPercent": 38,
       "start": "2026-12-09T10:40:00+02:00",
       "restore": "2026-12-09T17:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 2,
       "address": "ГЕТЬМАНА САГАЙДАЧНОГО БУЛ., Леонтовича, Обсерваторний пров,",
       "partial": false,
-      "progressPercent": 37,
+      "progressPercent": 38,
       "start": "2026-12-09T10:40:00+02:00",
       "restore": "2026-12-09T17:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "КРАСНОВА ВУЛ., частк.А.Бачинського,П.Шклярука",
       "partial": false,
-      "progressPercent": 26,
+      "progressPercent": 27,
       "start": "2026-12-09T11:15:00+02:00",
       "restore": "2026-12-09T18:00:00+02:00",
       "restoreKind": "planned",
@@ -150,7 +150,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-09T11:01:18.173Z"
+    "at": "2026-12-09T11:02:57.724Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
