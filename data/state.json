@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T23:45:46.558Z",
+  "lastUpdated": "2026-12-09T00:01:17.297Z",
   "outages": [
     {
       "id": "rplut9",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "СЕВАСТОПОЛЬСЬКИЙ ПРОВ., частк.",
       "partial": false,
-      "progressPercent": 55,
+      "progressPercent": 56,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T12:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 2,
       "address": "ПРАВЕДНИКІВ СВІТУ ВУЛ., Арх.Нештурхи,Балківська",
       "partial": false,
-      "progressPercent": 55,
+      "progressPercent": 56,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T12:00:00+02:00",
       "restoreKind": "planned",
@@ -59,7 +59,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-08T23:45:46.558Z"
+    "at": "2026-12-09T00:01:17.297Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
