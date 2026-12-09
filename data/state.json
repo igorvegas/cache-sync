@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-09T19:31:12.858Z",
+  "lastUpdated": "2026-12-09T20:01:16.506Z",
   "outages": [
     {
       "id": "rplut9",
       "number": 1,
       "address": "КРИЖАНІВКА Ж/М, Лески,Фонтанка",
       "partial": false,
-      "progressPercent": 99,
+      "progressPercent": 100,
       "start": "2026-12-07T22:00:00+02:00",
       "restore": "2026-12-09T22:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ТІНИСТА ВУЛ., частк.Генуезька,Балтіморська",
       "partial": false,
-      "progressPercent": 53,
+      "progressPercent": 63,
       "start": "2026-12-09T18:45:00+02:00",
       "restore": "2026-12-09T23:59:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ПЕТРА ЛЕЩЕНКО ВУЛ.,",
       "partial": false,
-      "progressPercent": 28,
+      "progressPercent": 30,
       "start": "2026-12-09T15:10:00+02:00",
       "restore": "2026-12-10T14:00:00+02:00",
       "restoreKind": "planned",
@@ -45,39 +45,39 @@
       "number": 1,
       "address": "СЕВАСТОПОЛЬСЬКИЙ ПРОВ., Стельмаха частк.",
       "partial": false,
-      "progressPercent": 96,
+      "progressPercent": 100,
       "start": "2026-12-08T13:25:00+02:00",
-      "restore": "2026-12-09T23:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-09T21:38:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "08.12.2026 13:25",
-      "rawRestore": "09.12.2026 23:00"
+      "rawRestore": "09.12.2026 21:38"
     },
     {
       "id": "1mt96f7",
       "number": 2,
       "address": "ПРАВЕДНИКІВ СВІТУ ВУЛ., Арх.Нештурхи,Балківська",
       "partial": false,
-      "progressPercent": 96,
+      "progressPercent": 100,
       "start": "2026-12-08T13:25:00+02:00",
-      "restore": "2026-12-09T23:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-09T21:38:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "08.12.2026 13:25",
-      "rawRestore": "09.12.2026 23:00"
+      "rawRestore": "09.12.2026 21:38"
     },
     {
       "id": "61orp8",
       "number": 3,
       "address": "1-Й ВАПНЯНИЙ ПРОВ., 7",
       "partial": false,
-      "progressPercent": 96,
+      "progressPercent": 100,
       "start": "2026-12-08T13:25:00+02:00",
-      "restore": "2026-12-09T23:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-09T21:38:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "08.12.2026 13:25",
-      "rawRestore": "09.12.2026 23:00"
+      "rawRestore": "09.12.2026 21:38"
     }
   ],
   "lastUpdateStatus": {
@@ -85,7 +85,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-09T19:31:12.858Z"
+    "at": "2026-12-09T20:01:16.506Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
