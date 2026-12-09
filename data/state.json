@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:02:20.362Z",
+  "lastUpdated": "2026-12-09T19:15:52.537Z",
   "outages": [
     {
       "id": "rplut9",
@@ -15,11 +15,11 @@
       "rawRestore": "09.12.2026 22:00"
     },
     {
-      "id": "s5cvjc",
+      "id": "vdj67t",
       "number": 1,
-      "address": "ТІНИСТА ВУЛ., частково Генуєзська",
+      "address": "ТІНИСТА ВУЛ., частк.Генуезька,Балтіморська",
       "partial": false,
-      "progressPercent": 44,
+      "progressPercent": 48,
       "start": "2026-12-09T18:45:00+02:00",
       "restore": "2026-12-09T23:59:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ПЕТРА ЛЕЩЕНКО ВУЛ.,",
       "partial": false,
-      "progressPercent": 26,
+      "progressPercent": 27,
       "start": "2026-12-09T15:10:00+02:00",
       "restore": "2026-12-10T14:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "СЕВАСТОПОЛЬСЬКИЙ ПРОВ., Стельмаха частк.",
       "partial": false,
-      "progressPercent": 94,
+      "progressPercent": 95,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T23:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "ПРАВЕДНИКІВ СВІТУ ВУЛ., Арх.Нештурхи,Балківська",
       "partial": false,
-      "progressPercent": 94,
+      "progressPercent": 95,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T23:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 3,
       "address": "1-Й ВАПНЯНИЙ ПРОВ., 7",
       "partial": false,
-      "progressPercent": 94,
+      "progressPercent": 95,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T23:00:00+02:00",
       "restoreKind": "planned",
@@ -85,7 +85,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-09T19:02:20.362Z"
+    "at": "2026-12-09T19:15:52.537Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
