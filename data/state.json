@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T08:15:56.105Z",
+  "lastUpdated": "2026-12-09T08:31:13.844Z",
   "outages": [
     {
       "id": "rplut9",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "СЕВАСТОПОЛЬСЬКИЙ ПРОВ., Стельмаха частк.",
       "partial": false,
-      "progressPercent": 92,
+      "progressPercent": 93,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T12:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 2,
       "address": "ПРАВЕДНИКІВ СВІТУ ВУЛ., Арх.Нештурхи,Балківська",
       "partial": false,
-      "progressPercent": 92,
+      "progressPercent": 93,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T12:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "БІЛЯЇВКА МІСТО, пров. Агрономічний,",
       "partial": false,
-      "progressPercent": 5,
+      "progressPercent": 8,
       "start": "2026-12-09T09:40:00+02:00",
       "restore": "2026-12-09T21:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "БІЛЯЇВКА МІСТО, вул. Волошкова",
       "partial": false,
-      "progressPercent": 5,
+      "progressPercent": 8,
       "start": "2026-12-09T09:40:00+02:00",
       "restore": "2026-12-09T21:00:00+02:00",
       "restoreKind": "planned",
@@ -72,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-09T08:15:56.105Z"
+    "at": "2026-12-09T08:31:13.844Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
