@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:15:55.016Z",
+  "lastUpdated": "2026-12-09T20:31:03.198Z",
   "outages": [
     {
       "id": "rplut9",
@@ -8,18 +8,31 @@
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-07T22:00:00+02:00",
-      "restore": "2026-12-09T22:00:00+02:00",
+      "restore": "2026-12-09T22:30:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "07.12.2026 22:00",
-      "rawRestore": "09.12.2026 22:00"
+      "rawRestore": "09.12.2026 22:30"
+    },
+    {
+      "id": "1udqktu",
+      "number": 1,
+      "address": "СВІТЛИЙ ПРОВ.,",
+      "partial": false,
+      "progressPercent": 72,
+      "start": "2026-12-09T18:45:00+02:00",
+      "restore": "2026-12-09T23:59:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "09.12.2026 18:45",
+      "rawRestore": "09.12.2026 23:59"
     },
     {
       "id": "vdj67t",
-      "number": 1,
+      "number": 2,
       "address": "ТІНИСТА ВУЛ., частк.Генуезька,Балтіморська",
       "partial": false,
-      "progressPercent": 67,
+      "progressPercent": 72,
       "start": "2026-12-09T18:45:00+02:00",
       "restore": "2026-12-09T23:59:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +45,7 @@
       "number": 1,
       "address": "ПЕТРА ЛЕЩЕНКО ВУЛ.,",
       "partial": false,
-      "progressPercent": 31,
+      "progressPercent": 32,
       "start": "2026-12-09T15:10:00+02:00",
       "restore": "2026-12-10T14:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +97,7 @@
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., 26",
       "partial": false,
-      "progressPercent": 6,
+      "progressPercent": 8,
       "start": "2026-12-09T21:38:00+02:00",
       "restore": "2026-12-10T09:00:00+02:00",
       "restoreKind": "planned",
@@ -98,7 +111,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-09T20:15:55.016Z"
+    "at": "2026-12-09T20:31:03.198Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
