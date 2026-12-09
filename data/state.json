@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T15:01:16.706Z",
+  "lastUpdated": "2026-12-09T15:15:57.526Z",
   "outages": [
     {
       "id": "1xqaxrx",
@@ -84,7 +84,7 @@
       "number": 1,
       "address": "ПЕТРА ЛЕЩЕНКО ВУЛ.,",
       "partial": false,
-      "progressPercent": 8,
+      "progressPercent": 9,
       "start": "2026-12-09T15:10:00+02:00",
       "restore": "2026-12-10T14:00:00+02:00",
       "restoreKind": "planned",
@@ -97,7 +97,7 @@
       "number": 1,
       "address": "КРАСНОВА ВУЛ., частк.А.Бачинського,П.Шклярука",
       "partial": false,
-      "progressPercent": 85,
+      "progressPercent": 89,
       "start": "2026-12-09T11:15:00+02:00",
       "restore": "2026-12-09T18:00:00+02:00",
       "restoreKind": "planned",
@@ -110,7 +110,7 @@
       "number": 2,
       "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., 25-33, Адміральський пр-т 25-35/3",
       "partial": false,
-      "progressPercent": 85,
+      "progressPercent": 89,
       "start": "2026-12-09T11:15:00+02:00",
       "restore": "2026-12-09T18:00:00+02:00",
       "restoreKind": "planned",
@@ -189,7 +189,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-09T15:01:16.706Z"
+    "at": "2026-12-09T15:15:57.526Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
