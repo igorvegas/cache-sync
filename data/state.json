@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T17:31:14.023Z",
+  "lastUpdated": "2026-12-09T17:46:07.438Z",
   "outages": [
     {
       "id": "rplut9",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ТІНИСТА ВУЛ., частково Генуєзська",
       "partial": false,
-      "progressPercent": 15,
+      "progressPercent": 19,
       "start": "2026-12-09T18:45:00+02:00",
       "restore": "2026-12-09T23:59:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ПЕТРА ЛЕЩЕНКО ВУЛ.,",
       "partial": false,
-      "progressPercent": 19,
+      "progressPercent": 20,
       "start": "2026-12-09T15:10:00+02:00",
       "restore": "2026-12-10T14:00:00+02:00",
       "restoreKind": "planned",
@@ -111,7 +111,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-09T17:31:14.023Z"
+    "at": "2026-12-09T17:46:07.438Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
