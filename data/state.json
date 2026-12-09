@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-09T08:01:13.978Z",
+  "lastUpdated": "2026-12-09T08:15:56.105Z",
   "outages": [
     {
       "id": "rplut9",
       "number": 1,
       "address": "КРИЖАНІВКА Ж/М, Лески,Фонтанка",
       "partial": false,
-      "progressPercent": 75,
+      "progressPercent": 76,
       "start": "2026-12-07T22:00:00+02:00",
       "restore": "2026-12-09T22:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "СЕВАСТОПОЛЬСЬКИЙ ПРОВ., Стельмаха частк.",
       "partial": false,
-      "progressPercent": 91,
+      "progressPercent": 92,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T12:00:00+02:00",
       "restoreKind": "planned",
@@ -32,13 +32,39 @@
       "number": 2,
       "address": "ПРАВЕДНИКІВ СВІТУ ВУЛ., Арх.Нештурхи,Балківська",
       "partial": false,
-      "progressPercent": 91,
+      "progressPercent": 92,
       "start": "2026-12-08T13:25:00+02:00",
       "restore": "2026-12-09T12:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "08.12.2026 13:25",
       "rawRestore": "09.12.2026 12:00"
+    },
+    {
+      "id": "10n7dwc",
+      "number": 1,
+      "address": "БІЛЯЇВКА МІСТО, пров. Агрономічний,",
+      "partial": false,
+      "progressPercent": 5,
+      "start": "2026-12-09T09:40:00+02:00",
+      "restore": "2026-12-09T21:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "09.12.2026 09:40",
+      "rawRestore": "09.12.2026 21:00"
+    },
+    {
+      "id": "8zmuhl",
+      "number": 2,
+      "address": "БІЛЯЇВКА МІСТО, вул. Волошкова",
+      "partial": false,
+      "progressPercent": 5,
+      "start": "2026-12-09T09:40:00+02:00",
+      "restore": "2026-12-09T21:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "09.12.2026 09:40",
+      "rawRestore": "09.12.2026 21:00"
     }
   ],
   "lastUpdateStatus": {
@@ -46,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-09T08:01:13.978Z"
+    "at": "2026-12-09T08:15:56.105Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
