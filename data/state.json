@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T21:31:07.302Z",
+  "lastUpdated": "2026-12-09T21:45:51.926Z",
   "outages": [
     {
       "id": "rplut9",
@@ -8,44 +8,44 @@
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-07T22:00:00+02:00",
-      "restore": "2026-12-09T23:30:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-09T23:40:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "07.12.2026 22:00",
-      "rawRestore": "09.12.2026 23:30"
-    },
-    {
-      "id": "1udqktu",
-      "number": 1,
-      "address": "СВІТЛИЙ ПРОВ.,",
-      "partial": false,
-      "progressPercent": 91,
-      "start": "2026-12-09T18:45:00+02:00",
-      "restore": "2026-12-09T23:59:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
-      "rawStart": "09.12.2026 18:45",
-      "rawRestore": "09.12.2026 23:59"
+      "rawRestore": "09.12.2026 23:40"
     },
     {
       "id": "vdj67t",
-      "number": 2,
+      "number": 1,
       "address": "ТІНИСТА ВУЛ., частк.Генуезька,Балтіморська",
       "partial": false,
-      "progressPercent": 91,
+      "progressPercent": 45,
       "start": "2026-12-09T18:45:00+02:00",
-      "restore": "2026-12-09T23:59:00+02:00",
+      "restore": "2026-12-10T06:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "09.12.2026 18:45",
-      "rawRestore": "09.12.2026 23:59"
+      "rawRestore": "10.12.2026 06:00"
+    },
+    {
+      "id": "1udqktu",
+      "number": 2,
+      "address": "СВІТЛИЙ ПРОВ.,",
+      "partial": false,
+      "progressPercent": 45,
+      "start": "2026-12-09T18:45:00+02:00",
+      "restore": "2026-12-10T06:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "09.12.2026 18:45",
+      "rawRestore": "10.12.2026 06:00"
     },
     {
       "id": "ifqq56",
       "number": 1,
       "address": "ПЕТРА ЛЕЩЕНКО ВУЛ.,",
       "partial": false,
-      "progressPercent": 37,
+      "progressPercent": 38,
       "start": "2026-12-09T15:10:00+02:00",
       "restore": "2026-12-10T14:00:00+02:00",
       "restoreKind": "planned",
@@ -97,7 +97,7 @@
       "number": 1,
       "address": "БАЛКІВСЬКА ВУЛ., 26",
       "partial": false,
-      "progressPercent": 17,
+      "progressPercent": 19,
       "start": "2026-12-09T21:38:00+02:00",
       "restore": "2026-12-10T09:00:00+02:00",
       "restoreKind": "planned",
@@ -111,7 +111,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-09T21:31:07.302Z"
+    "at": "2026-12-09T21:45:51.926Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
