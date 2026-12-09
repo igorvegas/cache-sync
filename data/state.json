@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T16:32:46.064Z",
+  "lastUpdated": "2026-12-09T16:45:51.734Z",
   "outages": [
     {
       "id": "1xqaxrx",
@@ -28,21 +28,8 @@
       "rawRestore": "09.12.2026 16:00"
     },
     {
-      "id": "n8kdl5",
-      "number": 1,
-      "address": "ВОЛОДИМИРА РУТКІВСЬКОГО ВУЛ., Маразліївська",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-09T10:40:00+02:00",
-      "restore": "2026-12-09T16:05:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "09.12.2026 10:40",
-      "rawRestore": "09.12.2026 16:05"
-    },
-    {
       "id": "ymfxu1",
-      "number": 2,
+      "number": 1,
       "address": "ГЕТЬМАНА САГАЙДАЧНОГО БУЛ., Леонтовича, Обсерваторний пров,",
       "partial": false,
       "progressPercent": 100,
@@ -55,8 +42,21 @@
     },
     {
       "id": "1miyc3",
-      "number": 3,
+      "number": 2,
       "address": "ГЕРОЇВ ПРИКОРДОННИКІВ ВУЛ.,",
+      "partial": false,
+      "progressPercent": 100,
+      "start": "2026-12-09T10:40:00+02:00",
+      "restore": "2026-12-09T16:05:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
+      "rawStart": "09.12.2026 10:40",
+      "rawRestore": "09.12.2026 16:05"
+    },
+    {
+      "id": "n8kdl5",
+      "number": 3,
+      "address": "ВОЛОДИМИРА РУТКІВСЬКОГО ВУЛ., Маразліївська",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-09T10:40:00+02:00",
@@ -84,7 +84,7 @@
       "number": 1,
       "address": "ПЕТРА ЛЕЩЕНКО ВУЛ.,",
       "partial": false,
-      "progressPercent": 15,
+      "progressPercent": 16,
       "start": "2026-12-09T15:10:00+02:00",
       "restore": "2026-12-10T14:00:00+02:00",
       "restoreKind": "planned",
@@ -93,9 +93,9 @@
       "rawRestore": "10.12.2026 14:00"
     },
     {
-      "id": "1ywm9a7",
+      "id": "1lx2905",
       "number": 1,
-      "address": "КРАСНОВА ВУЛ., частк.А.Бачинського,П.Шклярука",
+      "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., 25-33, Адміральський пр-т 25-35/3",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-09T11:15:00+02:00",
@@ -106,9 +106,9 @@
       "rawRestore": "09.12.2026 17:30"
     },
     {
-      "id": "1lx2905",
+      "id": "1ywm9a7",
       "number": 2,
-      "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., 25-33, Адміральський пр-т 25-35/3",
+      "address": "КРАСНОВА ВУЛ., частк.А.Бачинського,П.Шклярука",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-09T11:15:00+02:00",
@@ -156,32 +156,6 @@
       "restoreColor": "#60b6d9",
       "rawStart": "08.12.2026 13:25",
       "rawRestore": "09.12.2026 23:00"
-    },
-    {
-      "id": "10n7dwc",
-      "number": 1,
-      "address": "БІЛЯЇВКА МІСТО, пров. Агрономічний,",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-09T09:40:00+02:00",
-      "restore": "2026-12-09T15:40:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "09.12.2026 09:40",
-      "rawRestore": "09.12.2026 15:40"
-    },
-    {
-      "id": "8zmuhl",
-      "number": 2,
-      "address": "БІЛЯЇВКА МІСТО, вул. Волошкова",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-09T09:40:00+02:00",
-      "restore": "2026-12-09T15:40:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "09.12.2026 09:40",
-      "rawRestore": "09.12.2026 15:40"
     }
   ],
   "lastUpdateStatus": {
@@ -189,7 +163,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-09T16:32:46.064Z"
+    "at": "2026-12-09T16:45:51.734Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
