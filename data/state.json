@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-10T08:16:06.172Z",
+  "lastUpdated": "2026-12-10T08:31:04.565Z",
   "outages": [
     {
       "id": "ifqq56",
       "number": 1,
       "address": "ПЕТРА ЛЕЩЕНКО ВУЛ.,",
       "partial": false,
-      "progressPercent": 84,
+      "progressPercent": 85,
       "start": "2026-12-09T15:10:00+02:00",
       "restore": "2026-12-10T14:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ЛІСКИ Ж/М, Крижановка",
       "partial": false,
-      "progressPercent": 53,
+      "progressPercent": 56,
       "start": "2026-12-10T06:00:00+02:00",
       "restore": "2026-12-10T14:00:00+02:00",
       "restoreKind": "planned",
@@ -33,7 +33,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-10T08:16:06.172Z"
+    "at": "2026-12-10T08:31:04.565Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
