@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T04:45:48.368Z",
+  "lastUpdated": "2026-12-10T05:01:12.984Z",
   "outages": [
     {
       "id": "vdj67t",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ПЕТРА ЛЕЩЕНКО ВУЛ.,",
       "partial": false,
-      "progressPercent": 68,
+      "progressPercent": 69,
       "start": "2026-12-09T15:10:00+02:00",
       "restore": "2026-12-10T14:00:00+02:00",
       "restoreKind": "planned",
@@ -52,6 +52,19 @@
       "restoreColor": null,
       "rawStart": "09.12.2026 21:38",
       "rawRestore": "10.12.2026 05:38"
+    },
+    {
+      "id": "1waft26",
+      "number": 1,
+      "address": "ЛІСКИ Ж/М, Крижановка",
+      "partial": false,
+      "progressPercent": 13,
+      "start": "2026-12-10T06:00:00+02:00",
+      "restore": "2026-12-10T14:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "10.12.2026 06:00",
+      "rawRestore": "10.12.2026 14:00"
     }
   ],
   "lastUpdateStatus": {
@@ -59,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-10T04:45:48.368Z"
+    "at": "2026-12-10T05:01:12.984Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
