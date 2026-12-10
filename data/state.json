@@ -1,12 +1,25 @@
 {
-  "lastUpdated": "2026-12-10T09:15:50.158Z",
+  "lastUpdated": "2026-12-10T09:31:12.365Z",
   "outages": [
+    {
+      "id": "9u7o2r",
+      "number": 1,
+      "address": "СЛОБІДКА РАЙОН ВУЛ.",
+      "partial": true,
+      "progressPercent": 6,
+      "start": "2026-12-10T11:08:00+02:00",
+      "restore": "2026-12-10T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "10.12.2026 11:08",
+      "rawRestore": "10.12.2026 18:00"
+    },
     {
       "id": "ifqq56",
       "number": 1,
       "address": "ПЕТРА ЛЕЩЕНКО ВУЛ.,",
       "partial": false,
-      "progressPercent": 88,
+      "progressPercent": 89,
       "start": "2026-12-09T15:10:00+02:00",
       "restore": "2026-12-10T14:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +32,7 @@
       "number": 1,
       "address": "ЛІСКИ Ж/М, Крижановка",
       "partial": false,
-      "progressPercent": 66,
+      "progressPercent": 69,
       "start": "2026-12-10T06:00:00+02:00",
       "restore": "2026-12-10T14:00:00+02:00",
       "restoreKind": "planned",
@@ -33,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-10T09:15:50.158Z"
+    "at": "2026-12-10T09:31:12.365Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
