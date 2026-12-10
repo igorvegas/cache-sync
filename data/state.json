@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-10T12:45:50.131Z",
+  "lastUpdated": "2026-12-10T13:01:17.118Z",
   "outages": [
     {
       "id": "9u7o2r",
       "number": 1,
       "address": "СЛОБІДКА РАЙОН ВУЛ.",
       "partial": true,
-      "progressPercent": 53,
+      "progressPercent": 57,
       "start": "2026-12-10T11:08:00+02:00",
       "restore": "2026-12-10T18:00:00+02:00",
       "restoreKind": "planned",
@@ -15,11 +15,24 @@
       "rawRestore": "10.12.2026 18:00"
     },
     {
+      "id": "1ntctrc",
+      "number": 1,
+      "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Павла Кравцова",
+      "partial": false,
+      "progressPercent": 4,
+      "start": "2026-12-10T14:50:00+02:00",
+      "restore": "2026-12-10T20:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "10.12.2026 14:50",
+      "rawRestore": "10.12.2026 20:00"
+    },
+    {
       "id": "ifqq56",
       "number": 1,
       "address": "ПЕТРА ЛЕЩЕНКО ВУЛ.,",
       "partial": false,
-      "progressPercent": 88,
+      "progressPercent": 89,
       "start": "2026-12-09T15:10:00+02:00",
       "restore": "2026-12-10T18:00:00+02:00",
       "restoreKind": "planned",
@@ -28,11 +41,24 @@
       "rawRestore": "10.12.2026 18:00"
     },
     {
+      "id": "pwuck4",
+      "number": 1,
+      "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., 50-58, Космонавтів 1-7",
+      "partial": false,
+      "progressPercent": 3,
+      "start": "2026-12-10T14:50:00+02:00",
+      "restore": "2026-12-10T21:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "10.12.2026 14:50",
+      "rawRestore": "10.12.2026 21:00"
+    },
+    {
       "id": "1waft26",
       "number": 1,
       "address": "ЛІСКИ Ж/М, Крижановка",
       "partial": false,
-      "progressPercent": 55,
+      "progressPercent": 56,
       "start": "2026-12-10T06:00:00+02:00",
       "restore": "2026-12-10T22:00:00+02:00",
       "restoreKind": "planned",
@@ -46,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-10T12:45:50.131Z"
+    "at": "2026-12-10T13:01:17.118Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
