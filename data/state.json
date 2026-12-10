@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T14:01:16.663Z",
+  "lastUpdated": "2026-12-10T14:16:09.523Z",
   "outages": [
     {
       "id": "9u7o2r",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Павла Кравцова",
       "partial": false,
-      "progressPercent": 23,
+      "progressPercent": 28,
       "start": "2026-12-10T14:50:00+02:00",
       "restore": "2026-12-10T20:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ПЕТРА ЛЕЩЕНКО ВУЛ.,",
       "partial": false,
-      "progressPercent": 93,
+      "progressPercent": 94,
       "start": "2026-12-09T15:10:00+02:00",
       "restore": "2026-12-10T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., 50-58, Космонавтів 1-7",
       "partial": false,
-      "progressPercent": 19,
+      "progressPercent": 23,
       "start": "2026-12-10T14:50:00+02:00",
       "restore": "2026-12-10T21:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ЛІСКИ Ж/М, Крижановка",
       "partial": false,
-      "progressPercent": 63,
+      "progressPercent": 64,
       "start": "2026-12-10T06:00:00+02:00",
       "restore": "2026-12-10T22:00:00+02:00",
       "restoreKind": "planned",
@@ -72,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-10T14:01:16.663Z"
+    "at": "2026-12-10T14:16:09.523Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
