@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T05:15:55.993Z",
+  "lastUpdated": "2026-12-10T05:31:22.111Z",
   "outages": [
     {
       "id": "vdj67t",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ПЕТРА ЛЕЩЕНКО ВУЛ.,",
       "partial": false,
-      "progressPercent": 71,
+      "progressPercent": 72,
       "start": "2026-12-09T15:10:00+02:00",
       "restore": "2026-12-10T14:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ЛІСКИ Ж/М, Крижановка",
       "partial": false,
-      "progressPercent": 16,
+      "progressPercent": 19,
       "start": "2026-12-10T06:00:00+02:00",
       "restore": "2026-12-10T14:00:00+02:00",
       "restoreKind": "planned",
@@ -72,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-10T05:15:55.993Z"
+    "at": "2026-12-10T05:31:22.111Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
