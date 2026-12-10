@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-10T21:31:09.697Z",
+  "lastUpdated": "2026-12-10T21:45:55.059Z",
   "outages": [
     {
       "id": "1ntctrc",
       "number": 1,
       "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Павла Кравцова",
       "partial": false,
-      "progressPercent": 36,
+      "progressPercent": 37,
       "start": "2026-12-10T14:50:00+02:00",
       "restore": "2026-12-11T15:00:00+02:00",
       "restoreKind": "planned",
@@ -32,13 +32,13 @@
       "number": 1,
       "address": "ЛІСКИ Ж/М, Крижановка",
       "partial": false,
-      "progressPercent": 97,
+      "progressPercent": 100,
       "start": "2026-12-10T06:00:00+02:00",
-      "restore": "2026-12-10T23:59:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-10T23:25:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "10.12.2026 06:00",
-      "rawRestore": "10.12.2026 23:59"
+      "rawRestore": "10.12.2026 23:25"
     }
   ],
   "lastUpdateStatus": {
@@ -46,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-10T21:31:09.697Z"
+    "at": "2026-12-10T21:45:55.059Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
