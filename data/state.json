@@ -1,25 +1,25 @@
 {
-  "lastUpdated": "2026-12-10T13:15:49.106Z",
+  "lastUpdated": "2026-12-10T13:31:09.175Z",
   "outages": [
     {
       "id": "9u7o2r",
       "number": 1,
       "address": "СЛОБІДКА РАЙОН ВУЛ.",
       "partial": true,
-      "progressPercent": 60,
+      "progressPercent": 100,
       "start": "2026-12-10T11:08:00+02:00",
-      "restore": "2026-12-10T18:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-10T15:20:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "10.12.2026 11:08",
-      "rawRestore": "10.12.2026 18:00"
+      "rawRestore": "10.12.2026 15:20"
     },
     {
       "id": "1ntctrc",
       "number": 1,
       "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Павла Кравцова",
       "partial": false,
-      "progressPercent": 8,
+      "progressPercent": 13,
       "start": "2026-12-10T14:50:00+02:00",
       "restore": "2026-12-10T20:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ПЕТРА ЛЕЩЕНКО ВУЛ.,",
       "partial": false,
-      "progressPercent": 90,
+      "progressPercent": 91,
       "start": "2026-12-09T15:10:00+02:00",
       "restore": "2026-12-10T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ЛЮСТДОРФСЬКА ДОРОГА ВУЛ., 50-58, Космонавтів 1-7",
       "partial": false,
-      "progressPercent": 7,
+      "progressPercent": 11,
       "start": "2026-12-10T14:50:00+02:00",
       "restore": "2026-12-10T21:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ЛІСКИ Ж/М, Крижановка",
       "partial": false,
-      "progressPercent": 58,
+      "progressPercent": 59,
       "start": "2026-12-10T06:00:00+02:00",
       "restore": "2026-12-10T22:00:00+02:00",
       "restoreKind": "planned",
@@ -72,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-10T13:15:49.106Z"
+    "at": "2026-12-10T13:31:09.175Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
