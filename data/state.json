@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-10T20:02:19.080Z",
+  "lastUpdated": "2026-12-10T20:16:37.899Z",
   "outages": [
     {
       "id": "1ntctrc",
       "number": 1,
       "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Павла Кравцова",
       "partial": false,
-      "progressPercent": 30,
+      "progressPercent": 31,
       "start": "2026-12-10T14:50:00+02:00",
       "restore": "2026-12-11T15:00:00+02:00",
       "restoreKind": "planned",
@@ -19,13 +19,13 @@
       "number": 1,
       "address": "ХУТОРСЬКА ВУЛ., 26-38",
       "partial": false,
-      "progressPercent": 51,
+      "progressPercent": 100,
       "start": "2026-12-10T20:00:00+02:00",
-      "restore": "2026-12-11T00:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-10T22:10:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "10.12.2026 20:00",
-      "rawRestore": "11.12.2026 00:00"
+      "rawRestore": "10.12.2026 22:10"
     },
     {
       "id": "1waft26",
@@ -46,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-10T20:02:19.080Z"
+    "at": "2026-12-10T20:16:37.899Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
