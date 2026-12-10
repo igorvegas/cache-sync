@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-10T03:46:33.302Z",
+  "lastUpdated": "2026-12-10T04:01:55.730Z",
   "outages": [
     {
       "id": "1udqktu",
       "number": 1,
       "address": "СВІТЛИЙ ПРОВ.,",
       "partial": false,
-      "progressPercent": 98,
+      "progressPercent": 100,
       "start": "2026-12-09T18:45:00+02:00",
       "restore": "2026-12-10T06:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "ТІНИСТА ВУЛ., частк.Генуезька,Балтіморська",
       "partial": false,
-      "progressPercent": 98,
+      "progressPercent": 100,
       "start": "2026-12-09T18:45:00+02:00",
       "restore": "2026-12-10T06:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ПЕТРА ЛЕЩЕНКО ВУЛ.,",
       "partial": false,
-      "progressPercent": 64,
+      "progressPercent": 65,
       "start": "2026-12-09T15:10:00+02:00",
       "restore": "2026-12-10T14:00:00+02:00",
       "restoreKind": "planned",
@@ -59,7 +59,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-10T03:46:33.302Z"
+    "at": "2026-12-10T04:01:55.730Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
