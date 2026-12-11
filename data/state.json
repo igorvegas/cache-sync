@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T16:31:12.278Z",
+  "lastUpdated": "2026-12-11T16:45:51.635Z",
   "outages": [
     {
       "id": "8i594o",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Павла Кравцова",
       "partial": false,
-      "progressPercent": 89,
+      "progressPercent": 90,
       "start": "2026-12-10T14:50:00+02:00",
       "restore": "2026-12-11T22:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "АКАДЕМIКА САХАРОВА ВУЛ., 26 ; 36; 38; 40",
       "partial": false,
-      "progressPercent": 57,
+      "progressPercent": 59,
       "start": "2026-12-11T11:20:00+02:00",
       "restore": "2026-12-11T23:50:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "ОКРУЖНА ВУЛ.,",
       "partial": false,
-      "progressPercent": 61,
+      "progressPercent": 64,
       "start": "2026-12-11T13:00:00+02:00",
       "restore": "2026-12-11T22:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 2,
       "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 65/1-85, Баштанна",
       "partial": false,
-      "progressPercent": 61,
+      "progressPercent": 64,
       "start": "2026-12-11T13:00:00+02:00",
       "restore": "2026-12-11T22:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 3,
       "address": "МОЛОКОВА ПРОВ.,",
       "partial": false,
-      "progressPercent": 61,
+      "progressPercent": 64,
       "start": "2026-12-11T13:00:00+02:00",
       "restore": "2026-12-11T22:00:00+02:00",
       "restoreKind": "planned",
@@ -124,7 +124,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-11T16:31:12.278Z"
+    "at": "2026-12-11T16:45:51.635Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
