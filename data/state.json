@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T14:01:22.250Z",
+  "lastUpdated": "2026-12-11T14:15:51.914Z",
   "outages": [
     {
       "id": "4qbj7f",
@@ -15,11 +15,11 @@
       "rawRestore": "11.12.2026 15:10"
     },
     {
-      "id": "d2tjwi",
+      "id": "8i594o",
       "number": 1,
-      "address": "ПЕТРА ЛЕЩЕНКО ВУЛ., 36-60,",
+      "address": "ЧЕРНІВЕЦЬКИЙ ПРОВ., 31-40",
       "partial": false,
-      "progressPercent": 52,
+      "progressPercent": 57,
       "start": "2026-12-11T13:55:00+02:00",
       "restore": "2026-12-11T18:00:00+02:00",
       "restoreKind": "planned",
@@ -28,11 +28,11 @@
       "rawRestore": "11.12.2026 18:00"
     },
     {
-      "id": "8i594o",
+      "id": "d2tjwi",
       "number": 2,
-      "address": "ЧЕРНІВЕЦЬКИЙ ПРОВ., 31-40",
+      "address": "ПЕТРА ЛЕЩЕНКО ВУЛ., 36-60,",
       "partial": false,
-      "progressPercent": 52,
+      "progressPercent": 57,
       "start": "2026-12-11T13:55:00+02:00",
       "restore": "2026-12-11T18:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Павла Кравцова",
       "partial": false,
-      "progressPercent": 81,
+      "progressPercent": 82,
       "start": "2026-12-10T14:50:00+02:00",
       "restore": "2026-12-11T22:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "АКАДЕМIКА САХАРОВА ВУЛ., 26 ; 36; 38; 40",
       "partial": false,
-      "progressPercent": 61,
+      "progressPercent": 64,
       "start": "2026-12-11T11:20:00+02:00",
       "restore": "2026-12-11T19:00:00+02:00",
       "restoreKind": "planned",
@@ -67,11 +67,11 @@
       "rawRestore": "11.12.2026 19:00"
     },
     {
-      "id": "1yhj0hh",
+      "id": "quu1r9",
       "number": 1,
-      "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 65/1-85, Баштанна",
+      "address": "ОКРУЖНА ВУЛ.,",
       "partial": false,
-      "progressPercent": 76,
+      "progressPercent": 82,
       "start": "2026-12-11T13:00:00+02:00",
       "restore": "2026-12-11T17:00:00+02:00",
       "restoreKind": "planned",
@@ -80,11 +80,11 @@
       "rawRestore": "11.12.2026 17:00"
     },
     {
-      "id": "quu1r9",
+      "id": "1yhj0hh",
       "number": 2,
-      "address": "ОКРУЖНА ВУЛ.,",
+      "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 65/1-85, Баштанна",
       "partial": false,
-      "progressPercent": 76,
+      "progressPercent": 82,
       "start": "2026-12-11T13:00:00+02:00",
       "restore": "2026-12-11T17:00:00+02:00",
       "restoreKind": "planned",
@@ -136,7 +136,7 @@
       "number": 1,
       "address": "ЛІСКИ Ж/М,",
       "partial": false,
-      "progressPercent": 56,
+      "progressPercent": 58,
       "start": "2026-12-11T11:00:00+02:00",
       "restore": "2026-12-11T20:00:00+02:00",
       "restoreKind": "planned",
@@ -152,8 +152,8 @@
       "progressPercent": 100,
       "start": "2026-12-11T12:30:00+02:00",
       "restore": "2026-12-11T16:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "11.12.2026 12:30",
       "rawRestore": "11.12.2026 16:00"
     }
@@ -163,7 +163,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-11T14:01:22.250Z"
+    "at": "2026-12-11T14:15:51.914Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
