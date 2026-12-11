@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T19:15:46.547Z",
+  "lastUpdated": "2026-12-11T19:31:04.047Z",
   "outages": [
     {
       "id": "1ntctrc",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "АКАДЕМIКА САХАРОВА ВУЛ., 26 ; 36; 38; 40",
       "partial": false,
-      "progressPercent": 79,
+      "progressPercent": 81,
       "start": "2026-12-11T11:20:00+02:00",
       "restore": "2026-12-11T23:50:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 65/1-85, Баштанна",
       "partial": false,
-      "progressPercent": 92,
+      "progressPercent": 95,
       "start": "2026-12-11T13:00:00+02:00",
       "restore": "2026-12-11T22:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 2,
       "address": "ОКРУЖНА ВУЛ.,",
       "partial": false,
-      "progressPercent": 92,
+      "progressPercent": 95,
       "start": "2026-12-11T13:00:00+02:00",
       "restore": "2026-12-11T22:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 3,
       "address": "МОЛОКОВА ПРОВ.,",
       "partial": false,
-      "progressPercent": 92,
+      "progressPercent": 95,
       "start": "2026-12-11T13:00:00+02:00",
       "restore": "2026-12-11T22:00:00+02:00",
       "restoreKind": "planned",
@@ -72,7 +72,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-11T19:15:46.547Z"
+    "at": "2026-12-11T19:31:04.047Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
