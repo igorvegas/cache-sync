@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-11T10:45:49.099Z",
+  "lastUpdated": "2026-12-11T11:01:23.580Z",
   "outages": [
     {
       "id": "4qbj7f",
       "number": 1,
       "address": "СОНЯЧНА ВУЛ., 2-10, Світлий пров,7",
       "partial": false,
-      "progressPercent": 41,
+      "progressPercent": 46,
       "start": "2026-12-11T10:30:00+02:00",
       "restore": "2026-12-11T16:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 1,
       "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Павла Кравцова",
       "partial": false,
-      "progressPercent": 91,
+      "progressPercent": 92,
       "start": "2026-12-10T14:50:00+02:00",
       "restore": "2026-12-11T15:00:00+02:00",
       "restoreKind": "planned",
@@ -32,7 +32,7 @@
       "number": 1,
       "address": "АКАДЕМIКА САХАРОВА ВУЛ., 26 ; 36; 38; 40",
       "partial": false,
-      "progressPercent": 19,
+      "progressPercent": 22,
       "start": "2026-12-11T11:20:00+02:00",
       "restore": "2026-12-11T19:00:00+02:00",
       "restoreKind": "planned",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 78/25-82, Давіда Бурлюка,1-26",
       "partial": false,
-      "progressPercent": 38,
+      "progressPercent": 43,
       "start": "2026-12-11T10:45:00+02:00",
       "restore": "2026-12-11T16:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 2,
       "address": "КРИШТАЛЕВИЙ ПРОВУЛОК ВУЛ.,",
       "partial": false,
-      "progressPercent": 38,
+      "progressPercent": 43,
       "start": "2026-12-11T10:45:00+02:00",
       "restore": "2026-12-11T16:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +71,7 @@
       "number": 1,
       "address": "САДИКОВСЬКА ВУЛ., +Ясиновского+Мастерская частично.",
       "partial": false,
-      "progressPercent": 44,
+      "progressPercent": 51,
       "start": "2026-12-11T11:00:00+02:00",
       "restore": "2026-12-11T15:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +84,7 @@
       "number": 1,
       "address": "ЛІСКИ Ж/М,",
       "partial": false,
-      "progressPercent": 20,
+      "progressPercent": 22,
       "start": "2026-12-11T11:00:00+02:00",
       "restore": "2026-12-11T20:00:00+02:00",
       "restoreKind": "planned",
@@ -98,7 +98,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-11T10:45:49.099Z"
+    "at": "2026-12-11T11:01:23.580Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
