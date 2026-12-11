@@ -1,25 +1,38 @@
 {
-  "lastUpdated": "2026-12-11T19:31:04.047Z",
+  "lastUpdated": "2026-12-11T19:46:07.371Z",
   "outages": [
     {
       "id": "1ntctrc",
       "number": 1,
       "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Павла Кравцова",
       "partial": false,
-      "progressPercent": 98,
+      "progressPercent": 79,
       "start": "2026-12-10T14:50:00+02:00",
-      "restore": "2026-12-11T22:00:00+02:00",
+      "restore": "2026-12-12T06:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "10.12.2026 14:50",
-      "rawRestore": "11.12.2026 22:00"
+      "rawRestore": "12.12.2026 06:00"
+    },
+    {
+      "id": "1hy3stg",
+      "number": 2,
+      "address": "ЧОРНОМОРСЬКОГО КОЗАЦТВА ВУЛ., +Плыгуна + все переулки",
+      "partial": false,
+      "progressPercent": 79,
+      "start": "2026-12-10T14:50:00+02:00",
+      "restore": "2026-12-12T06:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "10.12.2026 14:50",
+      "rawRestore": "12.12.2026 06:00"
     },
     {
       "id": "1tl2x9s",
       "number": 1,
       "address": "АКАДЕМIКА САХАРОВА ВУЛ., 26 ; 36; 38; 40",
       "partial": false,
-      "progressPercent": 81,
+      "progressPercent": 83,
       "start": "2026-12-11T11:20:00+02:00",
       "restore": "2026-12-11T23:50:00+02:00",
       "restoreKind": "planned",
@@ -32,39 +45,39 @@
       "number": 1,
       "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 65/1-85, Баштанна",
       "partial": false,
-      "progressPercent": 95,
+      "progressPercent": 100,
       "start": "2026-12-11T13:00:00+02:00",
-      "restore": "2026-12-11T22:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-11T21:40:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "11.12.2026 13:00",
-      "rawRestore": "11.12.2026 22:00"
+      "rawRestore": "11.12.2026 21:40"
     },
     {
       "id": "quu1r9",
       "number": 2,
       "address": "ОКРУЖНА ВУЛ.,",
       "partial": false,
-      "progressPercent": 95,
+      "progressPercent": 100,
       "start": "2026-12-11T13:00:00+02:00",
-      "restore": "2026-12-11T22:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-11T21:40:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "11.12.2026 13:00",
-      "rawRestore": "11.12.2026 22:00"
+      "rawRestore": "11.12.2026 21:40"
     },
     {
       "id": "eyl6hf",
       "number": 3,
       "address": "МОЛОКОВА ПРОВ.,",
       "partial": false,
-      "progressPercent": 95,
+      "progressPercent": 100,
       "start": "2026-12-11T13:00:00+02:00",
-      "restore": "2026-12-11T22:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-11T21:40:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "11.12.2026 13:00",
-      "rawRestore": "11.12.2026 22:00"
+      "rawRestore": "11.12.2026 21:40"
     }
   ],
   "lastUpdateStatus": {
@@ -72,7 +85,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-11T19:31:04.047Z"
+    "at": "2026-12-11T19:46:07.371Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
