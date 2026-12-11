@@ -1,19 +1,6 @@
 {
-  "lastUpdated": "2026-12-11T16:01:15.983Z",
+  "lastUpdated": "2026-12-11T16:15:56.457Z",
   "outages": [
-    {
-      "id": "4qbj7f",
-      "number": 1,
-      "address": "СОНЯЧНА ВУЛ., 2-10, Світлий пров,7",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-11T10:30:00+02:00",
-      "restore": "2026-12-11T15:10:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "11.12.2026 10:30",
-      "rawRestore": "11.12.2026 15:10"
-    },
     {
       "id": "8i594o",
       "number": 1,
@@ -45,7 +32,7 @@
       "number": 1,
       "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Павла Кравцова",
       "partial": false,
-      "progressPercent": 87,
+      "progressPercent": 88,
       "start": "2026-12-10T14:50:00+02:00",
       "restore": "2026-12-11T22:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +45,7 @@
       "number": 1,
       "address": "АКАДЕМIКА САХАРОВА ВУЛ., 26 ; 36; 38; 40",
       "partial": false,
-      "progressPercent": 87,
+      "progressPercent": 90,
       "start": "2026-12-11T11:20:00+02:00",
       "restore": "2026-12-11T19:00:00+02:00",
       "restoreKind": "planned",
@@ -71,7 +58,7 @@
       "number": 1,
       "address": "ОКРУЖНА ВУЛ.,",
       "partial": false,
-      "progressPercent": 56,
+      "progressPercent": 59,
       "start": "2026-12-11T13:00:00+02:00",
       "restore": "2026-12-11T22:00:00+02:00",
       "restoreKind": "planned",
@@ -84,7 +71,7 @@
       "number": 2,
       "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 65/1-85, Баштанна",
       "partial": false,
-      "progressPercent": 56,
+      "progressPercent": 59,
       "start": "2026-12-11T13:00:00+02:00",
       "restore": "2026-12-11T22:00:00+02:00",
       "restoreKind": "planned",
@@ -97,7 +84,7 @@
       "number": 3,
       "address": "МОЛОКОВА ПРОВ.,",
       "partial": false,
-      "progressPercent": 56,
+      "progressPercent": 59,
       "start": "2026-12-11T13:00:00+02:00",
       "restore": "2026-12-11T22:00:00+02:00",
       "restoreKind": "planned",
@@ -137,7 +124,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-11T16:01:15.983Z"
+    "at": "2026-12-11T16:15:56.457Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
