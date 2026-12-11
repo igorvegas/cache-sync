@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T15:46:47.813Z",
+  "lastUpdated": "2026-12-11T16:01:15.983Z",
   "outages": [
     {
       "id": "4qbj7f",
@@ -15,9 +15,9 @@
       "rawRestore": "11.12.2026 15:10"
     },
     {
-      "id": "d2tjwi",
+      "id": "8i594o",
       "number": 1,
-      "address": "ПЕТРА ЛЕЩЕНКО ВУЛ., 36-60,",
+      "address": "ЧЕРНІВЕЦЬКИЙ ПРОВ., 31-40",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-11T13:55:00+02:00",
@@ -28,9 +28,9 @@
       "rawRestore": "11.12.2026 17:40"
     },
     {
-      "id": "8i594o",
+      "id": "d2tjwi",
       "number": 2,
-      "address": "ЧЕРНІВЕЦЬКИЙ ПРОВ., 31-40",
+      "address": "ПЕТРА ЛЕЩЕНКО ВУЛ., 36-60,",
       "partial": false,
       "progressPercent": 100,
       "start": "2026-12-11T13:55:00+02:00",
@@ -45,7 +45,7 @@
       "number": 1,
       "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Павла Кравцова",
       "partial": false,
-      "progressPercent": 86,
+      "progressPercent": 87,
       "start": "2026-12-10T14:50:00+02:00",
       "restore": "2026-12-11T22:00:00+02:00",
       "restoreKind": "planned",
@@ -58,7 +58,7 @@
       "number": 1,
       "address": "АКАДЕМIКА САХАРОВА ВУЛ., 26 ; 36; 38; 40",
       "partial": false,
-      "progressPercent": 84,
+      "progressPercent": 87,
       "start": "2026-12-11T11:20:00+02:00",
       "restore": "2026-12-11T19:00:00+02:00",
       "restoreKind": "planned",
@@ -67,11 +67,11 @@
       "rawRestore": "11.12.2026 19:00"
     },
     {
-      "id": "1yhj0hh",
+      "id": "quu1r9",
       "number": 1,
-      "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 65/1-85, Баштанна",
+      "address": "ОКРУЖНА ВУЛ.,",
       "partial": false,
-      "progressPercent": 53,
+      "progressPercent": 56,
       "start": "2026-12-11T13:00:00+02:00",
       "restore": "2026-12-11T22:00:00+02:00",
       "restoreKind": "planned",
@@ -80,11 +80,11 @@
       "rawRestore": "11.12.2026 22:00"
     },
     {
-      "id": "quu1r9",
+      "id": "1yhj0hh",
       "number": 2,
-      "address": "ОКРУЖНА ВУЛ.,",
+      "address": "ФОНТАНСЬКА ДОРОГА ВУЛ., 65/1-85, Баштанна",
       "partial": false,
-      "progressPercent": 53,
+      "progressPercent": 56,
       "start": "2026-12-11T13:00:00+02:00",
       "restore": "2026-12-11T22:00:00+02:00",
       "restoreKind": "planned",
@@ -97,26 +97,13 @@
       "number": 3,
       "address": "МОЛОКОВА ПРОВ.,",
       "partial": false,
-      "progressPercent": 53,
+      "progressPercent": 56,
       "start": "2026-12-11T13:00:00+02:00",
       "restore": "2026-12-11T22:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "11.12.2026 13:00",
       "rawRestore": "11.12.2026 22:00"
-    },
-    {
-      "id": "1crgzyw",
-      "number": 1,
-      "address": "САДИКОВСЬКА ВУЛ., +Ясиновского+Мастерская частично.",
-      "partial": false,
-      "progressPercent": 100,
-      "start": "2026-12-11T11:00:00+02:00",
-      "restore": "2026-12-11T14:55:00+02:00",
-      "restoreKind": "actual",
-      "restoreColor": null,
-      "rawStart": "11.12.2026 11:00",
-      "rawRestore": "11.12.2026 14:55"
     },
     {
       "id": "1tqjmmk",
@@ -150,7 +137,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-11T15:46:47.813Z"
+    "at": "2026-12-11T16:01:15.983Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
