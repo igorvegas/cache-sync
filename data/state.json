@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-11T02:31:10.586Z",
+  "lastUpdated": "2026-12-11T02:46:03.539Z",
   "outages": [
     {
       "id": "1ntctrc",
       "number": 1,
       "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Павла Кравцова",
       "partial": false,
-      "progressPercent": 57,
+      "progressPercent": 58,
       "start": "2026-12-10T14:50:00+02:00",
       "restore": "2026-12-11T15:00:00+02:00",
       "restoreKind": "planned",
@@ -20,7 +20,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-11T02:31:10.586Z"
+    "at": "2026-12-11T02:46:03.539Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
