@@ -1,12 +1,25 @@
 {
-  "lastUpdated": "2026-12-12T08:15:48.767Z",
+  "lastUpdated": "2026-12-12T08:31:02.942Z",
   "outages": [
     {
-      "id": "1hp409m",
+      "id": "8lv2q3",
       "number": 1,
+      "address": "АДМІРАЛЬСЬКИЙ ПРОСП.",
+      "partial": true,
+      "progressPercent": 6,
+      "start": "2026-12-12T10:00:00+02:00",
+      "restore": "2026-12-12T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "12.12.2026 10:00",
+      "rawRestore": "12.12.2026 18:00"
+    },
+    {
+      "id": "1hp409m",
+      "number": 2,
       "address": "ВІТАЛІЯ ГУЛЯЄВА ВУЛ., 1-9.",
       "partial": false,
-      "progressPercent": 3,
+      "progressPercent": 6,
       "start": "2026-12-12T10:00:00+02:00",
       "restore": "2026-12-12T18:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +32,7 @@
       "number": 1,
       "address": "СВЯТОСЛАВА РІХТЕРА ВУЛ., 125-148",
       "partial": false,
-      "progressPercent": 3,
+      "progressPercent": 6,
       "start": "2026-12-12T10:00:00+02:00",
       "restore": "2026-12-12T19:00:00+02:00",
       "restoreKind": "planned",
@@ -33,7 +46,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-12T08:15:48.767Z"
+    "at": "2026-12-12T08:31:02.942Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
