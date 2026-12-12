@@ -1,9 +1,9 @@
 {
-  "name": "cache-sync",
+  "name": "schedule-collector",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "cache-sync",
+  "description": "Schedule collector",
   "scripts": {
     "collect": "node scripts/collect.mjs",
     "test": "node --test tests/*.test.mjs"
