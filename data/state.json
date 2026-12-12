@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-12T01:15:57.419Z",
+  "lastUpdated": "2026-12-12T01:31:08.327Z",
   "outages": [
     {
       "id": "1ntctrc",
       "number": 1,
       "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Павла Кравцова",
       "partial": false,
-      "progressPercent": 93,
+      "progressPercent": 94,
       "start": "2026-12-10T14:50:00+02:00",
       "restore": "2026-12-12T06:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "ЧОРНОМОРСЬКОГО КОЗАЦТВА ВУЛ., +Плыгуна + все переулки",
       "partial": false,
-      "progressPercent": 93,
+      "progressPercent": 94,
       "start": "2026-12-10T14:50:00+02:00",
       "restore": "2026-12-12T06:00:00+02:00",
       "restoreKind": "planned",
@@ -33,7 +33,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-12T01:15:57.419Z"
+    "at": "2026-12-12T01:31:08.327Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
