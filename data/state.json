@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-12T08:31:02.942Z",
+  "lastUpdated": "2026-12-12T08:45:48.596Z",
   "outages": [
     {
       "id": "8lv2q3",
       "number": 1,
       "address": "АДМІРАЛЬСЬКИЙ ПРОСП.",
       "partial": true,
-      "progressPercent": 6,
+      "progressPercent": 10,
       "start": "2026-12-12T10:00:00+02:00",
       "restore": "2026-12-12T18:00:00+02:00",
       "restoreKind": "planned",
@@ -19,7 +19,7 @@
       "number": 2,
       "address": "ВІТАЛІЯ ГУЛЯЄВА ВУЛ., 1-9.",
       "partial": false,
-      "progressPercent": 6,
+      "progressPercent": 10,
       "start": "2026-12-12T10:00:00+02:00",
       "restore": "2026-12-12T18:00:00+02:00",
       "restoreKind": "planned",
@@ -32,13 +32,26 @@
       "number": 1,
       "address": "СВЯТОСЛАВА РІХТЕРА ВУЛ., 125-148",
       "partial": false,
-      "progressPercent": 6,
+      "progressPercent": 8,
       "start": "2026-12-12T10:00:00+02:00",
       "restore": "2026-12-12T19:00:00+02:00",
       "restoreKind": "planned",
       "restoreColor": "#60b6d9",
       "rawStart": "12.12.2026 10:00",
       "rawRestore": "12.12.2026 19:00"
+    },
+    {
+      "id": "wap2dj",
+      "number": 1,
+      "address": "ДАЛЬНИЦЬКА ВУЛ., частк.",
+      "partial": false,
+      "progressPercent": 1,
+      "start": "2026-12-12T10:40:00+02:00",
+      "restore": "2026-12-12T18:00:00+02:00",
+      "restoreKind": "planned",
+      "restoreColor": "#60b6d9",
+      "rawStart": "12.12.2026 10:40",
+      "rawRestore": "12.12.2026 18:00"
     }
   ],
   "lastUpdateStatus": {
@@ -46,7 +59,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-12T08:31:02.942Z"
+    "at": "2026-12-12T08:45:48.596Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
