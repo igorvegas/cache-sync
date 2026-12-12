@@ -1,10 +1,8 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { chromium } from 'playwright-core';
-import {
-  SCHEMA_VERSION, comparable, failureStatus, okStatus,
-  parseRepairsHtml, sameFailure, validateOutages,
-} from './lib/outages.mjs';
+import { parseRepairsHtml, validateOutages } from './lib/outages.mjs';
+import { decideFailure, decideSuccess } from './lib/decide.mjs';
 
 const SOURCE_URL = (process.env.SOURCE_URL || '').trim();
 if (!/^https?:\/\//i.test(SOURCE_URL)) {
@@ -26,9 +24,7 @@ async function fetchOnce(context) {
   try {
     await page.goto(SOURCE_URL, { waitUntil: 'domcontentloaded', timeout: 45_000 });
     await page.waitForLoadState('networkidle', { timeout: 20_000 }).catch(() => {});
-    // список рисуется JS-ом (скриптом страницы); пустой список тоже валиден
     await page.waitForSelector('ul.shutdown-crush-list', { state: 'attached', timeout: 20_000 }).catch(() => {});
-    // небольшая пауза, чтобы строки успели отрисоваться после появления <ul>
     await page.waitForSelector('li.shutdown-crush-item', { timeout: 4_000 }).catch(() => {});
     return parseRepairsHtml(await page.content());
   } finally {
@@ -78,30 +74,19 @@ const existing = await readExisting();
 if (!result) {
   const message = redact(lastReason);
   console.warn(`::warning::Не удалось получить список после ${MAX_RETRY} попыток: ${message}`);
-  if (existing) {
-    const status = failureStatus(message);
-    if (!sameFailure(existing.lastUpdateStatus, status)) {
-      await writeOut({ ...existing, lastUpdateStatus: status });
-      log('записан статус ошибки');
-    }
+  const failure = decideFailure(existing, message);
+  if (failure.write) {
+    await writeOut(failure.state);
+    log('записан статус ошибки');
   }
   process.exit(0);
 }
 
-const now = new Date().toISOString();
-const recovered = existing?.lastUpdateStatus?.ok === false;
-const hasMeta = existing?.meta?.schemaVersion === SCHEMA_VERSION;
-const changed = !existing || comparable(existing.outages) !== comparable(result.outages);
-
-if (!changed && !recovered && hasMeta) {
+const decision = decideSuccess(existing, result);
+if (!decision.write) {
   log(`без изменений (записей: ${result.outages.length})`);
   process.exit(0);
 }
 
-await writeOut({
-  lastUpdated: changed ? now : existing.lastUpdated,
-  outages: changed ? result.outages : existing.outages,
-  lastUpdateStatus: okStatus(now),
-  meta: { schemaVersion: SCHEMA_VERSION },
-});
-log(changed ? `записано: ${result.outages.length} отключ.` : 'статус восстановлен');
+await writeOut(decision.state);
+log(decision.changed ? `записано: ${result.outages.length} отключ.` : 'статус восстановлен');
