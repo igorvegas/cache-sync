@@ -1,31 +1,31 @@
 {
-  "lastUpdated": "2026-12-12T03:31:12.014Z",
+  "lastUpdated": "2026-12-12T04:01:11.079Z",
   "outages": [
     {
       "id": "1ntctrc",
       "number": 1,
       "address": "ОТАМАНА ГОЛОВАТОГО ВУЛ., част. Павла Кравцова",
       "partial": false,
-      "progressPercent": 99,
+      "progressPercent": 100,
       "start": "2026-12-10T14:50:00+02:00",
-      "restore": "2026-12-12T06:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-12T04:30:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "10.12.2026 14:50",
-      "rawRestore": "12.12.2026 06:00"
+      "rawRestore": "12.12.2026 04:30"
     },
     {
       "id": "1hy3stg",
       "number": 2,
       "address": "ЧОРНОМОРСЬКОГО КОЗАЦТВА ВУЛ., +Плыгуна + все переулки",
       "partial": false,
-      "progressPercent": 99,
+      "progressPercent": 100,
       "start": "2026-12-10T14:50:00+02:00",
-      "restore": "2026-12-12T06:00:00+02:00",
-      "restoreKind": "planned",
-      "restoreColor": "#60b6d9",
+      "restore": "2026-12-12T04:30:00+02:00",
+      "restoreKind": "actual",
+      "restoreColor": null,
       "rawStart": "10.12.2026 14:50",
-      "rawRestore": "12.12.2026 06:00"
+      "rawRestore": "12.12.2026 04:30"
     }
   ],
   "lastUpdateStatus": {
@@ -33,7 +33,7 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-12T03:31:12.014Z"
+    "at": "2026-12-12T04:01:11.079Z"
   },
   "meta": {
     "schemaVersion": "1.0.0"
